@@ -6,7 +6,7 @@ import LuxuryOrnaments from "@/components/ui/LuxuryOrnaments";
 import ContactValue from "@/components/ui/ContactValue";
 import CallCta from "@/components/ui/CallCta";
 import WhatsAppCta from "@/components/ui/WhatsAppCta";
-import { cities, cityHref, type City } from "@/config/cities";
+import { cityHref, citiesInRegion, regionOf, type City } from "@/config/cities";
 import { site, whatsappHref } from "@/config/site";
 
 /**
@@ -154,10 +154,10 @@ export default function HomeContent({ city }: { city?: City }) {
                 <p style={{ margin: "0", fontSize: "17px", fontWeight: "300", color: "#2B3644", textWrap: "pretty" }}>{city.local}</p>
                 <p style={{ margin: "0", fontSize: "15.5px", color: "#2B3644" }}>Termine finden online über Google Meet oder persönlich in {city.name} statt. Den genauen Treffpunkt vereinbaren wir individuell nach Ihrer Anfrage.</p>
                 <nav aria-label="Weitere Standorte" style={{ paddingTop: "18px", borderTop: "1px solid #D9CFBB" }}>
-                  <div className="eyebrow" style={{ color: "#4A5563", fontSize: "11px", marginBottom: "12px" }}>Weitere Standorte</div>
+                  <div className="eyebrow" style={{ color: "#4A5563", fontSize: "11px", marginBottom: "12px" }}>Weitere Standorte · {regionOf(city).name}</div>
                   <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 18px", fontSize: "14.5px" }}>
-                    <Link href="/" style={{ color: "#163A5F" }}>Zürich</Link>
-                    {cities.filter((c) => c.slug !== city.slug).map((c) => (
+                    {regionOf(city).cantons.includes("ZH") ? <Link href="/" style={{ color: "#163A5F" }}>Zürich</Link> : null}
+                    {citiesInRegion(regionOf(city)).filter((c) => c.slug !== city.slug).map((c) => (
                       <Link key={c.slug} href={cityHref(c)} style={{ color: "#163A5F" }}>{c.name}</Link>
                     ))}
                   </div>

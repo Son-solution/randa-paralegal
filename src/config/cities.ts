@@ -811,7 +811,822 @@ export const cities: City[] = [
       "Wohlen AG im Freiamt: Unterstützung im Umgang mit Ämtern, Bewerbungsunterlagen für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
     canton: "AG",
   },
+  {
+    slug: "aarau",
+    name: "Aarau",
+    area: "in der Aargauer Kantonshauptstadt",
+    intro:
+      "In Aarau unterstütze ich Privatpersonen und Familien, die mit Schreiben von Kanton, Gemeinde oder Schule nicht weiterkommen. Jugendliche begleite ich bei der Berufswahl, und bei wichtigen Gesprächen dolmetsche ich auf Arabisch und Aramäisch.",
+    local:
+      "Aarau ist die Hauptstadt des Kantons Aargau und liegt an der Aare. Viele kantonale Ämter haben hier ihren Sitz, entsprechend oft kommen Briefe aus Aarau auch zu Menschen im ganzen Kanton. Mit dem Zug ist Aarau gut erreichbar. Vieles erledigen wir online, für Begleitungen vor Ort vereinbaren wir einen Termin.",
+    faq: {
+      q: "Ich habe einen Brief von einem kantonalen Amt in Aarau erhalten. Können Sie ihn mir erklären?",
+      a: "Ja. Ich erkläre Ihnen in einfachen Worten, was im Schreiben steht, welche Frist gilt und welche Unterlagen verlangt werden. Eine Rechtsberatung biete ich nicht an – wenn eine nötig ist, sage ich es Ihnen.",
+    },
+    description:
+      "Aarau: Briefe von Kanton, Gemeinde und Schule verständlich erklärt, Berufswahl-Coaching für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "AG",
+  },
+  {
+    slug: "lenzburg",
+    name: "Lenzburg",
+    area: "im Herzen des Aargaus",
+    intro:
+      "Für Menschen in Lenzburg und den umliegenden Gemeinden biete ich Hilfe bei Formularen und Behördenbriefen, Coaching für Jugendliche auf dem Weg in die Lehre und Sprachmittlung auf Arabisch und Aramäisch.",
+    local:
+      "Lenzburg ist Hauptort des gleichnamigen Bezirks und bekannt für sein Schloss hoch über der Altstadt. Als Bahnknoten zwischen Zürich, Aarau und dem Seetal ist die Stadt gut angebunden. Familien aus Lenzburg unterstütze ich meist online und begleite sie bei Bedarf zu wichtigen Terminen.",
+    faq: {
+      q: "Begleiten Sie mich aus Lenzburg auch zu einem Termin auf dem Amt?",
+      a: "Ja, nach Absprache. Wir bereiten das Gespräch vorher gemeinsam vor, und ich dolmetsche vor Ort auf Arabisch oder Aramäisch. Den Termin und die Anreise klären wir nach Ihrer Anfrage.",
+    },
+    description:
+      "Lenzburg AG: Hilfe bei Formularen und Behördenbriefen, Lehrstellen-Coaching für Jugendliche und Begleitung zu Terminen mit Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "AG",
+  },
+  {
+    slug: "mellingen",
+    name: "Mellingen",
+    area: "an der Reuss im Bezirk Baden",
+    intro:
+      "Auch in einer kleinen Stadt wie Mellingen kommen Briefe vom Amt, Fragen zur Schule oder zur Lehrstelle. Ich helfe Ihnen, den Überblick zu behalten, und dolmetsche bei Bedarf auf Arabisch und Aramäisch.",
+    local:
+      "Mellingen ist ein historisches Reussstädtchen mit kleiner Altstadt und gehört zum Bezirk Baden. Baden und Wettingen sind nur wenige Minuten entfernt. Ich unterstütze Menschen aus Mellingen online oder persönlich nach Vereinbarung – unkompliziert und vertraulich.",
+    faq: {
+      q: "Lohnt sich die Unterstützung auch für ein einzelnes Schreiben aus Mellingen?",
+      a: "Ja. Sie können mit nur einem Brief oder Formular zu mir kommen. Im Erstgespräch schauen wir es gemeinsam an, und Sie wissen danach, was zu tun ist.",
+    },
+    description:
+      "Mellingen AG an der Reuss: Unterstützung bei einzelnen Behördenbriefen und Formularen, Jugendcoaching und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "AG",
+  },
+  {
+    slug: "neuenhof",
+    name: "Neuenhof",
+    area: "im Aargauer Limmattal",
+    intro:
+      "In Neuenhof begleite ich Familien aus vielen Herkunftsländern im Alltag mit Gemeinde, Schule und Ämtern. Jugendlichen helfe ich bei der Lehrstellensuche, und bei Gesprächen dolmetsche ich auf Arabisch und Aramäisch.",
+    local:
+      "Neuenhof liegt an der Limmat zwischen Wettingen und Killwangen und gehört zum Bezirk Baden. In der Gemeinde leben Menschen aus vielen Nationen, und für manche Eltern ist das Schweizer System noch neu. Ich erkläre Abläufe Schritt für Schritt – damit Sie selbstständig weiterkommen.",
+    faq: {
+      q: "Erklären Sie mir als Elternteil in Neuenhof das Schweizer Schulsystem?",
+      a: "Ja. Ich erkläre Ihnen, wie Primarschule, Oberstufe und Berufsbildung zusammenhängen und was bei Elterngesprächen wichtig ist. Auf Wunsch dolmetsche ich beim Gespräch mit der Lehrperson.",
+    },
+    description:
+      "Neuenhof AG: Hilfe für Familien bei Gemeinde, Schule und Ämtern, das Schweizer Schulsystem verständlich erklärt, Lehrstellensuche und Dolmetschen auf Arabisch.",
+    canton: "AG",
+  },
+  {
+    slug: "affoltern-am-albis",
+    name: "Affoltern am Albis",
+    area: "im Knonauer Amt",
+    intro:
+      "Im Säuliamt rund um Affoltern am Albis unterstütze ich Menschen bei Behördenangelegenheiten, begleite Jugendliche bei der beruflichen Orientierung und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Affoltern am Albis ist Hauptort des Bezirks Affoltern, im Volksmund Säuliamt genannt. Mit der S-Bahn ist die Gemeinde direkt mit Zürich verbunden. Für Familien aus dem Knonauer Amt biete ich Termine online oder persönlich nach Absprache an.",
+    faq: {
+      q: "Ich wohne im Säuliamt. Muss ich für ein Gespräch nach Glattbrugg kommen?",
+      a: "Nein. Viele Anliegen lassen sich gut online über Google Meet klären. Wenn ein persönliches Treffen sinnvoll ist, finden wir gemeinsam einen passenden Ort und Termin.",
+    },
+    description:
+      "Affoltern am Albis und Säuliamt: Unterstützung bei Behördenangelegenheiten, berufliche Orientierung für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "birmensdorf",
+    name: "Birmensdorf",
+    area: "am Fuss des Uetlibergs",
+    intro:
+      "In Birmensdorf helfe ich Ihnen, Briefe und Formulare zu verstehen, und begleite Jugendliche Schritt für Schritt von der Berufswahl bis zur Bewerbung. Bei Bedarf übersetze ich mündlich auf Arabisch und Aramäisch.",
+    local:
+      "Birmensdorf liegt im Reppischtal westlich des Uetlibergs und gehört zum Bezirk Dietikon. Die Gemeinde ist ländlich geprägt und trotzdem schnell in Zürich. Ich unterstütze Familien aus Birmensdorf online oder persönlich und nehme mir Zeit für Ihre Fragen.",
+    faq: {
+      q: "Mein Sohn in Birmensdorf weiss noch nicht, welchen Beruf er lernen will. Wie gehen Sie vor?",
+      a: "Wir schauen zuerst, was ihn interessiert und was er gut kann. Danach suchen wir passende Berufe, planen Schnupperlehren und bereiten die Bewerbungen vor – in seinem Tempo.",
+    },
+    description:
+      "Birmensdorf im Reppischtal: Briefe und Formulare verstehen, Berufswahl Schritt für Schritt für Jugendliche, mündliche Übersetzung auf Arabisch und Aramäisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "richterswil",
+    name: "Richterswil",
+    area: "am linken Zürichseeufer",
+    intro:
+      "Für Menschen in Richterswil und Samstagern biete ich Unterstützung bei Behördenschreiben, Coaching für Jugendliche und Dolmetschen auf Arabisch und Aramäisch – persönlich oder online.",
+    local:
+      "Richterswil liegt am oberen Ende des linken Zürichseeufers, direkt an der Grenze zum Kanton Schwyz. Zur Gemeinde gehört auch Samstagern. Ich helfe Familien von hier bei Briefen von Gemeinde, Steueramt oder Krankenkasse und bei der Lehrstellensuche ihrer Kinder.",
+    faq: {
+      q: "Helfen Sie in Richterswil auch bei Briefen der Krankenkasse?",
+      a: "Ja. Ich erkläre Ihnen Rechnungen, Leistungsabrechnungen und Schreiben der Krankenkasse und helfe Ihnen, Formulare richtig auszufüllen oder Unterlagen nachzureichen.",
+    },
+    description:
+      "Richterswil und Samstagern: Hilfe bei Briefen von Gemeinde, Steueramt und Krankenkasse, Jugendcoaching und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "staefa",
+    name: "Stäfa",
+    area: "am rechten Zürichseeufer",
+    intro:
+      "In Stäfa unterstütze ich Privatpersonen und Familien dabei, administrative Aufgaben zu verstehen und fristgerecht zu erledigen. Jugendliche begleite ich auf dem Weg in die Lehre, und ich dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Stäfa ist eine der grössten Gemeinden an der Goldküste und bekannt für ihre Rebberge über dem See. Zur Gemeinde gehören mehrere Ortsteile wie Kehlhof, Ötikon und Uerikon. Für Menschen aus Stäfa biete ich flexible Termine online oder persönlich nach Vereinbarung.",
+    faq: {
+      q: "Können Sie mir in Stäfa helfen, Fristen nicht zu verpassen?",
+      a: "Ja. Wir ordnen Ihre Unterlagen gemeinsam und halten fest, welche Fristen wann ablaufen. So behalten Sie den Überblick und wissen, was als Nächstes zu tun ist.",
+    },
+    description:
+      "Stäfa an der Goldküste: Administrative Aufgaben verstehen und Fristen einhalten, Begleitung von Jugendlichen in die Lehre, Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "maennedorf",
+    name: "Männedorf",
+    area: "am rechten Zürichseeufer",
+    intro:
+      "Sie wohnen in Männedorf und brauchen Hilfe mit einem Schreiben, einem Antrag oder einem wichtigen Gespräch? Ich unterstütze Sie verständlich und vertraulich – auf Wunsch auf Arabisch oder Aramäisch.",
+    local:
+      "Männedorf liegt am rechten Zürichseeufer zwischen Meilen und Stäfa und hat ein eigenes Spital, das Patientinnen und Patienten aus der ganzen Region versorgt. Wenn Sie bei einem Arztgespräch Sprachunterstützung brauchen, kann ich dolmetschen – sofern die Klinik dies erlaubt.",
+    faq: {
+      q: "Können Sie in Männedorf bei einem Arzt- oder Spitalgespräch dolmetschen?",
+      a: "Ja, nach Absprache mit Ihnen und der Klinik. Ich übersetze das Gespräch auf Arabisch oder Aramäisch, damit Sie alles verstehen und Ihre Fragen stellen können.",
+    },
+    description:
+      "Männedorf am Zürichsee: Hilfe bei Schreiben und Anträgen, Dolmetschen auf Arabisch und Aramäisch auch bei Arzt- und Spitalgesprächen, Jugendcoaching.",
+    canton: "ZH",
+  },
+  {
+    slug: "uetikon-am-see",
+    name: "Uetikon am See",
+    area: "am rechten Zürichseeufer",
+    intro:
+      "In Uetikon am See begleite ich Jugendliche beim Übergang von der Schule in die Ausbildung und helfe Familien bei Formularen und Behördenbriefen. Bei Bedarf dolmetsche ich auf Arabisch und Aramäisch.",
+    local:
+      "Uetikon am See liegt zwischen Meilen und Männedorf. Auf dem früheren Fabrikareal am Seeufer entsteht ein neuer Schulstandort mit Kantonsschule. Für Jugendliche aus Uetikon, die zwischen Gymnasium und Lehre abwägen, biete ich Begleitung bei der Entscheidung und bei Bewerbungen.",
+    faq: {
+      q: "Mein Kind schwankt zwischen Gymnasium und Lehre. Können Sie uns in Uetikon beraten?",
+      a: "Ja. Ich zeige Ihnen beide Wege und ihre Möglichkeiten im Schweizer Bildungssystem. Gemeinsam mit Ihrem Kind schauen wir, was zu seinen Interessen und Stärken passt.",
+    },
+    description:
+      "Uetikon am See: Begleitung von Jugendlichen zwischen Gymnasium und Lehre, Hilfe bei Formularen und Behördenbriefen, Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "erlenbach",
+    name: "Erlenbach",
+    area: "an der Goldküste",
+    intro:
+      "In Erlenbach unterstütze ich Menschen, die sich im Schweizer Behördenalltag sicherer fühlen möchten – bei Briefen, Anträgen und Terminen. Jugendliche begleite ich bei Berufswahl und Bewerbung, und ich dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Erlenbach liegt an der Goldküste zwischen Küsnacht und Herrliberg und ist mit der S-Bahn in wenigen Minuten in Zürich. Neben Familien unterstütze ich hier auch Arbeitnehmende, die neu in der Region sind und ihre Unterlagen für Gemeinde und Versicherungen ordnen möchten.",
+    faq: {
+      q: "Ich bin für die Arbeit nach Erlenbach gezogen. Helfen Sie mir bei der Anmeldung und den ersten Formularen?",
+      a: "Ja. Ich erkläre Ihnen, welche Schritte nach dem Umzug anstehen, und helfe beim Ausfüllen der Formulare für Gemeinde, Krankenkasse und weitere Stellen.",
+    },
+    description:
+      "Erlenbach ZH: Unterstützung bei Briefen, Anträgen und den ersten Formularen nach dem Umzug, Jugendcoaching und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "herrliberg",
+    name: "Herrliberg",
+    area: "an der Goldküste",
+    intro:
+      "Für Privatpersonen und Familien in Herrliberg biete ich diskrete Unterstützung bei administrativen Fragen, Coaching für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Herrliberg zieht sich vom Zürichseeufer bis hinauf zum Pfannenstiel und gehört zum Bezirk Meilen. Viele meiner Gespräche mit Menschen aus Herrliberg finden online statt – bequem von zu Hause aus. Ihre Unterlagen behandle ich selbstverständlich vertraulich.",
+    faq: {
+      q: "Wie vertraulich ist meine Anfrage aus Herrliberg?",
+      a: "Ich behandle Ihre Angaben und Unterlagen mit voller Diskretion und gebe sie ohne Ihr Einverständnis nicht weiter. Sie entscheiden, welche Informationen Sie mit mir teilen.",
+    },
+    description:
+      "Herrliberg am Zürichsee: Diskrete Unterstützung bei administrativen Fragen, vertrauliche Gespräche online, Jugendcoaching und Dolmetschen auf Arabisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "hinwil",
+    name: "Hinwil",
+    area: "im Zürcher Oberland",
+    intro:
+      "In Hinwil helfe ich Ihnen, Schreiben von Ämtern zu verstehen und richtig darauf zu reagieren. Jugendliche begleite ich bei der Lehrstellensuche, und bei Gesprächen dolmetsche ich auf Arabisch und Aramäisch.",
+    local:
+      "Hinwil ist Hauptort des gleichnamigen Bezirks und liegt am Fuss des Bachtels im Zürcher Oberland. Verschiedene Bezirksbehörden haben hier ihren Sitz. Ich unterstütze Menschen aus Hinwil und den umliegenden Gemeinden online oder persönlich nach Absprache.",
+    faq: {
+      q: "Wie schnell erhalte ich aus Hinwil einen Termin?",
+      a: "Nach Ihrer Anfrage melde ich mich bei Ihnen, um einen Termin zu vereinbaren. Wenn eine Frist drängt, schreiben Sie das bitte ins Formular – dann suchen wir einen möglichst frühen Termin.",
+    },
+    description:
+      "Hinwil im Zürcher Oberland: Schreiben von Ämtern verstehen und richtig reagieren, Lehrstellensuche für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "rueti",
+    name: "Rüti",
+    area: "im Zürcher Oberland",
+    intro:
+      "Für Familien in Rüti und Tann biete ich Unterstützung bei Gemeinde-, Schul- und Versicherungsfragen, begleite Jugendliche in die Berufswelt und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Rüti liegt im oberen Zürcher Oberland nahe der Grenze zum Kanton St. Gallen und war lange ein bedeutender Industriestandort. Bis Rapperswil-Jona ist es nur ein kurzer Weg. Familien aus Rüti unterstütze ich online oder bei einem persönlichen Treffen nach Vereinbarung.",
+    faq: {
+      q: "Können Sie mir in Rüti bei einem Brief der Sozialversicherung helfen?",
+      a: "Ja. Ich erkläre Ihnen Schreiben von AHV, IV oder Ausgleichskasse in einfachen Worten und helfe beim Ausfüllen der Formulare. Eine Rechtsberatung biete ich nicht an.",
+    },
+    description:
+      "Rüti ZH und Tann: Hilfe bei Gemeinde-, Schul- und Versicherungsfragen wie AHV oder IV, Berufseinstieg für Jugendliche und Dolmetschen auf Arabisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "wald",
+    name: "Wald",
+    area: "im Zürcher Oberland",
+    intro:
+      "In Wald im Zürcher Oberland begleite ich Menschen bei Behördenangelegenheiten, unterstütze Jugendliche bei der Berufsplanung und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Wald liegt zwischen Bachtel und Scheidegg im obersten Teil des Zürcher Oberlands und war früher von der Textilindustrie geprägt. Die Wege nach Zürich sind hier etwas länger – deshalb biete ich viele Gespräche online an, damit Sie keine weite Anreise haben.",
+    faq: {
+      q: "Funktioniert die Unterstützung aus Wald auch komplett online?",
+      a: "In den meisten Fällen ja. Sie senden mir die Unterlagen, und wir besprechen alles über Google Meet. Nur wenn ich Sie zu einem Termin begleiten soll, treffen wir uns persönlich.",
+    },
+    description:
+      "Wald ZH im Zürcher Oberland: Unterstützung bei Behördenangelegenheiten auch komplett online, Berufsplanung für Jugendliche und Dolmetschen auf Arabisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "pfaeffikon-zh",
+    name: "Pfäffikon (ZH)",
+    area: "am Pfäffikersee",
+    intro:
+      "In Pfäffikon ZH unterstütze ich Privatpersonen und Familien bei Briefen, Formularen und Anträgen. Jugendliche begleite ich bei der Berufswahl, und bei Gesprächen dolmetsche ich auf Arabisch und Aramäisch.",
+    local:
+      "Pfäffikon liegt am Ufer des Pfäffikersees und ist Hauptort des gleichnamigen Bezirks im Zürcher Oberland. Mit der S-Bahn ist Zürich gut erreichbar. Für Menschen aus Pfäffikon und den Nachbargemeinden biete ich Termine online oder persönlich nach Absprache.",
+    faq: {
+      q: "Bieten Sie Ihre Unterstützung in Pfäffikon ZH oder in Pfäffikon SZ an?",
+      a: "In beiden. Diese Seite betrifft Pfäffikon am Pfäffikersee im Kanton Zürich. Für Pfäffikon im Kanton Schwyz gibt es eine eigene Seite – die Unterstützung ist an beiden Orten dieselbe.",
+    },
+    description:
+      "Pfäffikon ZH am Pfäffikersee: Hilfe bei Briefen, Formularen und Anträgen, Berufswahl-Coaching für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "fehraltorf",
+    name: "Fehraltorf",
+    area: "im Zürcher Oberland",
+    intro:
+      "Auch in Fehraltorf erreichen Familien Briefe von Ämtern, Schulen und Versicherungen, die nicht leicht zu verstehen sind. Ich erkläre sie Ihnen, helfe Jugendlichen bei der Lehrstellensuche und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Fehraltorf liegt zwischen Effretikon und Pfäffikon an der S-Bahn-Linie nach Zürich und ist ländlich geprägt. Ich unterstütze Menschen aus Fehraltorf mit kurzen Online-Gesprächen oder bei einem persönlichen Treffen, wenn das für Sie einfacher ist.",
+    faq: {
+      q: "Ich spreche wenig Deutsch. Kann ich das Gespräch aus Fehraltorf auf Arabisch führen?",
+      a: "Ja. Sie können mit mir auf Arabisch oder Aramäisch sprechen. Ich erkläre Ihnen die deutschen Schreiben in Ihrer Sprache, damit Sie alles genau verstehen.",
+    },
+    description:
+      "Fehraltorf ZH: Briefe von Ämtern, Schulen und Versicherungen auf Arabisch oder Aramäisch erklärt, Lehrstellensuche für Jugendliche, persönlich oder online.",
+    canton: "ZH",
+  },
+  {
+    slug: "bauma",
+    name: "Bauma",
+    area: "im Tösstal",
+    intro:
+      "Für Menschen in Bauma und im oberen Tösstal biete ich Unterstützung bei Behördenschreiben, Coaching für Jugendliche und Dolmetschen auf Arabisch und Aramäisch – meist bequem online.",
+    local:
+      "Bauma liegt im Tösstal im Zürcher Oberland und ist bekannt als Ausgangspunkt der historischen Dampfbahn nach Hinwil. Weil der Weg in die Stadt hier länger ist, finden die meisten Gespräche online statt. Für Begleitungen zu Terminen vereinbaren wir alles Nötige im Voraus.",
+    faq: {
+      q: "Ich habe in Bauma keinen Computer. Können wir trotzdem zusammenarbeiten?",
+      a: "Ja. Für ein Online-Gespräch genügt ein Smartphone. Unterlagen können Sie mir fotografiert senden. Wenn das nicht geht, suchen wir eine andere Lösung.",
+    },
+    description:
+      "Bauma im Tösstal: Unterstützung bei Behördenschreiben auch per Smartphone, Coaching für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "eglisau",
+    name: "Eglisau",
+    area: "am Rhein im Zürcher Unterland",
+    intro:
+      "In Eglisau helfe ich Ihnen bei Briefen, Formularen und wichtigen Gesprächen mit Ämtern. Jugendliche begleite ich von der Berufswahl bis zum Vorstellungsgespräch, und ich dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Eglisau liegt mit seinem Städtchen direkt am Rhein im Zürcher Unterland, nicht weit von der Grenze zu Deutschland. Die Gemeinde gehört zum Bezirk Bülach. Menschen aus Eglisau unterstütze ich online oder persönlich nach Vereinbarung.",
+    faq: {
+      q: "Bereiten Sie Jugendliche aus Eglisau auf Vorstellungsgespräche vor?",
+      a: "Ja. Wir üben typische Fragen, besprechen Auftreten und Pünktlichkeit und gehen die Unterlagen nochmals durch. So gehen die Jugendlichen sicherer ins Gespräch.",
+    },
+    description:
+      "Eglisau am Rhein: Hilfe bei Briefen und Formularen, Vorbereitung von Jugendlichen auf Vorstellungsgespräche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "andelfingen",
+    name: "Andelfingen",
+    area: "im Zürcher Weinland",
+    intro:
+      "Im Zürcher Weinland rund um Andelfingen unterstütze ich Familien bei Behördenangelegenheiten, begleite Jugendliche in die Ausbildung und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Andelfingen liegt an der Thur und ist Hauptort des Bezirks Andelfingen im Zürcher Weinland. Die Region ist ländlich, viele Gemeinden sind klein. Ich biete deshalb Gespräche online an und komme für Begleitungen nach Absprache auch vor Ort.",
+    faq: {
+      q: "Wir wohnen in einem kleinen Dorf im Weinland. Gilt Ihr Angebot auch für uns?",
+      a: "Ja. Ich unterstütze Menschen im ganzen Bezirk Andelfingen. Die meisten Anliegen besprechen wir online, für Begleitungen vereinbaren wir einen Termin.",
+    },
+    description:
+      "Andelfingen und Zürcher Weinland: Unterstützung bei Behördenangelegenheiten auch in kleinen Gemeinden, Jugendcoaching und Dolmetschen auf Arabisch.",
+    canton: "ZH",
+  },
+  {
+    slug: "neuhausen-am-rheinfall",
+    name: "Neuhausen am Rheinfall",
+    area: "am Rheinfall",
+    intro:
+      "In Neuhausen am Rheinfall unterstütze ich Familien und Einzelpersonen bei Behördenbriefen und Anträgen, begleite Jugendliche in die Lehre und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Neuhausen liegt direkt am Rheinfall und grenzt an die Stadt Schaffhausen. Die Gemeinde ist von ihrer Industriegeschichte geprägt, hier leben Menschen aus vielen Ländern. Ich unterstütze Sie online oder persönlich nach Vereinbarung – auch bei Schreiben von kantonalen Stellen in Schaffhausen.",
+    faq: {
+      q: "Helfen Sie in Neuhausen auch bei Schreiben des Kantons Schaffhausen?",
+      a: "Ja. Ich erkläre Ihnen Briefe von Gemeinde und Kanton, etwa vom Steueramt oder vom Migrationsamt, und helfe beim Ausfüllen der Formulare. Eine Rechtsberatung biete ich nicht an.",
+    },
+    description:
+      "Neuhausen am Rheinfall: Hilfe bei Briefen von Gemeinde und Kanton Schaffhausen, Begleitung von Jugendlichen in die Lehre und Dolmetschen auf Arabisch.",
+    canton: "SH",
+  },
+  {
+    slug: "stein-am-rhein",
+    name: "Stein am Rhein",
+    area: "am Ausfluss des Untersees",
+    intro:
+      "Für Menschen in Stein am Rhein und Umgebung biete ich Unterstützung bei Formularen und Behördenschreiben, Coaching für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Stein am Rhein ist bekannt für seine Altstadt mit bemalten Fassaden und liegt dort, wo der Rhein den Untersee verlässt. Die Region ist klein und ländlich, deshalb finden die meisten Gespräche online statt. Für wichtige Termine begleite ich Sie nach Absprache persönlich.",
+    faq: {
+      q: "Kann ich Ihnen meine Unterlagen aus Stein am Rhein digital senden?",
+      a: "Ja. Sie können mir Fotos oder Scans Ihrer Unterlagen senden. Wir besprechen sie danach gemeinsam im Online-Gespräch.",
+    },
+    description:
+      "Stein am Rhein SH: Unterstützung bei Formularen und Behördenschreiben mit digitalem Unterlagenversand, Jugendcoaching und Dolmetschen auf Arabisch.",
+    canton: "SH",
+  },
+  {
+    slug: "diessenhofen",
+    name: "Diessenhofen",
+    area: "am Hochrhein im Thurgau",
+    intro:
+      "In Diessenhofen helfe ich Ihnen, Schreiben von Gemeinde, Kanton und Versicherungen zu verstehen. Jugendliche unterstütze ich bei Berufswahl und Bewerbung, und bei Gesprächen dolmetsche ich auf Arabisch und Aramäisch.",
+    local:
+      "Diessenhofen ist ein kleines Städtchen am Hochrhein, über eine gedeckte Holzbrücke mit dem deutschen Ufer verbunden. Schaffhausen liegt ganz in der Nähe. Menschen aus Diessenhofen unterstütze ich hauptsächlich online und nach Vereinbarung auch vor Ort.",
+    faq: {
+      q: "Unterstützen Sie Familien aus Diessenhofen bei Fragen zur Schule?",
+      a: "Ja. Ich erkläre Ihnen Schreiben der Schule, helfe bei Anmeldungen und dolmetsche auf Wunsch beim Elterngespräch, damit Sie und die Lehrperson sich gut verstehen.",
+    },
+    description:
+      "Diessenhofen TG am Hochrhein: Schreiben von Gemeinde, Kanton und Schule verstehen, Berufswahl für Jugendliche und Dolmetschen beim Elterngespräch.",
+    canton: "TG",
+  },
+  {
+    slug: "kreuzlingen",
+    name: "Kreuzlingen",
+    area: "am Bodensee",
+    intro:
+      "In Kreuzlingen begleite ich Menschen aus vielen Ländern, die sich in Schweizer Abläufen zurechtfinden möchten. Ich helfe bei Briefen und Anträgen, unterstütze Jugendliche bei der Lehrstellensuche und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Kreuzlingen liegt am Bodensee und ist mit der deutschen Stadt Konstanz zusammengewachsen. Als eine der grössten Städte im Thurgau ist Kreuzlingen sehr international. Für viele Familien hier sind Formulare von Gemeinde und Kanton noch ungewohnt – ich erkläre sie verständlich und Schritt für Schritt.",
+    faq: {
+      q: "Helfen Sie in Kreuzlingen auch bei Fragen zur Aufenthaltsbewilligung?",
+      a: "Ich erkläre Ihnen Schreiben des Migrationsamts, helfe beim Zusammenstellen der verlangten Unterlagen und beim Ausfüllen der Formulare. Eine Rechtsberatung biete ich nicht an – dafür verweise ich Sie an eine Fachstelle.",
+    },
+    description:
+      "Kreuzlingen am Bodensee: Hilfe bei Briefen, Anträgen und Unterlagen für das Migrationsamt, Lehrstellensuche für Jugendliche, Dolmetschen auf Arabisch.",
+    canton: "TG",
+  },
+  {
+    slug: "weinfelden",
+    name: "Weinfelden",
+    area: "im Zentrum des Thurgaus",
+    intro:
+      "Für Familien in Weinfelden biete ich Unterstützung bei Behördenangelegenheiten, Coaching für Jugendliche beim Einstieg in die Berufswelt und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Weinfelden liegt im Thurtal mitten im Kanton Thurgau und ist Hauptort des gleichnamigen Bezirks. Als Bahnknoten ist die Stadt aus allen Richtungen gut erreichbar. Ich unterstütze Menschen aus Weinfelden und Umgebung online oder bei persönlichen Treffen nach Vereinbarung.",
+    faq: {
+      q: "Mein Kind aus Weinfelden hat noch keine Lehrstelle. Ist es zu spät?",
+      a: "Meistens nicht. Auch kurz vor Schulende gibt es oft noch offene Lehrstellen oder Brückenangebote. Wir verschaffen uns gemeinsam einen Überblick und planen die nächsten Bewerbungen.",
+    },
+    description:
+      "Weinfelden TG: Unterstützung bei Behördenangelegenheiten, Hilfe für Jugendliche ohne Lehrstelle mit Brückenangeboten und Dolmetschen auf Arabisch.",
+    canton: "TG",
+  },
+  {
+    slug: "amriswil",
+    name: "Amriswil",
+    area: "im Oberthurgau",
+    intro:
+      "In Amriswil helfe ich Privatpersonen und Familien bei Briefen, Formularen und Terminen mit Ämtern. Jugendliche begleite ich auf dem Weg in die Lehre, und ich dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Amriswil ist eine der grösseren Städte im Oberthurgau, nur wenige Kilometer vom Bodensee entfernt. In der Stadt leben viele Familien mit Migrationshintergrund. Ich unterstütze Sie online oder persönlich und erkläre Ihnen Abläufe so, dass Sie sie beim nächsten Mal selbst erledigen können.",
+    faq: {
+      q: "Helfen Sie mir in Amriswil, meine Unterlagen zu ordnen?",
+      a: "Ja. Wir sortieren Ihre Briefe und Dokumente gemeinsam, legen eine einfache Ordnung an und notieren, was noch offen ist. So finden Sie wichtige Papiere jederzeit wieder.",
+    },
+    description:
+      "Amriswil im Oberthurgau: Hilfe bei Briefen, Formularen und beim Ordnen von Unterlagen, Begleitung von Jugendlichen in die Lehre, Dolmetschen auf Arabisch.",
+    canton: "TG",
+  },
+  {
+    slug: "romanshorn",
+    name: "Romanshorn",
+    area: "am Bodensee",
+    intro:
+      "Sie wohnen in Romanshorn und ein Schreiben vom Amt oder von der Versicherung ist unklar? Ich erkläre es Ihnen, helfe Jugendlichen bei Bewerbungen und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Romanshorn liegt am Schweizer Bodenseeufer und ist mit seinem Hafen und der Fähre nach Friedrichshafen ein wichtiger Verkehrsknoten. Für Menschen aus Romanshorn biete ich Gespräche vor allem online an, für Begleitungen vereinbaren wir einen persönlichen Termin.",
+    faq: {
+      q: "Was kostet die Unterstützung für mich in Romanshorn?",
+      a: "Die Kosten hängen vom Umfang ab. Im Anfrageformular sehen Sie die Angebote, und im Erstgespräch besprechen wir, welche Unterstützung Sie brauchen. Bezahlen können Sie per Twint, Überweisung oder auf Rechnung.",
+    },
+    description:
+      "Romanshorn am Bodensee: Unklare Schreiben von Amt und Versicherung erklärt, Bewerbungen für Jugendliche, Dolmetschen auf Arabisch und Aramäisch, meist online.",
+    canton: "TG",
+  },
+  {
+    slug: "arbon",
+    name: "Arbon",
+    area: "am Bodensee",
+    intro:
+      "In Arbon unterstütze ich Familien und Einzelpersonen bei Behördenbriefen, begleite Jugendliche bei der Berufswahl und dolmetsche bei wichtigen Gesprächen auf Arabisch und Aramäisch.",
+    local:
+      "Arbon liegt am Bodensee und ist Hauptort des gleichnamigen Thurgauer Bezirks. Die Stadt hat eine lange Industriegeschichte und ist heute Heimat für Menschen aus vielen Nationen. Ich unterstütze Sie in Ihrer Sprache – online oder persönlich nach Vereinbarung.",
+    faq: {
+      q: "Können Sie in Arbon bei einem Gespräch mit dem Sozialdienst dolmetschen?",
+      a: "Ja, nach Absprache. Ich übersetze das Gespräch auf Arabisch oder Aramäisch, damit beide Seiten sich genau verstehen. Vorher besprechen wir kurz, worum es gehen wird.",
+    },
+    description:
+      "Arbon am Bodensee: Unterstützung bei Behördenbriefen, Berufswahl für Jugendliche und Dolmetschen auf Arabisch und Aramäisch, auch beim Sozialdienst.",
+    canton: "TG",
+  },
+  {
+    slug: "wil",
+    name: "Wil",
+    area: "im Kanton St. Gallen",
+    intro:
+      "Für Menschen in Wil und den umliegenden Gemeinden biete ich Hilfe bei Formularen und Behördenschreiben, Coaching für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Wil liegt mit seiner Altstadt an der Grenze zum Thurgau und ist Zentrum der gleichnamigen Region im Kanton St. Gallen. Mit dem Zug ist Wil von Winterthur und St. Gallen aus schnell erreichbar. Ich unterstütze Familien aus Wil online oder persönlich nach Absprache.",
+    faq: {
+      q: "Mein Kind in Wil möchte eine Lehre machen. Wo fangen wir an?",
+      a: "Wir starten mit einem Gespräch über Interessen und Stärken. Danach suchen wir passende Berufe, organisieren Schnuppertage und erstellen die Bewerbungsunterlagen – Schritt für Schritt.",
+    },
+    description:
+      "Wil SG: Hilfe bei Formularen und Behördenschreiben, Lehrstellensuche Schritt für Schritt für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "SG",
+  },
+  {
+    slug: "uzwil",
+    name: "Uzwil",
+    area: "im Untertoggenburg",
+    intro:
+      "In Uzwil begleite ich Jugendliche bei der Suche nach einer Lehrstelle und helfe Familien bei Schreiben von Gemeinde, Schule und Ämtern. Bei Gesprächen dolmetsche ich auf Arabisch und Aramäisch.",
+    local:
+      "Uzwil liegt zwischen Wil und St. Gallen und ist ein bedeutender Industriestandort mit international tätigen Firmen, die auch viele Lehrstellen anbieten. Für Jugendliche aus Uzwil lohnt es sich, früh mit Schnupperlehren zu beginnen. Ich unterstütze Sie online oder persönlich nach Vereinbarung.",
+    faq: {
+      q: "Helfen Sie Jugendlichen aus Uzwil, eine Schnupperlehre zu finden?",
+      a: "Ja. Wir suchen gemeinsam passende Betriebe, schreiben die Anfrage für die Schnupperlehre und bereiten den ersten Kontakt vor. So sammelt Ihr Kind wertvolle Erfahrungen für die spätere Bewerbung.",
+    },
+    description:
+      "Uzwil SG: Begleitung von Jugendlichen bei Schnupperlehre und Lehrstellensuche, Hilfe bei Schreiben von Gemeinde und Schule, Dolmetschen auf Arabisch.",
+    canton: "SG",
+  },
+  {
+    slug: "gossau",
+    name: "Gossau",
+    area: "im St. Galler Fürstenland",
+    intro:
+      "In Gossau unterstütze ich Privatpersonen und Familien bei Behördenschreiben und Anträgen, begleite Jugendliche bei der Berufswahl und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Gossau liegt im Fürstenland westlich von St. Gallen und ist ein wichtiger Bahn- und Autobahnknoten der Ostschweiz. Ich unterstütze Menschen aus Gossau vor allem online und begleite sie nach Absprache zu Terminen in der Region.",
+    faq: {
+      q: "Muss ich mich für die Unterstützung in Gossau lange binden?",
+      a: "Nein. Sie können mit einem einzelnen Anliegen kommen. Wenn später weitere Fragen auftauchen, melden Sie sich einfach wieder.",
+    },
+    description:
+      "Gossau SG im Fürstenland: Unterstützung bei Behördenschreiben und Anträgen ohne lange Bindung, Berufswahl für Jugendliche und Dolmetschen auf Arabisch.",
+    canton: "SG",
+  },
+  {
+    slug: "st-gallen",
+    name: "St. Gallen",
+    area: "in der Ostschweiz",
+    intro:
+      "In St. Gallen biete ich Menschen mit Migrationshintergrund Unterstützung bei Behördenangelegenheiten, Coaching für Jugendliche auf dem Weg in Lehre und Beruf und Sprachmittlung auf Arabisch und Aramäisch.",
+    local:
+      "St. Gallen ist die Hauptstadt des gleichnamigen Kantons und das Zentrum der Ostschweiz, bekannt für den Stiftsbezirk mit der Stiftsbibliothek. Viele kantonale Ämter haben hier ihren Sitz. Familien aus St. Gallen unterstütze ich online und bei Begleitungen nach Vereinbarung auch vor Ort.",
+    faq: {
+      q: "Ist eine Zusammenarbeit von St. Gallen aus überhaupt sinnvoll?",
+      a: "Ja. Den grössten Teil der Arbeit – Schreiben erklären, Formulare ausfüllen, Bewerbungen vorbereiten – erledigen wir problemlos online. Für Termine, bei denen ich dolmetschen soll, planen wir die Anreise im Voraus.",
+    },
+    description:
+      "St. Gallen: Unterstützung bei Behördenangelegenheiten online und vor Ort, Coaching für Jugendliche in Lehre und Beruf, Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "SG",
+  },
+  {
+    slug: "flawil",
+    name: "Flawil",
+    area: "zwischen Gossau und Uzwil",
+    intro:
+      "Für Familien in Flawil biete ich Unterstützung bei Briefen von Gemeinde, Schule und Versicherungen, Begleitung für Jugendliche bei der Lehrstellensuche und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Flawil liegt an der Bahnlinie zwischen St. Gallen und Wil und ist eine lebendige Gemeinde mit eigenem Gewerbe und Industrie. Ich unterstütze Menschen aus Flawil online oder bei einem persönlichen Treffen und erkläre Ihnen alles in Ruhe.",
+    faq: {
+      q: "Können wir das Gespräch aus Flawil auch am Abend führen?",
+      a: "Sagen Sie mir im Anfrageformular, wann Sie Zeit haben. Ich versuche, einen Termin zu finden, der zu Ihrem Arbeits- oder Schulalltag passt.",
+    },
+    description:
+      "Flawil SG: Hilfe bei Briefen von Gemeinde, Schule und Versicherungen, Lehrstellensuche für Jugendliche und Dolmetschen auf Arabisch, Termine nach Absprache.",
+    canton: "SG",
+  },
+  {
+    slug: "uznach",
+    name: "Uznach",
+    area: "in der Linthebene",
+    intro:
+      "In Uznach und im Linthgebiet helfe ich Ihnen bei Behördenschreiben und Formularen, begleite Jugendliche bei der Berufsplanung und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Uznach liegt in der Linthebene zwischen Rapperswil-Jona und dem Walensee und ist ein regionales Zentrum im Linthgebiet. Mit der Bahn ist der Ort gut angebunden. Ich unterstütze Menschen aus Uznach und den Nachbargemeinden online oder nach Absprache persönlich.",
+    faq: {
+      q: "Unterstützen Sie auch Menschen in den Gemeinden rund um Uznach?",
+      a: "Ja, zum Beispiel in Kaltbrunn, Schmerikon oder Benken. Die meisten Anliegen klären wir online, für Begleitungen vereinbaren wir einen Termin vor Ort.",
+    },
+    description:
+      "Uznach und Linthgebiet: Hilfe bei Behördenschreiben und Formularen, Berufsplanung für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "SG",
+  },
+  {
+    slug: "wattwil",
+    name: "Wattwil",
+    area: "im Toggenburg",
+    intro:
+      "Im Toggenburg rund um Wattwil unterstütze ich Familien bei administrativen Aufgaben, begleite Jugendliche in die Berufswelt und dolmetsche auf Arabisch und Aramäisch – meist online.",
+    local:
+      "Wattwil liegt an der Thur und ist das Zentrum des Toggenburgs, mit Kantonsschule und vielen Einkaufsmöglichkeiten für die ganze Region. Weil die Wege ins Mittelland länger sind, finden die meisten Gespräche online statt. Für Begleitungen planen wir den Termin gemeinsam.",
+    faq: {
+      q: "Begleiten Sie Jugendliche aus Wattwil auch bei der Entscheidung für die Kantonsschule?",
+      a: "Ja. Wir vergleichen den Weg über die Kantonsschule mit dem Weg über eine Lehre mit Berufsmaturität. Ihr Kind soll den Weg wählen, der zu ihm passt.",
+    },
+    description:
+      "Wattwil im Toggenburg: Unterstützung bei administrativen Aufgaben, Begleitung von Jugendlichen zwischen Kantonsschule und Lehre, Dolmetschen auf Arabisch.",
+    canton: "SG",
+  },
+  {
+    slug: "lichtensteig",
+    name: "Lichtensteig",
+    area: "im Toggenburg",
+    intro:
+      "Auch im kleinen Städtchen Lichtensteig gibt es Briefe, Formulare und Fragen zur Ausbildung, bei denen Unterstützung hilft. Ich erkläre, begleite und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Lichtensteig ist eines der kleinsten Städtchen der Schweiz und liegt mit seiner historischen Altstadt direkt neben Wattwil im Toggenburg. Ich unterstütze Menschen aus Lichtensteig online – einfach von zu Hause aus – und nach Absprache auch persönlich.",
+    faq: {
+      q: "Wie läuft ein Online-Gespräch aus Lichtensteig ab?",
+      a: "Sie erhalten von mir einen Link zu Google Meet. Zur vereinbarten Zeit klicken Sie darauf – mit Computer, Tablet oder Smartphone. Ihre Unterlagen können Sie mir vorher senden.",
+    },
+    description:
+      "Lichtensteig im Toggenburg: Unterstützung bei Briefen, Formularen und Ausbildungsfragen per Online-Gespräch, Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "SG",
+  },
+  {
+    slug: "einsiedeln",
+    name: "Einsiedeln",
+    area: "im Kanton Schwyz",
+    intro:
+      "Für Menschen in Einsiedeln biete ich Unterstützung bei Behördenbriefen und Anträgen, Coaching für Jugendliche bei der Lehrstellensuche und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Einsiedeln ist weit über die Schweiz hinaus für sein Benediktinerkloster bekannt und liegt am Sihlsee im Kanton Schwyz. Die Gemeinde ist flächenmässig gross und hat viele Ortsteile. Ich unterstütze Sie online und nach Absprache auch bei Terminen vor Ort.",
+    faq: {
+      q: "Kennen Sie die Abläufe im Kanton Schwyz?",
+      a: "Die Schweizer Behördenabläufe sind sich in vielen Kantonen ähnlich. Was im Kanton Schwyz anders ist, schauen wir gemeinsam anhand Ihrer Unterlagen nach – so bleiben Sie auf der sicheren Seite.",
+    },
+    description:
+      "Einsiedeln SZ: Unterstützung bei Behördenbriefen und Anträgen im Kanton Schwyz, Lehrstellensuche für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "SZ",
+  },
+  {
+    slug: "pfaeffikon-sz",
+    name: "Pfäffikon (SZ)",
+    area: "am oberen Zürichsee",
+    intro:
+      "In Pfäffikon SZ unterstütze ich Privatpersonen und Familien bei Schreiben von Bezirk, Gemeinde und Versicherungen. Jugendliche begleite ich in die Lehre, und ich dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Pfäffikon liegt am oberen Zürichsee im Bezirk Höfe und ist über den Seedamm direkt mit Rapperswil verbunden. Der Ort gehört zur Gemeinde Freienbach. Menschen aus Pfäffikon unterstütze ich online oder persönlich nach Vereinbarung.",
+    faq: {
+      q: "Ich arbeite in Zürich und wohne in Pfäffikon SZ. Wo bin ich steuerpflichtig?",
+      a: "In der Regel am Wohnort, also im Kanton Schwyz. Ich helfe Ihnen, die Schreiben des Steueramts zu verstehen und die Unterlagen für die Steuererklärung zu ordnen. Eine Steuerberatung biete ich nicht an.",
+    },
+    description:
+      "Pfäffikon SZ am Zürichsee: Hilfe bei Schreiben von Bezirk, Gemeinde, Steueramt und Versicherungen, Jugendcoaching und Dolmetschen auf Arabisch.",
+    canton: "SZ",
+  },
+  {
+    slug: "freienbach",
+    name: "Freienbach",
+    area: "im Bezirk Höfe",
+    intro:
+      "Für Menschen in Freienbach, Wilen und Bäch biete ich verständliche Hilfe bei Behördenangelegenheiten, Coaching für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Die Gemeinde Freienbach umfasst die Dörfer Freienbach, Pfäffikon, Wilen und Bäch am oberen Zürichsee. Auch die Insel Ufenau gehört dazu. Ich unterstütze Familien aus der ganzen Gemeinde online oder persönlich, je nachdem, was für Sie einfacher ist.",
+    faq: {
+      q: "Helfen Sie in Freienbach auch bei Anträgen für Prämienverbilligung?",
+      a: "Ja. Ich erkläre Ihnen, welche Unterlagen nötig sind, und helfe beim Ausfüllen des Antrags. Ob Sie Anspruch haben, entscheidet die zuständige Stelle.",
+    },
+    description:
+      "Freienbach, Wilen und Bäch: Hilfe bei Behördenangelegenheiten und Anträgen wie der Prämienverbilligung, Jugendcoaching und Dolmetschen auf Arabisch.",
+    canton: "SZ",
+  },
+  {
+    slug: "schwyz",
+    name: "Schwyz",
+    area: "im Kantonshauptort Schwyz",
+    intro:
+      "In Schwyz helfe ich Ihnen, Schreiben von Kanton und Gemeinde zu verstehen und richtig zu beantworten. Jugendliche begleite ich bei der Berufswahl, und bei Gesprächen dolmetsche ich auf Arabisch und Aramäisch.",
+    local:
+      "Schwyz ist Hauptort des gleichnamigen Kantons und liegt am Fuss der beiden Mythen. Hier werden im Bundesbriefmuseum wichtige Dokumente zur Geschichte der Schweiz aufbewahrt. Viele kantonale Stellen sind in Schwyz angesiedelt. Ich unterstütze Sie online und nach Absprache vor Ort.",
+    faq: {
+      q: "Können Sie mir in Schwyz helfen, auf einen Brief zu antworten?",
+      a: "Ja. Wir besprechen, was im Brief verlangt wird, und formulieren gemeinsam eine klare Antwort. Sie unterschreiben und senden sie selbst – so behalten Sie die Kontrolle.",
+    },
+    description:
+      "Schwyz: Schreiben von Kanton und Gemeinde verstehen und gemeinsam beantworten, Berufswahl für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "SZ",
+  },
+  {
+    slug: "kuessnacht-am-rigi",
+    name: "Küssnacht am Rigi",
+    area: "am Vierwaldstättersee",
+    intro:
+      "In Küssnacht am Rigi unterstütze ich Familien und Einzelpersonen bei Behördenangelegenheiten, begleite Jugendliche bei der Lehrstellensuche und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Küssnacht liegt am nördlichen Arm des Vierwaldstättersees zwischen Rigi und Luzern und bildet einen eigenen Bezirk im Kanton Schwyz. Bekannt ist der Ort durch die Hohle Gasse aus der Tell-Sage. Nicht zu verwechseln mit Küsnacht am Zürichsee – für beide Orte biete ich meine Unterstützung an.",
+    faq: {
+      q: "Viele meiner Termine sind in Luzern, ich wohne aber in Küssnacht. Ist das ein Problem?",
+      a: "Nein. Ich helfe Ihnen bei Schreiben aus beiden Kantonen. Wichtig ist nur, dass wir wissen, welche Stelle zuständig ist – das klären wir gemeinsam anhand Ihrer Unterlagen.",
+    },
+    description:
+      "Küssnacht am Rigi SZ: Unterstützung bei Behördenangelegenheiten aus Schwyz und Luzern, Lehrstellensuche für Jugendliche, Dolmetschen auf Arabisch.",
+    canton: "SZ",
+  },
+  {
+    slug: "baar",
+    name: "Baar",
+    area: "im Kanton Zug",
+    intro:
+      "Für Menschen in Baar biete ich Unterstützung bei Briefen von Gemeinde, Kanton und Versicherungen, Coaching für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Baar grenzt direkt an die Stadt Zug und ist eine der grössten Gemeinden im Kanton. Viele internationale Unternehmen haben hier ihren Sitz, entsprechend vielfältig ist die Bevölkerung. Ich unterstütze Familien aus Baar online oder bei persönlichen Treffen nach Vereinbarung.",
+    faq: {
+      q: "Wir sind als Familie neu nach Baar gezogen. Wie können Sie helfen?",
+      a: "Ich erkläre Ihnen die wichtigsten Abläufe rund um Gemeinde, Schule und Krankenkasse und helfe bei den ersten Formularen. Auf Wunsch begleite ich Sie zu Gesprächen und dolmetsche auf Arabisch oder Aramäisch.",
+    },
+    description:
+      "Baar ZG: Hilfe für neu zugezogene Familien bei Gemeinde, Schule und Krankenkasse, Jugendcoaching und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "ZG",
+  },
+  {
+    slug: "cham",
+    name: "Cham",
+    area: "am Zugersee",
+    intro:
+      "In Cham helfe ich Ihnen, Schreiben von Ämtern und Versicherungen zu verstehen und fristgerecht zu erledigen. Jugendliche begleite ich bei der Berufswahl, und ich dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Cham liegt am Nordufer des Zugersees, wo die Lorze aus dem See fliesst. Die Gemeinde ist in den letzten Jahren stark gewachsen, viele Familien sind neu hierhergezogen. Ich unterstütze Menschen aus Cham online oder persönlich und nehme mir Zeit für jede Frage.",
+    faq: {
+      q: "Können Sie mir in Cham helfen, mich bei der Gemeinde anzumelden?",
+      a: "Ja. Ich erkläre Ihnen, welche Unterlagen Sie für die Anmeldung brauchen, und helfe beim Ausfüllen der Formulare. Auf Wunsch begleite ich Sie zum Termin.",
+    },
+    description:
+      "Cham am Zugersee: Schreiben von Ämtern verstehen, Hilfe bei der Anmeldung in der Gemeinde, Berufswahl für Jugendliche und Dolmetschen auf Arabisch.",
+    canton: "ZG",
+  },
+  {
+    slug: "steinhausen",
+    name: "Steinhausen",
+    area: "im Kanton Zug",
+    intro:
+      "Für Familien in Steinhausen biete ich Hilfe bei Behördenbriefen und Anträgen, Begleitung für Jugendliche auf dem Weg in die Lehre und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Steinhausen liegt zwischen Zug, Baar und Cham und ist eine kompakte Gemeinde mit kurzen Wegen. Mit der S-Bahn ist Zug in wenigen Minuten erreichbar. Ich unterstütze Menschen aus Steinhausen online oder bei einem persönlichen Treffen nach Absprache.",
+    faq: {
+      q: "Mein Kind braucht Hilfe beim Lebenslauf. Bieten Sie das in Steinhausen an?",
+      a: "Ja. Wir gestalten den Lebenslauf gemeinsam übersichtlich und vollständig – mit Foto, Schulbildung, Schnupperlehren und Hobbys. Danach folgt das passende Motivationsschreiben.",
+    },
+    description:
+      "Steinhausen ZG: Hilfe bei Behördenbriefen und Anträgen, Lebenslauf und Bewerbung für Jugendliche auf dem Weg in die Lehre, Dolmetschen auf Arabisch.",
+    canton: "ZG",
+  },
+  {
+    slug: "luzern",
+    name: "Luzern",
+    area: "in der Zentralschweiz",
+    intro:
+      "In Luzern unterstütze ich Menschen mit Migrationshintergrund bei Behördenangelegenheiten, begleite Jugendliche bei der beruflichen Zukunftsplanung und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Luzern ist die Hauptstadt des gleichnamigen Kantons und das Zentrum der Zentralschweiz, bekannt für die Kapellbrücke und den Vierwaldstättersee. Viele kantonale Ämter haben hier ihren Sitz. Familien aus Luzern unterstütze ich online und nach Vereinbarung auch bei Terminen vor Ort.",
+    faq: {
+      q: "Ich wohne in Luzern. Wie läuft die Zusammenarbeit über die Distanz?",
+      a: "Sie senden mir Ihre Unterlagen, und wir besprechen sie über Google Meet. Briefe erklären, Formulare ausfüllen und Bewerbungen vorbereiten klappt so sehr gut. Begleitungen vor Ort planen wir im Voraus.",
+    },
+    description:
+      "Luzern: Unterstützung bei Behördenangelegenheiten online und vor Ort, berufliche Zukunftsplanung für Jugendliche und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "LU",
+  },
+  {
+    slug: "emmen",
+    name: "Emmen",
+    area: "bei Luzern",
+    intro:
+      "In Emmen und Emmenbrücke begleite ich Familien aus vielen Herkunftsländern im Alltag mit Ämtern, Schule und Versicherungen. Jugendlichen helfe ich bei der Lehrstellensuche, und ich dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Emmen grenzt nördlich an die Stadt Luzern und ist eine der grössten Gemeinden des Kantons. Mit Emmenbrücke und weiteren Ortsteilen ist sie sehr vielfältig. Gerade für Familien, die neu im Kanton Luzern sind, erkläre ich die wichtigsten Abläufe verständlich und in ihrer Sprache.",
+    faq: {
+      q: "Helfen Sie Familien in Emmen bei Anmeldungen für Kita oder Schule?",
+      a: "Ja. Ich erkläre Ihnen die Anmeldeformulare, helfe beim Ausfüllen und beim Zusammenstellen der Unterlagen. Bei Gesprächen mit Schule oder Kita dolmetsche ich auf Wunsch.",
+    },
+    description:
+      "Emmen und Emmenbrücke: Hilfe für Familien bei Ämtern, Kita- und Schulanmeldungen, Lehrstellensuche für Jugendliche und Dolmetschen auf Arabisch.",
+    canton: "LU",
+  },
+  {
+    slug: "kriens",
+    name: "Kriens",
+    area: "am Fuss des Pilatus",
+    intro:
+      "Für Menschen in Kriens biete ich Unterstützung bei Briefen, Formularen und Anträgen, Coaching für Jugendliche bei Berufswahl und Bewerbung und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Kriens liegt am Fuss des Pilatus und grenzt direkt an die Stadt Luzern. Die Stadt ist in den letzten Jahren stark gewachsen. Ich unterstütze Familien aus Kriens online oder bei persönlichen Treffen nach Vereinbarung – mit Geduld und klaren Erklärungen.",
+    faq: {
+      q: "Ich habe in Kriens eine Mahnung erhalten. Was soll ich tun?",
+      a: "Zuerst schauen wir gemeinsam, worum es geht und ob die Forderung stimmt. Danach überlegen wir die nächsten Schritte, zum Beispiel eine Zahlung oder eine Rückfrage. Eine Schuldenberatung oder Rechtsberatung biete ich nicht an.",
+    },
+    description:
+      "Kriens LU: Hilfe bei Briefen, Mahnungen, Formularen und Anträgen, Coaching für Jugendliche bei Berufswahl und Bewerbung, Dolmetschen auf Arabisch.",
+    canton: "LU",
+  },
+  {
+    slug: "ebikon",
+    name: "Ebikon",
+    area: "im Rontal",
+    intro:
+      "In Ebikon helfe ich Familien bei Schreiben von Gemeinde, Schule und Ämtern und begleite Jugendliche bei der Suche nach einer Lehrstelle. Bei wichtigen Gesprächen dolmetsche ich auf Arabisch und Aramäisch.",
+    local:
+      "Ebikon liegt im Rontal gleich östlich von Luzern und ist durch die Mall of Switzerland weit herum bekannt. Viele Betriebe in der Region bilden Lernende aus. Ich unterstütze Menschen aus Ebikon online oder persönlich nach Absprache.",
+    faq: {
+      q: "Helfen Sie Jugendlichen aus Ebikon, Lehrstellen im Detailhandel zu finden?",
+      a: "Ja. Wir suchen offene Lehrstellen, zum Beispiel im Detailhandel oder in anderen Berufen, und bereiten die Bewerbungen vor. Auch das Vorstellungsgespräch üben wir gemeinsam.",
+    },
+    description:
+      "Ebikon im Rontal: Hilfe bei Schreiben von Gemeinde und Schule, Lehrstellensuche für Jugendliche etwa im Detailhandel und Dolmetschen auf Arabisch.",
+    canton: "LU",
+  },
+  {
+    slug: "basel",
+    name: "Basel",
+    area: "am Rheinknie",
+    intro:
+      "In Basel unterstütze ich Privatpersonen und Familien bei Behördenbriefen und Anträgen, begleite Jugendliche in Ausbildung und Beruf und dolmetsche auf Arabisch und Aramäisch.",
+    local:
+      "Basel liegt am Rheinknie im Dreiländereck zwischen der Schweiz, Deutschland und Frankreich. Der Kanton Basel-Stadt hat eigene Ämter und Abläufe, die für neu Zugezogene oft ungewohnt sind. Ich unterstütze Sie hauptsächlich online und begleite Sie bei wichtigen Terminen nach Absprache.",
+    faq: {
+      q: "Ist der Kanton Basel-Stadt anders organisiert als andere Kantone?",
+      a: "Ja, in Basel-Stadt übernimmt der Kanton viele Aufgaben, die anderswo bei der Gemeinde liegen. Ich helfe Ihnen herauszufinden, welche Stelle für Ihr Anliegen zuständig ist.",
+    },
+    description:
+      "Basel: Unterstützung bei Behördenbriefen und Anträgen in Basel-Stadt, zuständige Stellen finden, Jugendcoaching und Dolmetschen auf Arabisch und Aramäisch.",
+    canton: "BS",
+  },
+  {
+    slug: "liestal",
+    name: "Liestal",
+    area: "im Kantonshauptort von Basel-Landschaft",
+    intro:
+      "Für Menschen in Liestal und im Baselbiet biete ich Hilfe bei Behördenangelegenheiten, Coaching für Jugendliche beim Berufseinstieg und Dolmetschen auf Arabisch und Aramäisch.",
+    local:
+      "Liestal ist Hauptort des Kantons Basel-Landschaft und liegt im Ergolztal südöstlich von Basel. Viele kantonale Verwaltungsstellen sind hier angesiedelt. Ich unterstütze Familien aus Liestal und Umgebung vor allem online und nach Vereinbarung auch persönlich.",
+    faq: {
+      q: "Können Sie mich aus Liestal zu einem Termin bei der kantonalen Verwaltung begleiten?",
+      a: "Ja, nach Absprache. Wir bereiten den Termin gemeinsam vor, damit Sie alle nötigen Unterlagen dabeihaben. Vor Ort dolmetsche ich auf Arabisch oder Aramäisch.",
+    },
+    description:
+      "Liestal und Baselbiet: Hilfe bei Behördenangelegenheiten, Begleitung zu Terminen bei der kantonalen Verwaltung, Jugendcoaching und Dolmetschen auf Arabisch.",
+    canton: "BL",
+  },
 ];
+
+/** Regions for grouping the city lists (footer menu, "Weitere Standorte"), in display order. */
+export const regions: { name: string; cantons: string[] }[] = [
+  { name: "Kanton Zürich", cantons: ["ZH"] },
+  { name: "Kanton Aargau", cantons: ["AG"] },
+  { name: "Zentralschweiz", cantons: ["ZG", "SZ", "LU"] },
+  { name: "Ostschweiz", cantons: ["SH", "TG", "SG"] },
+  { name: "Region Basel", cantons: ["BS", "BL"] },
+];
+
+/** Cities of a region, sorted alphabetically. */
+export const citiesInRegion = (region: { cantons: string[] }) =>
+  cities.filter((c) => region.cantons.includes(c.canton)).sort((a, b) => a.name.localeCompare(b.name, "de"));
+
+export const regionOf = (city: City) => regions.find((r) => r.cantons.includes(city.canton))!;
 
 export function findCity(slug: string): City | undefined {
   return cities.find((c) => c.slug === slug);

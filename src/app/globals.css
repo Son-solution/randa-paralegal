@@ -647,7 +647,10 @@ fieldset legend.lbl { margin-bottom:14px !important; }
 .cities-panel { position:absolute; left:-20px; bottom:calc(100% + 14px); z-index:30; width:min(580px,calc(100vw - 32px)); padding:22px 24px 20px; background:#0F2A45; border:1px solid rgba(212,160,23,.45); border-radius:var(--r-card); box-shadow:0 30px 60px -24px rgba(0,0,0,.6); opacity:0; visibility:hidden; transform:translateY(8px); transition:opacity .35s,transform .35s cubic-bezier(.2,.7,.2,1),visibility 0s .35s; text-align:left; }
 .cities-panel.is-open { opacity:1; visibility:visible; transform:none; transition:opacity .35s,transform .35s cubic-bezier(.2,.7,.2,1); }
 .cities-title { color:#D4A017; font-size:11px; padding-bottom:12px; margin-bottom:12px; border-bottom:1px solid rgba(212,160,23,.3); }
-.cities-panel ul { list-style:none; margin:0; padding:0 6px 0 0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px 18px; font-size:13.5px; max-height:min(52vh,440px); overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:rgba(212,160,23,.5) transparent; }
+.cities-scroll { padding:0 6px 0 0; max-height:min(52vh,440px); overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:rgba(212,160,23,.5) transparent; }
+.cities-region + .cities-region { margin-top:18px; }
+.cities-region-title { color:#D4A017; font-size:12px; font-weight:600; letter-spacing:.04em; margin-bottom:8px; }
+.cities-panel ul { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px 18px; font-size:13.5px; }
 @media (max-width:520px) { .cities-panel ul { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 .cities-panel a[aria-current="page"] { color:#D4A017; }
 /* Tablets and phones: the list opens as a sheet at the bottom of the screen, so it never runs off the edge */

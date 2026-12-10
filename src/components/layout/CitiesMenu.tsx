@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { cities, cityHref } from "@/config/cities";
+import { cityHref, citiesInRegion, regions } from "@/config/cities";
 
 /**
  * Footer entry "Standorte": opens a floating list with links to the city pages.
@@ -53,20 +53,29 @@ export default function CitiesMenu() {
       </button>
       <div id="cities-panel" className={`cities-panel${open ? " is-open" : ""}`}>
         <div className="eyebrow cities-title">Unterstützung vor Ort</div>
-        <ul>
-          <li>
-            <Link className="flink" href="/">
-              Zürich
-            </Link>
-          </li>
-          {cities.map((c) => (
-            <li key={c.slug}>
-              <Link className="flink" href={cityHref(c)} aria-current={pathname === cityHref(c) ? "page" : undefined}>
-                {c.name}
-              </Link>
-            </li>
+        <div className="cities-scroll">
+          {regions.map((r, i) => (
+            <div key={r.name} className="cities-region">
+              <div className="cities-region-title">{r.name}</div>
+              <ul>
+                {i === 0 ? (
+                  <li>
+                    <Link className="flink" href="/">
+                      Zürich
+                    </Link>
+                  </li>
+                ) : null}
+                {citiesInRegion(r).map((c) => (
+                  <li key={c.slug}>
+                    <Link className="flink" href={cityHref(c)} aria-current={pathname === cityHref(c) ? "page" : undefined}>
+                      {c.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
-        </ul>
+        </div>
       </div>
     </div>
   );
