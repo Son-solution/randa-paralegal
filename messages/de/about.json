@@ -1,0 +1,100 @@
+{
+  "About": {
+    "crumb": "Über mich",
+    "eyebrow": "Über mich",
+    "nameA": "Randa",
+    "nameB": "Kale",
+    "tagline": "Ihre Bridge-Builderin zwischen Sprachen, Behörden und Ihrer beruflichen Zukunft.",
+    "portraitAlt": "Porträt von Randa Kale",
+    "portraitRole": "Juristin · Paralegal (CAS FH)",
+    "welcome": {
+      "eyebrow": "Willkommen",
+      "title": "Schön, dass Sie hier sind",
+      "imgAlt": "Beraterin erklärt einer Klientin ein behördliches Schreiben (Symbolbild)",
+      "paragraphs": [
+        "Als qualifizierte Paralegal mit fundierter Erfahrung im Schweizer Rechtssystem und in der professionellen Jugend- und Integrationsförderung stehe ich Privatpersonen und Jugendlichen bei administrativen, schulischen und beruflichen Herausforderungen zur Seite.",
+        "Viele Menschen fühlen sich von Formularen, behördlichen Schreiben, Fristen oder der Berufswahl überfordert. Genau hier setze ich an: Ich bringe Ordnung, Klarheit und Struktur in Ihre Unterlagen und Verfahren.",
+        "Mit fachlicher Kompetenz, Diskretion und kulturellem Feingefühl unterstütze ich Sie dabei, Hürden im Alltag und auf dem Arbeitsmarkt zu überwinden – damit Sie sich in der Schweiz sicher und gestärkt bewegen können."
+      ]
+    },
+    "approach": {
+      "eyebrow": "Mein Ansatz",
+      "title": "Verstehen. Begleiten. <em>Zukunft gestalten.</em>",
+      "items": [
+        { "t": "Verstehen", "d": "Behördliche Schreiben, Abläufe und Gespräche verständlich machen – in einfachen Worten und, wenn nötig, in Ihrer Sprache." },
+        { "t": "Begleiten", "d": "Sie mit Ihrem Anliegen nicht allein lassen: beim Ordnen von Unterlagen, bei Terminen und bei den nächsten Schritten." },
+        { "t": "Zukunft gestalten", "d": "Jugendliche stärkenorientiert auf ihrem Weg in Ausbildung und Beruf unterstützen – Schritt für Schritt." }
+      ]
+    },
+    "career": {
+      "eyebrow": "Werdegang",
+      "title": "💼 Berufliche Erfahrung",
+      "jobTitle": "Jobcoach (Academia Education AG / Bereich Integration)",
+      "jobIntro": "In meiner Tätigkeit als Jobcoach in der Ganztagesstruktur Alpha (Bildungsangebot Auftakt) habe ich Jugendliche und junge Erwachsene intensiv auf ihrem Weg begleitet:",
+      "jobItems": [
+        { "t": "Berufswahl & Bewerbungsprozess:", "d": "Fundierte Beratung, Erkennen von Interessen und Kompetenzen sowie zielgerichtete Unterstützung bei Bewerbungen." },
+        { "t": "Bildungssystem & Arbeitsmarkt:", "d": "Verständliche Vermittlung des Schweizer Berufsbildungssystems, Erklärung von Arbeitsmarktanforderungen und Empfehlung von BIZ-Potenzialabklärungen oder INVOL." },
+        { "t": "Vermittlung von Anschlusslösungen:", "d": "Erfolgreiche Suche nach Lehrstellen und praktischen Ausbildungen (PRA) sowie Zusammenarbeit mit Sozialdiensten." },
+        { "t": "Individuelle Förderung:", "d": "Gezielte Unterstützung von Jugendlichen mit Lernschwierigkeiten oder individuellen Herausforderungen durch ein strukturiertes, motivierendes Konzept." }
+      ],
+      "stationsTitle": "Weitere berufliche Stationen",
+      "stations": [
+        { "role": "Sachbearbeiterin Unternehmensarchiv", "place": "AXA Versicherungen AG, Winterthur" },
+        { "role": "Assistant in der Liegenschaftsverwaltung / Property Management", "place": "ISS Facility Services AG" },
+        { "role": "Sachbearbeiterin Archivierung und Immobilien", "place": "ewz, Zürich" },
+        { "role": "Betreuerin", "place": "AOZ – Durchgangszentrum" },
+        { "role": "Praktikum Rechtsauskunft", "place": "Anwaltskollektiv, Zürich" },
+        { "role": "Rechtsanwältin & juristische Praxis", "place": "Syrien" }
+      ]
+    },
+    "engagement": {
+      "eyebrow": "Engagement",
+      "title": "🤝 Ehrenamtliches Engagement & Herzensangelegenheit",
+      "intro": "Ein wesentlicher Teil meiner menschlichen und praktischen Expertise beruht auf langjähriger, ehrenamtlicher Unterstützung für Bekannte, Verwandte und Familien in herausfordernden Lebenslagen:",
+      "items": [
+        { "icon": "🏛️", "t": "Behörden, Migration & Schweizer Recht:", "d": "Prüfung von Voraussetzungen für Aufenthaltsbewilligungen, Abklärung von Behördenentscheiden sowie Verfassen von offiziellen Schreiben und Rekursen." },
+        { "icon": "📄", "t": "Reisedokumente & Visa:", "d": "Erläuterung und Verfassen von Anträgen auf Rückreisevisa für Personen mit Status F sowie Briefe an das SEM (Staatssekretariat für Migration) zur Verlängerung von Reisedokumenten." },
+        { "icon": "🗣️", "t": "Dolmetschen & Sprachmittlung:", "d": "Sprachmittlung auf Arabisch und Aramäisch bei Arztbesuchen, Spitälern, auf Behörden und in Schulen." },
+        { "icon": "📄", "t": "Administrative Alltagshilfe:", "d": "Ausfüllen von Formularen, Vereinbaren von Terminen, direkter Kontakt mit Behörden und Aufsetzen von Kündigungen (z. B. für Wohnungen)." },
+        { "icon": "⚖️", "t": "Familiäre Angelegenheiten:", "d": "Zusammenstellung und Strukturierung von Unterlagen für Anwälte oder Mediatoren (z. B. bei Scheidung, Trennung, Unterhaltsberechnungen oder Sorgerechtsdokumenten)." },
+        { "icon": "🧭", "t": "Coaching & Integration im privaten Umfeld:", "d": "Empathische Begleitung und Motivation von Menschen bei der Stellensuche, Aus-/Weiterbildung und beim Überwinden des Gefühls von Fremdheit in der Schweiz." }
+      ]
+    },
+    "promise": {
+      "title": "Mein Versprechen an Sie:",
+      "text": "Ob im professionellen Coaching oder bei Ihren administrativen Anliegen – ich begegne Ihnen mit voller Diskretion, rechtlicher Sorgfalt und menschlicher Empathie. Lassen Sie uns Ihre Zukunft gemeinsam anpacken."
+    },
+    "principles": {
+      "eyebrow": "Arbeitsweise",
+      "title": "Worauf Sie sich verlassen können.",
+      "items": [
+        { "t": "Verständlich", "d": "Klare Sprache statt Amtsdeutsch – damit Sie wissen, worum es geht." },
+        { "t": "Nahbar", "d": "Persönlich ansprechbar, auf Deutsch, Arabisch oder Aramäisch." },
+        { "t": "Strukturiert", "d": "Ein klarer Ablauf, geordnete Unterlagen und nachvollziehbare nächste Schritte." },
+        { "t": "Transparent", "d": "Offen über die Grenzen meiner Arbeit: keine Rechtsberatung, keine rechtliche Vertretung." }
+      ]
+    },
+    "languages": {
+      "imgAlt": "Blick über die Altstadt von Zürich und den See (Symbolbild)",
+      "eyebrow": "Sprachen & Region",
+      "title": "In Ihrer Sprache. In Ihrer Nähe.",
+      "items": [
+        { "t": "Deutsch", "d": "Beratung & Coaching" },
+        { "t": "Arabisch", "d": "Coaching & Sprachmittlung" },
+        { "t": "Aramäisch", "d": "Coaching & Sprachmittlung" }
+      ],
+      "text": "Termine finden online über Google Meet oder persönlich in Zürich und Umgebung statt. Den Treffpunkt vereinbaren wir jeweils individuell."
+    },
+    "areas": {
+      "eyebrow": "Leistungen",
+      "title": "Drei Bereiche aus einer Hand.",
+      "admin": "Formulare, Briefe und Schriftverkehr verstehen und erledigen.",
+      "youth": "Berufswahl, Bewerbung und Orientierung im Bildungssystem.",
+      "interp": "Verständigung auf Arabisch und Aramäisch."
+    },
+    "cta": {
+      "title": "Lernen wir uns <em>kennen.</em>",
+      "text": "Beschreiben Sie Ihr Anliegen in der Online-Anfrage. Gerne klären wir alles Weitere in einem Erstgespräch von 45 Minuten."
+    }
+  }
+}

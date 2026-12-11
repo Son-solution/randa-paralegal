@@ -1,19 +1,24 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import NextLink from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { usePathname } from "next/navigation";
+import { useTranslations } from "next-intl";
+import { Link, usePathname } from "@/i18n/navigation";
 import { routes, services, type PageKey } from "@/config/navigation";
+import type { Locale } from "@/i18n/routing";
+import LanguageSwitcher from "./LanguageSwitcher";
 
-type Props = { current: PageKey };
+type Props = { current: PageKey; langLinks: Record<Locale, string> };
 
 /** Sticky ivory header with dropdown, navy CTA and full-width mobile menu (≤ 1120 px). */
-export default function Header({ current }: Props) {
+export default function Header({ current, langLinks }: Props) {
   const [open, setOpen] = useState(false);
   const [panelMax, setPanelMax] = useState<number | null>(null);
   const headerRef = useRef<HTMLElement>(null);
   const btnRef = useRef<HTMLButtonElement>(null);
+  const t = useTranslations("Header");
+  const tc = useTranslations("Common");
   const pathname = usePathname();
   const onHome = current === "home";
 
@@ -61,9 +66,12 @@ export default function Header({ current }: Props) {
   }, [open]);
 
   const close = () => setOpen(false);
+  // On the home page these links jump within the page (plain anchors); elsewhere they lead to the
+  // home page of the current language.
+  const HomeAnchor = (onHome ? NextLink : Link) as typeof NextLink;
   const homeHref = onHome ? "#start" : routes.home;
-  const servicesHref = onHome ? "#leistungen" : "/#leistungen";
-  const faqHref = onHome ? "#faq" : "/#faq";
+  const servicesHref = onHome ? "#leistungen" : { pathname: routes.home, hash: "leistungen" };
+  const faqHref = onHome ? "#faq" : { pathname: routes.home, hash: "faq" };
   const isService = current === "admin" || current === "youth" || current === "interp";
 
   return (
@@ -80,10 +88,10 @@ export default function Header({ current }: Props) {
         className="wrap hdr-in"
         style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "24px", minHeight: "90px" }}
       >
-        <Link
+        <HomeAnchor
           className="logo"
           href={homeHref}
-          aria-label="Randa Paralegal Services – zur Startseite"
+          aria-label={t("logoLabel")}
           style={{ display: "block", lineHeight: 0, flexShrink: 0 }}
         >
           <Image
@@ -94,30 +102,30 @@ export default function Header({ current }: Props) {
             priority
             style={{ height: "58px", width: "auto", display: "block" }}
           />
-        </Link>
+        </HomeAnchor>
 
-        <nav className="dnav" aria-label="Hauptnavigation" style={{ display: "flex", alignItems: "center", gap: "34px" }}>
-          <Link
+        <nav className="dnav" aria-label={t("mainNav")} style={{ display: "flex", alignItems: "center", gap: "34px" }}>
+          <HomeAnchor
             className={`navlink${current === "home" ? " is-active" : ""}`}
             href={homeHref}
             aria-current={current === "home" ? "page" : undefined}
           >
-            Startseite
-          </Link>
+            {t("home")}
+          </HomeAnchor>
           <Link
             className={`navlink${current === "about" ? " is-active" : ""}`}
             href={routes.about}
             aria-current={current === "about" ? "page" : undefined}
           >
-            Über mich
+            {t("about")}
           </Link>
           <div className="dd">
-            <Link className={`navlink${isService ? " is-active" : ""}`} href={servicesHref}>
-              Leistungen{" "}
+            <HomeAnchor className={`navlink${isService ? " is-active" : ""}`} href={servicesHref}>
+              {t("services")}{" "}
               <svg className="chev" aria-hidden="true" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#8A6508" strokeWidth="1.3">
                 <path d="M1.5 3.5L5 7l3.5-3.5"></path>
               </svg>
-            </Link>
+            </HomeAnchor>
             <div className="ddp">
               <div
                 style={{
@@ -143,10 +151,10 @@ export default function Header({ current }: Props) {
                         className="ddt serif"
                         style={{ display: "block", fontSize: "21px", fontWeight: 600, lineHeight: 1.2, transition: "color .3s" }}
                       >
-                        {s.title}
+                        {tc("serviceTitles." + s.key)}
                       </span>
                       <span style={{ display: "block", fontSize: "13px", color: "#4A5563", lineHeight: 1.5, marginTop: "3px" }}>
-                        {s.teaser}
+                        {tc("serviceTeasers." + s.key)}
                       </span>
                     </span>
                   </Link>
@@ -154,9 +162,9 @@ export default function Header({ current }: Props) {
               </div>
             </div>
           </div>
-          <Link className="navlink" href={faqHref}>
-            Häufige Fragen
-          </Link>
+          <HomeAnchor className="navlink" href={faqHref}>
+            {t("faq")}
+          </HomeAnchor>
           <Link
             className="btn btn-navy"
             href={routes.intake}
@@ -168,9 +176,12 @@ export default function Header({ current }: Props) {
               ...(current === "intake" ? { borderBottom: "2px solid #D4A017" } : {}),
             }}
           >
-            Anfrage &amp; Termin
+            {t("intake")}
           </Link>
         </nav>
+
+        {/* Desktop language switcher: a slim line in the header corner, outside the navigation row */}
+        <LanguageSwitcher links={langLinks} variant="bar" />
 
         <button
           ref={btnRef}
@@ -178,7 +189,7 @@ export default function Header({ current }: Props) {
           type="button"
           aria-expanded={open}
           aria-controls="mobile-menu"
-          aria-label={open ? "Menü schliessen" : "Menü öffnen"}
+          aria-label={open ? t("menuClose") : t("menuOpen")}
           onClick={() => setOpen((o) => !o)}
           style={{
             width: "48px",
@@ -209,7 +220,7 @@ export default function Header({ current }: Props) {
           <nav
             id="mobile-menu"
             className="mpanel"
-            aria-label="Mobile Navigation"
+            aria-label={t("mobileNav")}
             style={{
               position: "absolute",
               left: 0,
@@ -225,17 +236,18 @@ export default function Header({ current }: Props) {
             }}
           >
             <div className="wrap" style={{ paddingTop: "12px", paddingBottom: "32px", display: "flex", flexDirection: "column" }}>
-              <Link className="mlink" href={homeHref} onClick={close} aria-current={current === "home" ? "page" : undefined}>
-                Startseite
+              <LanguageSwitcher links={langLinks} variant="list" onNavigate={close} />
+              <HomeAnchor className="mlink" href={homeHref} onClick={close} aria-current={current === "home" ? "page" : undefined}>
+                {t("home")}
                 {current === "home" ? <CurrentDot /> : null}
-              </Link>
+              </HomeAnchor>
               <Link className="mlink" href={routes.about} onClick={close} aria-current={current === "about" ? "page" : undefined}>
-                Über mich
+                {t("about")}
                 {current === "about" ? <CurrentDot /> : null}
               </Link>
               <div style={{ padding: "18px 0 10px", borderBottom: "1px solid #E4DCCB" }}>
                 <div className="eyebrow" style={{ color: "#8A6508", fontSize: "11px", marginBottom: "4px" }}>
-                  Leistungen
+                  {t("services")}
                 </div>
                 {services.map((s) => (
                   <Link
@@ -249,15 +261,15 @@ export default function Header({ current }: Props) {
                     <span className="serif" aria-hidden="true" style={{ color: "#8A6508", fontStyle: "italic", width: "26px" }}>
                       {s.num}
                     </span>
-                    {s.title}
+                    {tc("serviceTitles." + s.key)}
                   </Link>
                 ))}
               </div>
-              <Link className="mlink" href={faqHref} onClick={close}>
-                Häufige Fragen
-              </Link>
+              <HomeAnchor className="mlink" href={faqHref} onClick={close}>
+                {t("faq")}
+              </HomeAnchor>
               <Link className="mlink" href={routes.contact} onClick={close} aria-current={current === "contact" ? "page" : undefined}>
-                Kontakt
+                {t("contact")}
                 {current === "contact" ? <CurrentDot /> : null}
               </Link>
               <Link
@@ -267,13 +279,13 @@ export default function Header({ current }: Props) {
                 aria-current={current === "intake" ? "page" : undefined}
                 style={{ marginTop: "26px", width: "100%" }}
               >
-                Anfrage &amp; Termin{" "}
+                {t("intake")}{" "}
                 <span className="arr" aria-hidden="true">
                   →
                 </span>
               </Link>
               <p style={{ margin: "18px 0 0", fontSize: "13px", color: "#4A5563", textAlign: "center" }}>
-                Deutsch · Arabisch · Aramäisch · Zürich und Umgebung
+                {t("mobileFoot")}
               </p>
             </div>
           </nav>

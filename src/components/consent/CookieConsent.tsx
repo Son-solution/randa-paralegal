@@ -1,7 +1,8 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { routes } from "@/config/navigation";
 import { site } from "@/config/site";
 import { disableAnalytics, loadAnalytics, OPEN_EVENT, readConsent, storeConsent, type Consent } from "@/lib/consent";
@@ -11,6 +12,7 @@ import { disableAnalytics, loadAnalytics, OPEN_EVENT, readConsent, storeConsent,
  * via "Cookie-Einstellungen" in the footer. Both choices are equally prominent.
  */
 export default function CookieConsent() {
+  const t = useTranslations("Consent");
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -35,7 +37,7 @@ export default function CookieConsent() {
   return (
     <div
       role="region"
-      aria-label="Cookie-Einstellungen"
+      aria-label={t("region")}
       style={{
         position: "fixed",
         left: "clamp(12px, 3vw, 32px)",
@@ -54,23 +56,25 @@ export default function CookieConsent() {
         flexWrap: "wrap",
         alignItems: "center",
         gap: "16px 24px",
-        fontFamily: "Montserrat, system-ui, -apple-system, 'Segoe UI', sans-serif",
+        fontFamily: "var(--font-sans)",
       }}
     >
       <p style={{ margin: 0, flex: "1 1 320px", fontSize: "14px", lineHeight: 1.6, color: "#2B3644" }}>
-        Mit Ihrer Einwilligung verwende ich <b style={{ color: "#163A5F" }}>Google Analytics</b>, um zu verstehen, wie die Website genutzt wird. Dabei werden
-        Cookies gesetzt und Daten an Google (auch in die USA) übermittelt. Mehr dazu in der{" "}
-        <Link href={routes.cookies} style={{ color: "#8A6508" }}>
-          Cookie-Richtlinie
-        </Link>
-        .
+        {t.rich("text", {
+          b: (chunks) => <b style={{ color: "#163A5F" }}>{chunks}</b>,
+          link: (chunks) => (
+            <Link href={routes.cookies} style={{ color: "#8A6508" }}>
+              {chunks}
+            </Link>
+          ),
+        })}
       </p>
       <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
         <button className="btn btn-line" type="button" onClick={() => decide("denied")} style={{ minHeight: "46px", padding: "0 22px" }}>
-          Ablehnen
+          {t("deny")}
         </button>
         <button className="btn btn-navy" type="button" onClick={() => decide("granted")} style={{ minHeight: "46px", padding: "0 22px" }}>
-          Akzeptieren
+          {t("accept")}
         </button>
       </div>
     </div>

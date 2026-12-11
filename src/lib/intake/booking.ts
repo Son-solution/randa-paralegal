@@ -9,6 +9,7 @@
 import { booking } from "@/config/booking";
 import type { SlotState } from "./constants";
 import { addDays, daysBetween, daysInMonth, dow, isoFrom, zurichNow } from "./dates";
+import { de, type IntakeText } from "./text";
 
 export type Format = "online" | "vorort";
 
@@ -35,19 +36,19 @@ export function slotsFor(iso: string, format: string): Slot[] {
   return out;
 }
 
-export function dayInfo(iso: string, format: string): DayInfo {
+export function dayInfo(iso: string, format: string, tx: IntakeText = de): DayInfo {
   const now = zurichNow();
-  if (iso < now.iso) return { av: false, kind: "past", reason: "vergangen" };
-  if (!booking.hours[dow(iso)]) return { av: false, kind: "na", reason: "Wochenende, geschlossen" };
-  if (iso > addDays(now.iso, booking.horizonDays)) return { av: false, kind: "na", reason: "noch nicht buchbar" };
+  if (iso < now.iso) return { av: false, kind: "past", reason: tx.cal.past };
+  if (!booking.hours[dow(iso)]) return { av: false, kind: "na", reason: tx.cal.weekend };
+  if (iso > addDays(now.iso, booking.horizonDays)) return { av: false, kind: "na", reason: tx.cal.notYet };
   const slots = slotsFor(iso, format);
   if (!slots.some((x) => !x.disabled)) {
     // Every slot is inside the minimum notice period (e.g. today or tomorrow morning).
     if (slots.every((x) => x.state === "past"))
-      return { av: false, kind: "na", reason: (iso === now.iso ? "heute, " : "") + "Termine nur mit " + booking.minNoticeHours + " Stunden Vorlauf" };
-    return { av: false, kind: "na", reason: "keine Zeiten verfügbar" };
+      return { av: false, kind: "na", reason: tx.cal.notice(iso === now.iso, booking.minNoticeHours) };
+    return { av: false, kind: "na", reason: tx.cal.none };
   }
-  return { av: true, kind: "av", reason: "Zeiten verfügbar" };
+  return { av: true, kind: "av", reason: tx.cal.available };
 }
 
 /** True while the chosen slot ("HH:00") on `iso` can still be booked. */

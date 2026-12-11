@@ -1,0 +1,71 @@
+{
+  "Interp": {
+    "crumb": "Interpreting & Language Support",
+    "eyebrow": "Service III",
+    "titleA": "Interpreting &",
+    "titleB": "Language Support",
+    "languages": "Arabic and Aramaic",
+    "intro": "Language barriers often lead to misunderstandings. I ensure clear, trustworthy communication between individuals, authorities and institutions.",
+    "heroCta": "Request interpreting",
+    "ctaSecondary": "View services",
+    "imgAlt": "Two women talking at a meeting table (illustrative image)",
+    "pairsLabel": "Language combinations",
+    "pairA": "German",
+    "pairAnd": "and",
+    "pairB1": "Arabic",
+    "pairB2": "Aramaic",
+    "forms": {
+      "eyebrow": "Services",
+      "title": "Spoken and written.",
+      "aTitle": "Accompaniment to appointments",
+      "aText": "So that important conversations succeed – effortless communication on site.",
+      "aItems": ["Appointments with authorities, schools and social services", "Meetings with institutions", "Parent–teacher meetings and appointments about training"],
+      "bTitle": "Translation of simple documents",
+      "bText": "So that you understand what a letter says – or can make yourself understood.",
+      "bItems": ["Letters and notices", "Forms", "Short texts from everyday life, school and training", "Trustworthy translation at native-speaker level (Arabic & Aramaic)"],
+      "certified": "If you need an officially certified translation, please ask in your request beforehand whether this is possible."
+    },
+    "audience": {
+      "eyebrow": "Who it is for",
+      "title": "For both sides of the conversation.",
+      "imgAlt": "Language mediator accompanying a patient during a doctor’s consultation (illustrative image)",
+      "items": [
+        { "t": "Individuals & families", "d": "Who want to be understood with certainty at appointments with public offices, schools or social services." },
+        { "t": "Schools, authorities & institutions", "d": "That need language mediation in Arabic or Aramaic for meetings with families." }
+      ]
+    },
+    "role": {
+      "eyebrow": "Role",
+      "title": "What language mediation means.",
+      "lead": "I convey the conversation so that everyone involved understands each other. I do not advise and I do not represent anyone.",
+      "noteEyebrow": "Important note",
+      "note": "The interpreting service is purely language mediation to avoid communication problems. No legal representation or advice is provided. The interpretation is carried out to the best of my knowledge and belief; details are set out in the terms and conditions."
+    },
+    "process": {
+      "eyebrow": "Process",
+      "title": "From request to conversation.",
+      "boxEyebrow": "Please include in your request",
+      "boxText": "Date and time · place · expected duration · language or language variety · topic in key words",
+      "step": "Step {n}",
+      "items": [
+        { "t": "Request", "d": "You give the appointment, place and topic – or upload the document that needs to be translated." },
+        { "t": "Clarification", "d": "I check availability and the language variety and get back to you." },
+        { "t": "Preparation", "d": "Brief information on the topic and the people involved helps me to support the conversation well." },
+        { "t": "Communication", "d": "At the appointment or with the translation: clear communication for everyone involved." }
+      ]
+    },
+    "faq": [
+      { "q": "Which language varieties do you cover?", "a": "Please state the desired language and, if known, the variety or dialect in your request. I will confirm in advance whether I can cover it." },
+      { "q": "Do you also give advice at appointments?", "a": "No. As an interpreter, I provide language mediation only. I do not advise and I do not legally represent anyone." },
+      { "q": "Can a school or authority submit the request?", "a": "Yes. Institutions submit the request for their own appointment and state the date, place, duration and topic." }
+    ],
+    "more": {
+      "admin": "Understanding and dealing with forms, letters and correspondence.",
+      "youth": "Career choice, applications and guidance on the Swiss education system."
+    },
+    "cta": {
+      "title": "So that you are <em>understood.</em>",
+      "text": "Give the appointment, place and language in the online request – or upload the document that needs to be translated."
+    }
+  }
+}

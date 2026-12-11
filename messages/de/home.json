@@ -1,0 +1,129 @@
+{
+  "Home": {
+    "hero": {
+      "h1": "Randa Paralegal Services · {place}",
+      "l1": "Verstehen.",
+      "l2": "Begleiten.",
+      "l3": "Zukunft gestalten.",
+      "tagline": "Administrative Unterstützung · Jugendcoaching · Dolmetschen auf Arabisch und Aramäisch – in {placeArea}.",
+      "intro": "Ich unterstütze Privatpersonen, Familien und Jugendliche mit Migrationshintergrund bei administrativen Orientierungsfragen, bei der beruflichen Zukunftsplanung und überall dort, wo Sprache zur Hürde wird – verständlich, nahbar und strukturiert.",
+      "cta": "Jetzt Erstgespräch vereinbaren",
+      "ctaServices": "Leistungen ansehen",
+      "imgAlt": "Helles Büro mit Blick über die Altstadt von Zürich und den See (Symbolbild)",
+      "floatEyebrow": "Termine",
+      "floatTitle": "Online über Google Meet oder persönlich in {placeArea}.",
+      "floatNote": "45 Minuten · eine Anfrage, auch für mehrere Anliegen"
+    },
+    "services": {
+      "eyebrow": "01 — Leistungen",
+      "title": "Drei Bereiche. Eine Ansprechperson.",
+      "text": "Verwaltung, Ausbildung und Sprache hängen im Alltag oft zusammen. Deshalb können Sie mich für einen einzelnen Bereich beauftragen – oder mehrere Anliegen in einer Anfrage verbinden.",
+      "admin": {
+        "alt": "Hände füllen am Schreibtisch ein Formular aus (Symbolbild)",
+        "title": "Administrative Unterstützung",
+        "text": "Struktur in Behörden- und Formularangelegenheiten. Ich helfe Ihnen, Schreiben, Dokumente und Anträge zu verstehen und korrekt zu erledigen.",
+        "items": ["Formulare und Anträge ausfüllen", "Behördliche Briefe verständlich erklärt", "Allgemeinen Schriftverkehr erstellen", "Persönliche Unterlagen ordnen"],
+        "note": "Ohne Rechtsberatung",
+        "aria": "Mehr erfahren über Administrative Unterstützung"
+      },
+      "youth": {
+        "alt": "Gespräch mit einem Jugendlichen über Berufswahl (Symbolbild)",
+        "title": "Jugendcoaching & Berufsorientierung",
+        "text": "Schritt für Schritt in die berufliche Zukunft – individuell, stärkenorientiert und mit Blick auf das Schweizer Bildungssystem.",
+        "items": ["Stärken, Interessen und passende Berufsfelder", "Lebenslauf und Motivationsschreiben", "Schnupperlehren, Praktika und Lehrstellensuche", "Vorbereitung auf Vorstellungsgespräche"],
+        "note": "Deutsch · Arabisch · Aramäisch",
+        "aria": "Mehr erfahren über Jugendcoaching und Berufsorientierung"
+      },
+      "interp": {
+        "alt": "Zwei Frauen im Gespräch an einem Besprechungstisch (Symbolbild)",
+        "title": "Dolmetschen & Sprachhilfe",
+        "text": "Verständigung auf Arabisch und Aramäisch – damit wichtige Gespräche und Schreiben nicht an der Sprache scheitern.",
+        "items": ["Begleitung zu Behörden, Schulen und Sozialdiensten", "Elterngespräche und Termine zur Ausbildung", "Übersetzung einfacher Briefe, Mitteilungen und Formulare"],
+        "note": "Reine Sprachmittlung",
+        "aria": "Mehr erfahren über Dolmetschen und Sprachhilfe"
+      }
+    },
+    "local": {
+      "eyebrow": "Vor Ort",
+      "title": "Unterstützung in {city} – {area}.",
+      "meet": "Termine finden online über Google Meet oder persönlich in {city} statt. Den genauen Treffpunkt vereinbaren wir individuell nach Ihrer Anfrage.",
+      "navLabel": "Weitere Standorte",
+      "more": "Weitere Standorte · {region}"
+    },
+    "limits": {
+      "eyebrow": "02 — Transparenz",
+      "title": "Klarheit beginnt mit ehrlichen Grenzen.",
+      "text": "Meine Arbeit ist administrative, organisatorische und sprachliche Unterstützung. Damit Sie von Anfang an wissen, was Sie erwarten dürfen – und was nicht.",
+      "items": [
+        { "t": "Keine Rechtsberatung", "d": "Meine Unterstützung ersetzt keine anwaltliche Konsultation." },
+        { "t": "Keine rechtliche Vertretung", "d": "Ich vertrete Sie nicht vor Gerichten oder Behörden. Beim Dolmetschen übernehme ich ausschliesslich die Sprachmittlung." },
+        { "t": "Kein Ersatz für Therapie", "d": "Coaching ist ein unterstützender Prozess und ersetzt keine psychologische, therapeutische oder medizinische Behandlung." }
+      ]
+    },
+    "audience": {
+      "eyebrow": "03 — Für wen",
+      "title": "Für Menschen, die in {place} ankommen, weitergehen oder verstanden werden möchten.",
+      "items": [
+        { "t": "Privatpersonen", "d": "die im Schweizer Behördenalltag den Überblick behalten und Schreiben sicher erledigen möchten." },
+        { "t": "Familien", "d": "mit Migrationshintergrund, die Unterstützung bei Sprache, Unterlagen und wichtigen Terminen suchen." },
+        { "t": "Jugendliche", "d": "die ihren Weg in Lehre, Ausbildung und Beruf finden und dabei an Selbstvertrauen gewinnen möchten." },
+        { "t": "Schulen & Institutionen", "d": "die für Gespräche mit Familien eine Sprachmittlung auf Arabisch oder Aramäisch benötigen." }
+      ]
+    },
+    "about": {
+      "portraitAlt": "Porträt von Randa Kale",
+      "eyebrow": "04 — Über mich",
+      "title": "Eine Ansprechperson für Sprache, Verwaltung und Zukunftsfragen.",
+      "p1": "Mein Name ist Randa Kale. Mit Randa Paralegal Services begleite ich Privatpersonen, Familien und Jugendliche {where} – verständlich, nahbar und strukturiert.",
+      "whereHome": "im Raum Zürich",
+      "whereCity": "in {city} und im ganzen Raum Zürich",
+      "p2": "Mein Angebot verbindet administrative Unterstützung, Jugendcoaching und Sprachmittlung auf Arabisch und Aramäisch aus einer Hand. So erklären Sie Ihr Anliegen nur einmal – und behalten den Überblick.",
+      "p3": "Als ausgebildete Juristin (Bachelor of Law, Uni Aleppo, Syrien), zertifizierte Paralegal (CAS FH, Kalaidos Law School) und ausgebildete Sachbearbeiterin Immobilienbewirtschaftung (KV Business School) verbinde ich fundiertes rechtliches Fachwissen mit umfassender Verwaltungspraxis. Dank meiner beruflichen Erfahrung als Jobcoach sowie meines langjährigen ehrenamtlichen Engagements, insbesondere beim Dolmetschen (Arabisch, Aramäisch) in Arztpraxen und Spitälern sowie bei Behörden- und Migrationsangelegenheiten, kenne ich die Hürden des Alltags genau. Mit meiner Mehrsprachigkeit und meiner strukturierten, empathischen Art begleite ich Sie im Raum Zürich zuverlässig durch administrative, sprachliche und berufliche Prozesse.",
+      "more": "Mehr über mich"
+    },
+    "process": {
+      "eyebrow": "05 — Arbeitsweise",
+      "title": "So arbeiten wir zusammen.",
+      "items": [
+        { "t": "Anfrage stellen", "d": "Beschreiben Sie Ihr Anliegen im Online-Formular. Sie können mehrere Leistungen in einer einzigen Anfrage kombinieren und Unterlagen beilegen." },
+        { "t": "Erstgespräch", "d": "In 45 Minuten – online über Google Meet oder persönlich in {placeArea} – klären wir gemeinsam Ihre Situation." },
+        { "t": "Klare nächste Schritte", "d": "Sie wissen danach, welche Schritte sinnvoll sind, welche Unterlagen es braucht und wie die Unterstützung abläuft." },
+        { "t": "Begleitung", "d": "Ich unterstütze Sie bei der Umsetzung – beim Schriftverkehr, im Coaching oder als Dolmetscherin im Gespräch." }
+      ],
+      "imgAlt": "Frau arbeitet an einem Schreibtisch mit Blick auf Zürich (Symbolbild)"
+    },
+    "appointments": {
+      "eyebrow": "06 — Termine",
+      "title": "Online oder persönlich – wie es für Sie passt.",
+      "text": "Einen Termin wählen Sie auf Wunsch direkt beim Ausfüllen Ihrer Anfrage. Auch wenn Sie mehrere Leistungen benötigen, genügt ein gemeinsames Gespräch.",
+      "onlineTitle": "Online-Termin",
+      "onlineText": "Per Google Meet, bequem von zu Hause aus. Den Link erhalten Sie zusammen mit der Terminbestätigung.",
+      "inPersonTitle": "Persönlicher Termin",
+      "inPersonText": "In {placeArea}. Den genauen Treffpunkt vereinbaren wir individuell nach Ihrer Anfrage.",
+      "facts": [
+        { "t": "Dauer", "d": "45 Minuten" },
+        { "t": "Mehrere Anliegen", "d": "Ein gemeinsames Gespräch" },
+        { "t": "Verfügbarkeit", "d": "Freie Termine bei der Anfrage" }
+      ]
+    },
+    "faq": {
+      "eyebrow": "07 — Häufige Fragen",
+      "title": "Gut zu wissen.",
+      "text": "Ihre Frage ist nicht dabei? Stellen Sie sie einfach direkt in Ihrer Anfrage.",
+      "items": [
+        { "q": "Bieten Sie Rechtsberatung an?", "a": "Nein. Ich biete administrative und organisatorische Unterstützung, Coaching und Sprachmittlung an. Ich erteile keine Rechtsberatung und vertrete Sie nicht vor Gerichten oder Behörden. Wenn Ihr Anliegen eine rechtliche Einschätzung erfordert, sage ich Ihnen das offen." },
+        { "q": "Kann ich mehrere Leistungen in einer Anfrage kombinieren?", "a": "Ja. Sie wählen im Formular alle Bereiche aus, die Sie betreffen, und beantworten nur die dazu passenden Fragen. Für eine kombinierte Anfrage reicht ein gemeinsames Erstgespräch von 45 Minuten." },
+        { "q": "Was kosten Ihre Dienstleistungen?", "a": "Die Preise richten sich nach Ihrem Anliegen und werden nach Absprache festgelegt. Bezahlt wird per Twint, Banküberweisung oder auf Rechnung. Termine können bis 24 Stunden vorher kostenlos abgesagt oder verschoben werden – Einzelheiten regeln die <link>AGB</link>." },
+        { "q": "In welchen Sprachen kann ich mit Ihnen sprechen?", "a": "Auf Deutsch, Arabisch oder Aramäisch. Auch das Jugendcoaching ist in allen drei Sprachen möglich." },
+        { "q": "Ich bin noch nicht 18 Jahre alt. Kann ich mich selbst für das Jugendcoaching anmelden?", "a": "Ja, Sie können die Anfrage gerne selbst stellen. Für den Start des Coachings ist die Zustimmung Ihrer Erziehungsberechtigten erforderlich – diese holen wir vor dem ersten Termin unkompliziert ein." },
+        { "q": "Welche Dokumente übersetzen Sie?", "a": "Einfache Dokumente wie Briefe, Mitteilungen und Formulare, zwischen Deutsch und Arabisch oder Aramäisch. Die Übersetzung dient dem Verständnis und erfolgt nach bestem Wissen und Gewissen." },
+        { "q": "Was soll ich zum ersten Gespräch mitbringen?", "a": "Alle Schreiben, Formulare oder Unterlagen, um die es geht – und wichtige Fristen. Vieles können Sie bereits mit Ihrer Anfrage hochladen, damit ich mich gut vorbereiten kann." },
+        { "q": "Was geschieht mit meinen Angaben und Dokumenten?", "a": "Senden Sie nur die Unterlagen, die für Ihr Anliegen nötig sind. Wie Ihre Daten bearbeitet, gespeichert und gelöscht werden, erklärt die Datenschutzerklärung." }
+      ]
+    },
+    "cta": {
+      "title": "Erzählen Sie mir, <em>worum es geht.</em>",
+      "text": "Stellen Sie Ihre Anfrage online – in wenigen Schritten, mit Ihren Unterlagen und auf Wunsch direkt mit Terminwahl. Sie können Ihren Entwurf speichern und später weiterführen."
+    }
+  }
+}

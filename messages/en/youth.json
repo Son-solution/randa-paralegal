@@ -1,0 +1,81 @@
+{
+  "Youth": {
+    "crumb": "Youth Coaching & Career Guidance",
+    "imgAlt": "Conversation with a young person about choosing a career (illustrative image)",
+    "eyebrow": "Service II",
+    "titleA": "Youth Coaching &",
+    "titleB": "Career Guidance",
+    "tagline": "Coaching for young migrants – career choice and integration",
+    "intro": "Entering the Swiss world of education and work is an important milestone. I support young people individually and with a focus on their strengths on their way into suitable training.",
+    "heroCta": "Request coaching",
+    "ctaSecondary": "The education path",
+    "note": "In German, Arabic or Aramaic · online or in Zurich and the surrounding area",
+    "audience": {
+      "eyebrow": "Who it is for",
+      "title": "For young people on their way into the world of work.",
+      "items": [
+        { "t": "At lower secondary school", "d": "You are about to choose a career and want to find out which path suits you." },
+        { "t": "Looking for an apprenticeship", "d": "You are looking for an apprenticeship, an internship or a taster apprenticeship and need support with your application." }
+      ]
+    },
+    "offer": {
+      "eyebrow": "Services",
+      "title": "Guidance and support – two sides of one path.",
+      "aTitle": "Career guidance",
+      "aItems": ["Identifying strengths, interests and suitable career fields", "Understanding the Swiss education and apprenticeship system", "Writing a CV and cover letter", "Preparing for job interviews and how to present yourself", "Looking for apprenticeships, internships and taster apprenticeships"],
+      "bTitle": "Integration & support",
+      "bItems": ["Cross-cultural orientation in everyday life and in training", "Language support in understanding school and apprenticeship contracts", "Building self-confidence and personal responsibility", "Coaching in German, Arabic or Aramaic, as you prefer"]
+    },
+    "path": {
+      "eyebrow": "Orientation",
+      "title": "The path into vocational training – simplified.",
+      "text": "The Swiss system offers many paths. In coaching, we clarify where you stand today and which next step makes sense.",
+      "stage": "Stage {n}",
+      "items": [
+        { "t": "Lower secondary level", "d": "Choosing a career begins at lower secondary school: discovering interests and getting to know occupations." },
+        { "t": "Taster apprenticeships", "d": "Experiencing occupations in a company and finding out what really fits." },
+        { "t": "Applications", "d": "CV, cover letter and job interview – all the way to the apprenticeship contract." },
+        { "t": "Vocational education and training", "d": "The apprenticeship leading to a Federal VET Certificate (EBA, 2 years) or a Federal VET Diploma (EFZ, 3–4 years)." },
+        { "t": "Moving on", "d": "Afterwards, further paths are open, such as the Federal Vocational Baccalaureate or higher vocational education." }
+      ],
+      "bridge": "No follow-on solution yet after compulsory schooling? Bridging programmes such as a 10th school year can also be a useful intermediate step. Together, we look at what suits your situation."
+    },
+    "process": {
+      "eyebrow": "Process",
+      "title": "How coaching works.",
+      "text": "The scope and number of sessions depend on your situation and are discussed in the initial consultation.",
+      "imgAlt": "Adviser helping a young woman with her application on a laptop (illustrative image)",
+      "items": [
+        { "t": "Getting to know each other", "d": "In the initial consultation, we get to know each other and clarify your starting point and your goals." },
+        { "t": "Discovering strengths", "d": "We work out your interests and abilities and identify suitable career fields." },
+        { "t": "Documents & applications", "d": "We create your CV and cover letter together and plan the search for taster apprenticeships and apprenticeships." },
+        { "t": "Preparing for interviews", "d": "We practise job interviews and how you present yourself – so that you can take the next step with confidence." }
+      ]
+    },
+    "limits": {
+      "eyebrow": "Clarity",
+      "title": "What coaching is – and what it is not.",
+      "isTitle": "Coaching is",
+      "isItems": ["a supportive, strengths-based process", "tailored individually to your situation", "a collaboration in which your own initiative is decisive"],
+      "notTitle": "Coaching is not",
+      "notItems": ["a guarantee of an apprenticeship or training place", "a substitute for psychological, therapeutic or medical treatment", "legal advice, for example on apprenticeship contracts"],
+      "minorEyebrow": "Under 18",
+      "minorTitle": "Consent of parents or legal guardians",
+      "minorText": "You are welcome to submit the request yourself. As you are still a minor, the consent of your parents or legal guardians is required before coaching can start – we will obtain it easily before the first appointment."
+    },
+    "faq": [
+      { "q": "How many sessions are needed?", "a": "That depends on your situation and your goals. In the initial consultation, we discuss what scope makes sense." },
+      { "q": "Will coaching definitely help me find an apprenticeship?", "a": "There is no guarantee. Coaching helps you to proceed in a well-prepared and targeted way. Success depends largely on your own initiative." },
+      { "q": "In which language does the coaching take place?", "a": "In German, Arabic or Aramaic, as you prefer. Application documents for Swiss companies are written in German." },
+      { "q": "I am not yet 18. What do I need to know?", "a": "You are welcome to submit the request yourself. Before coaching can start, the consent of your parents or legal guardians is required – we will obtain it easily before the first appointment." }
+    ],
+    "more": {
+      "admin": "Understanding and dealing with forms, letters and correspondence.",
+      "interp": "Communication in Arabic and Aramaic – for example at parent–teacher meetings."
+    },
+    "cta": {
+      "title": "The first step <em>counts.</em>",
+      "text": "Tell me in the online request where you stand and what you would like to achieve. In the initial consultation, we plan the next steps."
+    }
+  }
+}

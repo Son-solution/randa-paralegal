@@ -3,7 +3,7 @@
  * (Europe/Zurich), independent of the visitor's own time zone.
  */
 import { booking } from "@/config/booking";
-import { MONTHS, WD } from "./constants";
+import { de, type IntakeText } from "./text";
 
 export function pad(n: number): string {
   return (n < 10 ? "0" : "") + n;
@@ -71,13 +71,13 @@ export function fmtShort(iso: string): string {
   return pad(p.d) + "." + pad(p.m + 1) + "." + p.y;
 }
 
-/** Sonntag, 7. März 2027 */
-export function fmtLong(iso: string): string {
+/** Sonntag, 7. März 2027 (in the language of `tx`) */
+export function fmtLong(iso: string, tx: IntakeText = de): string {
   const p = isoParts(iso);
-  return WD[dow(iso)] + ", " + p.d + ". " + MONTHS[p.m] + " " + p.y;
+  return tx.longDate(tx.weekdays[dow(iso)], p.d, tx.months[p.m], p.y);
 }
 
-/** Swiss time notation: 09.45 */
-export function hhmm(h: number, m = 0): string {
-  return pad(h) + "." + pad(m);
+/** Swiss time notation: 09.45 (English/Arabic: 09:45) */
+export function hhmm(h: number, m = 0, tx: IntakeText = de): string {
+  return tx.time(pad(h), pad(m));
 }

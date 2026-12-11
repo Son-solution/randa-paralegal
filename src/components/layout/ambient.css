@@ -224,3 +224,16 @@
   .amb-on .motion main > section.lux-host:first-of-type::after { display:none; }
   .amb-ribbon { padding:16px 0; }
 }
+
+/* ---------- Right-to-left (Arabic) ----------
+   The ribbon keeps its left-to-right track (the second copy must follow the first) and runs the
+   other way; the hero frames breathe towards the outer corner on the mirrored side. */
+[dir="rtl"] .amb-ribbon-track { direction:ltr; }
+[dir="rtl"] .amb-ribbon-item { direction:rtl; }
+@media (prefers-reduced-motion:no-preference) and (forced-colors:none) {
+  [dir="rtl"] .amb-on .amb-ribbon-track { animation-direction:reverse; }
+  [dir="rtl"] .amb-on .motion :is(.hframe,.pframe,.dframe) { animation-name:ambFrameRtl; }
+  [dir="rtl"] .amb-on .motion :is(.jframe) { animation-name:ambFrameLowRtl; }
+  @keyframes ambFrameRtl { from { translate:0 0; opacity:.55; } to { translate:-8px -8px; opacity:1; } }
+  @keyframes ambFrameLowRtl { from { translate:0 0; opacity:.55; } to { translate:8px 8px; opacity:1; } }
+}

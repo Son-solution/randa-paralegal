@@ -1,0 +1,100 @@
+{
+  "About": {
+    "crumb": "About me",
+    "eyebrow": "About me",
+    "nameA": "Randa",
+    "nameB": "Kale",
+    "tagline": "Your bridge-builder between languages, authorities and your professional future.",
+    "portraitAlt": "Portrait of Randa Kale",
+    "portraitRole": "Law graduate · Paralegal (CAS FH)",
+    "welcome": {
+      "eyebrow": "Welcome",
+      "title": "I’m glad you’re here",
+      "imgAlt": "Adviser explaining an official letter to a client (illustrative image)",
+      "paragraphs": [
+        "As a qualified paralegal with solid experience of the Swiss legal system and of professional youth and integration support, I assist individuals and young people with administrative, school-related and professional challenges.",
+        "Many people feel overwhelmed by forms, official letters, deadlines or choosing a career. This is exactly where I come in: I bring order, clarity and structure to your documents and procedures.",
+        "With professional expertise, discretion and cultural sensitivity, I help you overcome hurdles in everyday life and on the job market – so that you can move through life in Switzerland with confidence and strength."
+      ]
+    },
+    "approach": {
+      "eyebrow": "My approach",
+      "title": "Understand. Accompany. <em>Shape the future.</em>",
+      "items": [
+        { "t": "Understand", "d": "Making official letters, procedures and conversations understandable – in simple words and, where necessary, in your language." },
+        { "t": "Accompany", "d": "Not leaving you alone with your concern: when organising documents, at appointments and with the next steps." },
+        { "t": "Shape the future", "d": "Supporting young people on their way into training and work with a focus on their strengths – step by step." }
+      ]
+    },
+    "career": {
+      "eyebrow": "Career",
+      "title": "💼 Professional experience",
+      "jobTitle": "Job coach (Academia Education AG / Integration department)",
+      "jobIntro": "In my role as a job coach in the all-day programme Alpha (educational programme Auftakt), I closely supported young people and young adults on their way:",
+      "jobItems": [
+        { "t": "Career choice & application process:", "d": "Well-founded guidance, identifying interests and skills, and targeted support with applications." },
+        { "t": "Education system & job market:", "d": "Clear explanation of the Swiss vocational education system and of job market requirements, and recommending BIZ potential assessments or INVOL." },
+        { "t": "Arranging follow-on solutions:", "d": "Successfully finding apprenticeships and practical training places (PRA) and working with social services." },
+        { "t": "Individual support:", "d": "Targeted support for young people with learning difficulties or individual challenges through a structured, motivating approach." }
+      ],
+      "stationsTitle": "Other professional positions",
+      "stations": [
+        { "role": "Corporate archive administrator", "place": "AXA Versicherungen AG, Winterthur" },
+        { "role": "Assistant in property management", "place": "ISS Facility Services AG" },
+        { "role": "Archiving and real estate administrator", "place": "ewz, Zurich" },
+        { "role": "Support worker", "place": "AOZ – transit centre for asylum seekers" },
+        { "role": "Internship in legal information", "place": "Anwaltskollektiv, Zurich" },
+        { "role": "Lawyer & legal practice", "place": "Syria" }
+      ]
+    },
+    "engagement": {
+      "eyebrow": "Volunteering",
+      "title": "🤝 Voluntary work & a matter close to my heart",
+      "intro": "A key part of my personal and practical expertise is based on many years of voluntary support for acquaintances, relatives and families in challenging life situations:",
+      "items": [
+        { "icon": "🏛️", "t": "Authorities, migration & Swiss law:", "d": "Checking the requirements for residence permits, clarifying decisions by authorities and drafting official letters and appeals." },
+        { "icon": "📄", "t": "Travel documents & visas:", "d": "Explaining and drafting applications for return visas for people with F status, and letters to the SEM (State Secretariat for Migration) to extend travel documents." },
+        { "icon": "🗣️", "t": "Interpreting & language mediation:", "d": "Language mediation in Arabic and Aramaic at doctor’s appointments, in hospitals, at public offices and in schools." },
+        { "icon": "📄", "t": "Everyday administrative help:", "d": "Filling in forms, arranging appointments, direct contact with authorities and drafting notices of termination (e.g. for flats)." },
+        { "icon": "⚖️", "t": "Family matters:", "d": "Compiling and structuring documents for lawyers or mediators (e.g. in cases of divorce, separation, maintenance calculations or custody documents)." },
+        { "icon": "🧭", "t": "Coaching & integration in private life:", "d": "Empathetic support and motivation for people looking for work, training or further education, and in overcoming the feeling of being a stranger in Switzerland." }
+      ]
+    },
+    "promise": {
+      "title": "My promise to you:",
+      "text": "Whether in professional coaching or with your administrative concerns – I treat you with complete discretion, legal care and human empathy. Let’s tackle your future together."
+    },
+    "principles": {
+      "eyebrow": "How I work",
+      "title": "What you can rely on.",
+      "items": [
+        { "t": "Clear", "d": "Plain language instead of officialese – so that you know what it is about." },
+        { "t": "Approachable", "d": "Personally available, in German, Arabic or Aramaic." },
+        { "t": "Structured", "d": "A clear process, organised documents and comprehensible next steps." },
+        { "t": "Transparent", "d": "Open about the limits of my work: no legal advice, no legal representation." }
+      ]
+    },
+    "languages": {
+      "imgAlt": "View over Zurich’s old town and the lake (illustrative image)",
+      "eyebrow": "Languages & region",
+      "title": "In your language. Close to you.",
+      "items": [
+        { "t": "German", "d": "Advice & coaching" },
+        { "t": "Arabic", "d": "Coaching & language mediation" },
+        { "t": "Aramaic", "d": "Coaching & language mediation" }
+      ],
+      "text": "Appointments take place online via Google Meet or in person in Zurich and the surrounding area. We agree on the meeting place individually each time."
+    },
+    "areas": {
+      "eyebrow": "Services",
+      "title": "Three areas from a single source.",
+      "admin": "Understanding and dealing with forms, letters and correspondence.",
+      "youth": "Career choice, applications and guidance on the education system.",
+      "interp": "Communication in Arabic and Aramaic."
+    },
+    "cta": {
+      "title": "Let’s get to <em>know each other.</em>",
+      "text": "Describe your concern in the online request. We will be happy to clarify everything else in an initial consultation of 45 minutes."
+    }
+  }
+}

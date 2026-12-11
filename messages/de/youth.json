@@ -1,0 +1,81 @@
+{
+  "Youth": {
+    "crumb": "Jugendcoaching & Berufsorientierung",
+    "imgAlt": "Gespräch mit einem Jugendlichen über Berufswahl (Symbolbild)",
+    "eyebrow": "Leistung II",
+    "titleA": "Jugendcoaching &",
+    "titleB": "Berufs­orientierung",
+    "tagline": "Coaching für jugendliche Migrantinnen und Migranten – Berufswahl und Integration",
+    "intro": "Der Einstieg in die Schweizer Bildungs- und Arbeitswelt ist ein wichtiger Meilenstein. Ich begleite Jugendliche individuell und stärkenorientiert auf ihrem Weg in eine passende Ausbildung.",
+    "heroCta": "Coaching anfragen",
+    "ctaSecondary": "Der Bildungsweg",
+    "note": "Auf Deutsch, Arabisch oder Aramäisch · online oder in Zürich und Umgebung",
+    "audience": {
+      "eyebrow": "Für wen",
+      "title": "Für Jugendliche auf dem Weg in die Berufswelt.",
+      "items": [
+        { "t": "In der Oberstufe", "d": "Sie stehen vor der Berufswahl und möchten herausfinden, welcher Weg zu Ihnen passt." },
+        { "t": "Auf Lehrstellensuche", "d": "Sie suchen eine Lehrstelle, ein Praktikum oder eine Schnupperlehre und brauchen Unterstützung bei der Bewerbung." }
+      ]
+    },
+    "offer": {
+      "eyebrow": "Leistungen",
+      "title": "Orientierung und Begleitung – zwei Seiten eines Weges.",
+      "aTitle": "Berufsorientierung",
+      "aItems": ["Stärken, Interessen und passende Berufsfelder erarbeiten", "Das Schweizer Bildungs- und Lehrstellensystem verstehen", "Lebenslauf und Motivationsschreiben erstellen", "Auf Vorstellungsgespräche und Auftreten vorbereiten", "Lehrstellen, Praktika und Schnupperlehren suchen"],
+      "bTitle": "Integration & Begleitung",
+      "bItems": ["Kulturübergreifende Orientierung im Alltag und in der Ausbildung", "Sprachliche Unterstützung beim Verstehen von Schul- und Lehrverträgen", "Selbstvertrauen und Eigenverantwortung stärken", "Coaching wahlweise auf Deutsch, Arabisch oder Aramäisch"]
+    },
+    "path": {
+      "eyebrow": "Orientierung",
+      "title": "Der Weg in die Berufsbildung – vereinfacht.",
+      "text": "Das Schweizer System bietet viele Wege. Im Coaching klären wir, wo Sie heute stehen und welcher nächste Schritt sinnvoll ist.",
+      "stage": "Etappe {n}",
+      "items": [
+        { "t": "Sekundarstufe", "d": "In der Oberstufe beginnt die Berufswahl: Interessen entdecken, Berufe kennenlernen." },
+        { "t": "Schnupperlehren", "d": "Berufe im Betrieb erleben und herausfinden, was wirklich passt." },
+        { "t": "Bewerbung", "d": "Lebenslauf, Motivationsschreiben und Vorstellungsgespräch – bis zum Lehrvertrag." },
+        { "t": "Berufliche Grundbildung", "d": "Die Lehre mit eidgenössischem Berufsattest (EBA, 2 Jahre) oder Fähigkeitszeugnis (EFZ, 3–4 Jahre)." },
+        { "t": "Weiterkommen", "d": "Danach stehen weitere Wege offen, etwa die Berufsmaturität oder eine höhere Berufsbildung." }
+      ],
+      "bridge": "Noch keine Anschlusslösung nach der obligatorischen Schulzeit? Auch Brückenangebote wie ein 10. Schuljahr können ein sinnvoller Zwischenschritt sein. Gemeinsam schauen wir, was in Ihrer Situation passt."
+    },
+    "process": {
+      "eyebrow": "Ablauf",
+      "title": "So läuft das Coaching ab.",
+      "text": "Umfang und Anzahl der Termine richten sich nach Ihrer Situation und werden im Erstgespräch besprochen.",
+      "imgAlt": "Beraterin unterstützt eine Jugendliche bei der Bewerbung am Laptop (Symbolbild)",
+      "items": [
+        { "t": "Kennenlernen", "d": "Im Erstgespräch lernen wir uns kennen und klären Ihre Ausgangslage und Ihre Ziele." },
+        { "t": "Stärken entdecken", "d": "Wir erarbeiten Ihre Interessen und Fähigkeiten und leiten passende Berufsfelder ab." },
+        { "t": "Unterlagen & Bewerbungen", "d": "Lebenslauf und Motivationsschreiben entstehen gemeinsam; wir planen die Suche nach Schnupperlehren und Lehrstellen." },
+        { "t": "Gespräche vorbereiten", "d": "Wir üben Vorstellungsgespräche und das Auftreten – damit Sie sicher in den nächsten Schritt gehen." }
+      ]
+    },
+    "limits": {
+      "eyebrow": "Klarheit",
+      "title": "Was Coaching ist – und was nicht.",
+      "isTitle": "Coaching ist",
+      "isItems": ["ein unterstützender, stärkenorientierter Prozess", "individuell auf Ihre Situation abgestimmt", "eine Zusammenarbeit, bei der Ihre eigene Initiative entscheidend ist"],
+      "notTitle": "Coaching ist nicht",
+      "notItems": ["eine Garantie für eine Lehrstelle oder einen Ausbildungsplatz", "ein Ersatz für psychologische, therapeutische oder medizinische Behandlung", "eine Rechtsberatung, etwa zu Lehrverträgen"],
+      "minorEyebrow": "Unter 18 Jahren",
+      "minorTitle": "Zustimmung der Erziehungsberechtigten",
+      "minorText": "Du kannst die Anfrage gerne selbst stellen. Da du noch minderjährig bist, ist für den Start des Coachings die Zustimmung deiner Erziehungsberechtigten erforderlich, die wir vor dem ersten Termin unkompliziert einholen."
+    },
+    "faq": [
+      { "q": "Wie viele Termine braucht es?", "a": "Das hängt von Ihrer Situation und Ihren Zielen ab. Im Erstgespräch besprechen wir, welcher Umfang sinnvoll ist." },
+      { "q": "Finde ich durch das Coaching sicher eine Lehrstelle?", "a": "Eine Garantie gibt es nicht. Das Coaching unterstützt Sie dabei, gut vorbereitet und gezielt vorzugehen. Der Erfolg hängt wesentlich von Ihrer eigenen Initiative ab." },
+      { "q": "In welcher Sprache findet das Coaching statt?", "a": "Wahlweise auf Deutsch, Arabisch oder Aramäisch. Bewerbungsunterlagen für Schweizer Betriebe entstehen auf Deutsch." },
+      { "q": "Ich bin noch nicht 18 Jahre alt. Was muss ich beachten?", "a": "Sie können die Anfrage gerne selbst stellen. Für den Start des Coachings ist die Zustimmung Ihrer Erziehungsberechtigten erforderlich – diese holen wir vor dem ersten Termin unkompliziert ein." }
+    ],
+    "more": {
+      "admin": "Formulare, Briefe und Schriftverkehr verstehen und erledigen.",
+      "interp": "Verständigung auf Arabisch und Aramäisch – zum Beispiel bei Elterngesprächen."
+    },
+    "cta": {
+      "title": "Der erste Schritt <em>zählt.</em>",
+      "text": "Erzählen Sie in der Online-Anfrage, wo Sie stehen und was Sie erreichen möchten. Im Erstgespräch planen wir die nächsten Schritte."
+    }
+  }
+}

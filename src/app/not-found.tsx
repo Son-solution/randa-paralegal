@@ -1,33 +1,21 @@
 import Link from "next/link";
-import SiteShell from "@/components/layout/SiteShell";
-import { routes } from "@/config/navigation";
+import "./globals.css";
 
-export default function NotFound() {
+/**
+ * Fallback for requests that never reach a language (normally impossible: the middleware maps
+ * every page URL to a language, and unknown pages show src/app/[locale]/not-found.tsx).
+ * The root layout has no <html>, so this page renders its own.
+ */
+export default function RootNotFound() {
   return (
-    <SiteShell page="none">
-      <main>
-        <section style={{ padding: "clamp(80px, 12vw, 160px) 0" }}>
-          <div className="wrap" style={{ maxWidth: "820px", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: "22px" }}>
-            <div className="eyebrow" style={{ color: "#8A6508" }}>
-              Fehler 404
-            </div>
-            <h1 className="serif" style={{ margin: 0, fontSize: "clamp(40px, 5vw, 64px)", lineHeight: 1.05, fontWeight: 500, color: "#163A5F" }}>
-              Diese Seite wurde nicht gefunden.
-            </h1>
-            <p style={{ margin: 0, fontSize: "17px", fontWeight: 300, color: "#2B3644" }}>
-              Vielleicht hat sich die Adresse geändert. Über die Startseite finden Sie alle Leistungen.
-            </p>
-            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px", marginTop: "8px" }}>
-              <Link className="btn btn-navy" href={routes.home}>
-                Zur Startseite
-              </Link>
-              <Link className="btn btn-line" href={routes.intake}>
-                Anfrage &amp; Termin
-              </Link>
-            </div>
-          </div>
-        </section>
-      </main>
-    </SiteShell>
+    <html lang="de-CH">
+      <body style={{ fontFamily: "Montserrat, system-ui, sans-serif", background: "#FAF9F5", color: "#0E1A28", textAlign: "center", padding: "120px 20px" }}>
+        <p style={{ color: "#8A6508", letterSpacing: ".14em", textTransform: "uppercase", fontSize: "12px" }}>Fehler 404</p>
+        <h1 style={{ color: "#163A5F", fontWeight: 500 }}>Diese Seite wurde nicht gefunden.</h1>
+        <p>
+          <Link href="/" style={{ color: "#8A6508" }}>Zur Startseite</Link>
+        </p>
+      </body>
+    </html>
   );
 }

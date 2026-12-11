@@ -1,12 +1,13 @@
 /**
- * Readable summary of a request. Used by the review step (step 6) and by the
- * e-mail sent to Randa, so both always show the same information.
+ * Readable summary of a request. Used by the review step (step 6, in the language of the form)
+ * and by the e-mail sent to Randa (always German), so both always show the same information.
  */
 import { booking, uploads } from "@/config/booking";
 import { isSlotFree } from "./booking";
-import { ADMIN_TASKS, AGE, DOCS, FORMAT, FRIST, FUER, INT_ART, INT_DIR, INT_MODUS, KONTAKT, SERVICES, URG, YOUTH_ART, YOUTH_SUP, labelOf, type Option } from "./constants";
+import { ADMIN_TASKS, FORMAT, INT_ART, INT_DIR, INT_MODUS, KONTAKT, SERVICES, URG, YOUTH_ART, YOUTH_SUP, DOCS, FRIST, labelOf, options, selectLabel } from "./constants";
 import { fmtLong, fmtShort, hhmm } from "./dates";
 import type { FormData } from "./state";
+import { de, type IntakeText } from "./text";
 import { asInstitution } from "./validation";
 
 export type SummaryRow = { k: string; v: string };
@@ -24,60 +25,65 @@ export type Summary = {
 };
 
 const rows = (pairs: [string, string][]): SummaryRow[] => pairs.filter((p) => p[1] && String(p[1]).trim()).map((p) => ({ k: p[0], v: p[1] }));
-const joinChecked = (list: Option[], map: Record<string, boolean>) => list.filter((o) => map[o.id]).map((o) => o.label).join(", ");
+const joinChecked = (list: { id: string; label: string }[], map: Record<string, boolean>) => list.filter((o) => map[o.id]).map((o) => o.label).join(", ");
 
 /** The chosen appointment as text ("" while none is chosen or the slot is no longer bookable). */
-export function chosenSlotLabel(s: Pick<FormData, "b">): string {
+export function chosenSlotLabel(s: Pick<FormData, "b">, tx: IntakeText = de): string {
   const fmt = s.b.format || "online";
   if (s.b.mode !== "mit" || !isSlotFree(s.b.date, s.b.time, fmt)) return "";
   const h = parseInt(s.b.time, 10);
-  return fmtLong(s.b.date) + ", " + hhmm(h, 0) + "–" + hhmm(h, booking.durationMinutes) + " Uhr";
+  return fmtLong(s.b.date, tx) + tx.comma + hhmm(h, 0, tx) + "–" + hhmm(h, booking.durationMinutes, tx) + tx.oclock;
 }
 
-export function buildSummary(s: FormData): Summary {
+export function buildSummary(s: FormData, tx: IntakeText = de): Summary {
+  const t = tx.sum;
   const hasYouth = s.services.youth;
   const under18 = hasYouth && (s.c.alter === "u16" || s.c.alter === "16-17");
   const asInst = asInstitution(s);
+  const time = (v: string) => {
+    const [h, m] = v.split(":");
+    return tx.time(h, m || "00") + tx.oclock;
+  };
 
   const contact = rows([
-    ["Anfrage", s.services.interp ? (asInst ? "Im Namen von: " + s.c.institution.trim() : labelOf(FUER, "selbst")) : ""],
-    ["Anrede", s.c.anrede], ["Name", (s.c.vorname + " " + s.c.nachname).trim()], ["E-Mail", s.c.email], ["Telefon", s.c.telefon || "—"],
-    ["Wohnort / Gemeinde", s.c.ort], ["Bevorzugter Kontaktweg", labelOf(KONTAKT, s.c.kontakt)], ["Altersgruppe", hasYouth ? AGE[s.c.alter] || "" : ""],
+    [t.request, s.services.interp ? (asInst ? t.onBehalf + s.c.institution.trim() : tx.fuer.selbst) : ""],
+    [t.anrede, selectLabel(tx, "anrede", s.c.anrede)], [t.name, (s.c.vorname + " " + s.c.nachname).trim()], [t.email, s.c.email], [t.telefon, s.c.telefon || "—"],
+    [t.ort, s.c.ort], [t.kontakt, labelOf(options(KONTAKT, tx.kontakt), s.c.kontakt)], [t.alter, hasYouth ? tx.age[s.c.alter] || "" : ""],
   ]);
   const admin = !s.services.admin ? [] : rows([
-    ["Unterstützung", joinChecked(ADMIN_TASKS, s.a.aufgaben)], ["Stelle", s.a.stelle], ["Situation", s.a.situation],
-    ["Unterlagen vorhanden", labelOf(DOCS, s.a.dokumente)], ["Behördliche Frist", s.a.frist === "ja" ? "Ja, bis " + fmtShort(s.a.fristDatum) : labelOf(FRIST, s.a.frist)], ["Gewünschtes Ergebnis", s.a.ziel],
+    [t.support, joinChecked(options(ADMIN_TASKS, tx.adminTasks), s.a.aufgaben)], [t.stelle, selectLabel(tx, "stelle", s.a.stelle)], [t.situation, s.a.situation],
+    [t.docs, labelOf(options(DOCS, tx.docs), s.a.dokumente)], [t.frist, s.a.frist === "ja" ? t.fristYes(fmtShort(s.a.fristDatum)) : labelOf(options(FRIST, tx.frist), s.a.frist)], [t.ziel, s.a.ziel],
   ]);
   const youth = !hasYouth ? [] : rows([
-    ["Aktuelle Situation", s.y.situation], ["Unterstützung", joinChecked(YOUTH_SUP, s.y.unterstuetzung)], ["Interessen und Ziele", s.y.interessen],
-    ["Herausforderungen", s.y.herausforderungen], ["Form des Coachings", labelOf(YOUTH_ART, s.y.art)], ["Sprache", s.y.sprache],
-    ["Unter 18 Jahre", under18 ? "Ja – Zustimmung der Erziehungsberechtigten vor dem ersten Termin einholen" : s.c.alter ? "Nein" : ""],
+    [t.ySituation, selectLabel(tx, "ySituation", s.y.situation)], [t.support, joinChecked(options(YOUTH_SUP, tx.youthSup), s.y.unterstuetzung)], [t.interessen, s.y.interessen],
+    [t.herausforderungen, s.y.herausforderungen], [t.yArt, labelOf(options(YOUTH_ART, tx.youthArt), s.y.art)], [t.sprache, selectLabel(tx, "sprache", s.y.sprache)],
+    [t.under18, under18 ? t.under18Yes : s.c.alter ? t.no : ""],
   ]);
   const interp = !s.services.interp ? [] : rows([
-    ["Art", labelOf(INT_ART, s.i.art)], ["Sprachrichtung", labelOf(INT_DIR, s.i.richtung) + (s.i.richtung ? " (vorläufig)" : "")], ["Variante / Dialekt", s.i.variante],
-    ["Termin oder Dokument", s.i.anlass], ["Thema", s.i.thema],
-    [s.i.art === "termin" ? "Datum des Termins" : "Gewünscht bis", s.i.datum ? fmtShort(s.i.datum) + (s.i.art === "termin" && s.i.zeit ? ", " + s.i.zeit.replace(":", ".") + " Uhr" : "") : ""],
-    ["Dauer", s.i.art === "termin" ? s.i.dauer : ""], ["Durchführung", s.i.art === "termin" ? labelOf(INT_MODUS, s.i.modus) : ""],
+    [t.art, labelOf(options(INT_ART, tx.intArt), s.i.art)], [t.richtung, labelOf(options(INT_DIR, tx.intDir), s.i.richtung) + (s.i.richtung ? t.provisional : "")], [t.variante, s.i.variante],
+    [t.anlass, selectLabel(tx, "anlass", s.i.anlass)], [t.thema, s.i.thema],
+    [s.i.art === "termin" ? t.datumTermin : t.wantedBy, s.i.datum ? fmtShort(s.i.datum) + (s.i.art === "termin" && s.i.zeit ? ", " + time(s.i.zeit) : "") : ""],
+    [t.dauer, s.i.art === "termin" ? selectLabel(tx, "dauer", s.i.dauer) : ""], [t.modus, s.i.art === "termin" ? labelOf(options(INT_MODUS, tx.intModus), s.i.modus) : ""],
   ]);
 
   const deadlines: string[] = [];
-  if (s.services.admin && s.a.frist === "ja" && s.a.fristDatum) deadlines.push("Behördliche Frist: " + fmtShort(s.a.fristDatum));
-  if (s.services.interp && s.i.art === "termin" && s.i.datum) deadlines.push("Dolmetsch-Termin: " + fmtShort(s.i.datum));
-  if (s.u.frist) deadlines.push("Wichtiges Datum: " + fmtShort(s.u.frist));
-  const urgency = rows([["Dringlichkeit", labelOf(URG, s.u.level) + " (eigene Einschätzung)"], ["Fristen und Daten", deadlines.join("\n") || "Keine angegeben"], ["Begründung", s.u.grund]]);
+  if (s.services.admin && s.a.frist === "ja" && s.a.fristDatum) deadlines.push(t.deadlineAdmin + fmtShort(s.a.fristDatum));
+  if (s.services.interp && s.i.art === "termin" && s.i.datum) deadlines.push(t.deadlineInterp + fmtShort(s.i.datum));
+  if (s.u.frist) deadlines.push(t.deadlineOther + fmtShort(s.u.frist));
+  const urgency = rows([[t.urgency, labelOf(options(URG, tx.urg), s.u.level) + t.ownAssessment], [t.deadlines, deadlines.join("\n") || t.noDeadlines], [t.reason, s.u.grund]]);
 
   const files = !uploads.enabled
-    ? "Unterlagen können nach der Kontaktaufnahme per E-Mail gesendet werden."
-    : s.files.length ? s.files.map((f) => f.name).join("\n") : "Keine Dokumente hinzugefügt.";
+    ? t.filesLater
+    : s.files.length ? s.files.map((f) => f.name).join("\n") : t.noFiles;
 
-  const slot = chosenSlotLabel(s);
+  const slot = chosenSlotLabel(s, tx);
   const bookingText =
     s.b.mode === "mit"
-      ? slot ? slot + " · " + labelOf(FORMAT, s.b.format) : "Termin gewünscht, aber noch nicht gewählt."
-      : "Anfrage ohne Termin – der Termin wird nach der Anfrage vereinbart.";
+      ? slot ? slot + " · " + labelOf(options(FORMAT, tx.format), s.b.format) : t.slotNotChosen
+      : t.withoutSlot;
 
   return {
-    services: SERVICES.filter((x) => s.services[x.id]).map((x) => x.title).join(" · ") || "—",
+    services: SERVICES.filter((x) => s.services[x.id]).map((x) => tx.services[x.id].title).join(" · ") || "—",
     contact, admin, youth, interp, urgency, files, booking: bookingText,
   };
 }

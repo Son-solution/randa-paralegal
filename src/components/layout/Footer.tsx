@@ -1,9 +1,12 @@
 import Image from "next/image";
-import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 import CookieSettingsLink from "@/components/consent/CookieSettingsLink";
 import CitiesMenu from "./CitiesMenu";
 import { routes, services } from "@/config/navigation";
 import { site } from "@/config/site";
+import { regionGroups } from "@/content/cities";
+import { Link } from "@/i18n/navigation";
+import type { Locale } from "@/i18n/routing";
 
 const labelStyle = {
   color: "#D4A017",
@@ -15,14 +18,16 @@ const labelStyle = {
 
 const navStyle = { display: "flex", flexDirection: "column", gap: "12px", fontSize: "14px" } as const;
 
-function LegalItem({ href, label }: { href: string | null; label: string }) {
+type LegalHref = "/impressum" | "/datenschutz" | "/cookie-richtlinie" | "/rechtliche-hinweise";
+
+function LegalItem({ href, label, pending }: { href: string | null; label: string; pending: string }) {
   return href ? (
-    <Link className="flink" href={href}>
+    <Link className="flink" href={href as LegalHref}>
       {label}
     </Link>
   ) : (
     // Page not written yet: shown as plain text (as in the prototype), not as a link.
-    <span className="flink" title="Seite folgt">
+    <span className="flink" title={pending}>
       {label}
     </span>
   );
@@ -30,6 +35,9 @@ function LegalItem({ href, label }: { href: string | null; label: string }) {
 
 /** Deep-navy footer with the high-contrast logo variant. */
 export default function Footer() {
+  const t = useTranslations("Footer");
+  const tc = useTranslations("Common");
+  const locale = useLocale() as Locale;
   return (
     <footer style={{ background: "#163A5F", color: "#DCE3EB", padding: "clamp(64px, 8vw, 96px) 0 32px", position: "relative" }}>
       <div
@@ -47,7 +55,7 @@ export default function Footer() {
         <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
           <Link
             href={routes.home}
-            aria-label="Randa Paralegal Services – zur Startseite"
+            aria-label={t("logoLabel")}
             style={{ display: "block", lineHeight: 0, alignSelf: "flex-start" }}
           >
             <Image
@@ -59,51 +67,51 @@ export default function Footer() {
             />
           </Link>
           <p className="serif" style={{ margin: 0, fontSize: "21px", fontStyle: "italic", color: "#FAF9F5", lineHeight: 1.35 }}>
-            Verstehen. Begleiten.
+            {t("sloganA")}
             <br />
-            Zukunft gestalten.
+            {t("sloganB")}
           </p>
         </div>
-        <nav aria-label="Leistungen" style={navStyle}>
+        <nav aria-label={t("services")} style={navStyle}>
           <span className="eyebrow" style={labelStyle}>
-            Leistungen
+            {t("services")}
           </span>
           {services.map((s) => (
             <Link key={s.key} className="flink" href={s.href}>
-              {s.title}
+              {tc("serviceTitles." + s.key)}
             </Link>
           ))}
         </nav>
-        <nav aria-label="Seiten" style={navStyle}>
+        <nav aria-label={t("pages")} style={navStyle}>
           <span className="eyebrow" style={labelStyle}>
-            Seiten
+            {t("pages")}
           </span>
           <Link className="flink" href={routes.home}>
-            Startseite
+            {t("home")}
           </Link>
           <Link className="flink" href={routes.about}>
-            Über mich
+            {t("about")}
           </Link>
           <Link className="flink" href={routes.intake}>
-            Anfrage &amp; Termin
+            {t("intake")}
           </Link>
-          <Link className="flink" href="/#faq">
-            Häufige Fragen
+          <Link className="flink" href={{ pathname: routes.home, hash: "faq" }}>
+            {t("faq")}
           </Link>
           <Link className="flink" href={routes.contact}>
-            Kontakt
+            {t("contact")}
           </Link>
-          <CitiesMenu />
+          <CitiesMenu groups={regionGroups(locale)} />
         </nav>
-        <nav aria-label="Rechtliches" style={navStyle}>
+        <nav aria-label={t("legal")} style={navStyle}>
           <span className="eyebrow" style={labelStyle}>
-            Rechtliches
+            {t("legal")}
           </span>
-          <LegalItem href={site.legal.impressum} label="Impressum" />
-          <LegalItem href={site.legal.datenschutz} label="Datenschutzerklärung" />
-          <LegalItem href={site.legal.cookies} label="Cookie-Richtlinie" />
+          <LegalItem href={site.legal.impressum} label={t("impressum")} pending={t("pagePending")} />
+          <LegalItem href={site.legal.datenschutz} label={t("datenschutz")} pending={t("pagePending")} />
+          <LegalItem href={site.legal.cookies} label={t("cookies")} pending={t("pagePending")} />
           {site.analytics.gaId ? <CookieSettingsLink /> : null}
-          <LegalItem href={site.legal.agb} label="AGB & rechtliche Hinweise" />
+          <LegalItem href={site.legal.agb} label={t("agb")} pending={t("pagePending")} />
         </nav>
       </div>
       <div className="wrap" style={{ marginTop: "56px" }}>
@@ -119,11 +127,8 @@ export default function Footer() {
             color: "#C9D3DE",
           }}
         >
-          <span style={{ maxWidth: "46em" }}>
-            Randa Paralegal Services bietet administrative, organisatorische und sprachliche Unterstützung. Es erfolgt keine
-            Rechtsberatung und keine rechtliche Vertretung. Abgebildete Personen und Räume sind Symbolbilder.
-          </span>
-          <span>© {new Date().getFullYear()} Randa Paralegal Services · Zürich</span>
+          <span style={{ maxWidth: "46em" }}>{t("disclaimer")}</span>
+          <span>{t("copyright", { year: new Date().getFullYear() })}</span>
         </div>
       </div>
       {/* Layer for the ambient glow and gold dust (ambient.css) */}

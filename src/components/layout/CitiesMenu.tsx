@@ -1,20 +1,26 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { cityHref, citiesInRegion, regions } from "@/config/cities";
+import { useTranslations } from "next-intl";
+import type { RegionGroup } from "@/content/cities";
+import { Link, usePathname } from "@/i18n/navigation";
 
 /**
  * Footer entry "Standorte": opens a floating list with links to the city pages.
  * The links stay in the markup while the list is closed, so search engines can follow them.
  * Closes with Escape, an outside click or after navigation.
+ * City and region names come translated from the server (Footer), so no city texts are shipped to the browser.
  */
-export default function CitiesMenu() {
+export default function CitiesMenu({ groups }: { groups: RegionGroup[] }) {
+  const t = useTranslations("Footer");
+  const tr = useTranslations("Regions");
+  const tc = useTranslations("Common");
   const [open, setOpen] = useState(false);
   const wrap = useRef<HTMLDivElement>(null);
   const btn = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
+  const current = useParams<{ stadt?: string }>().stadt;
 
   useEffect(() => setOpen(false), [pathname]);
 
@@ -46,28 +52,28 @@ export default function CitiesMenu() {
         aria-controls="cities-panel"
         onClick={() => setOpen((v) => !v)}
       >
-        Standorte
+        {t("cities")}
         <svg className="chev" aria-hidden="true" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.4">
           <path d="M2 3.5l3 3 3-3" />
         </svg>
       </button>
       <div id="cities-panel" className={`cities-panel${open ? " is-open" : ""}`}>
-        <div className="eyebrow cities-title">Unterstützung vor Ort</div>
+        <div className="eyebrow cities-title">{t("citiesTitle")}</div>
         <div className="cities-scroll">
-          {regions.map((r, i) => (
-            <div key={r.name} className="cities-region">
-              <div className="cities-region-title">{r.name}</div>
+          {groups.map((r, i) => (
+            <div key={r.key} className="cities-region">
+              <div className="cities-region-title">{tr(r.key)}</div>
               <ul>
                 {i === 0 ? (
                   <li>
                     <Link className="flink" href="/">
-                      Zürich
+                      {tc("zurich")}
                     </Link>
                   </li>
                 ) : null}
-                {citiesInRegion(r).map((c) => (
+                {r.cities.map((c) => (
                   <li key={c.slug}>
-                    <Link className="flink" href={cityHref(c)} aria-current={pathname === cityHref(c) ? "page" : undefined}>
+                    <Link className="flink" href={{ pathname: "/[stadt]", params: { stadt: c.slug } }} aria-current={current === c.slug ? "page" : undefined}>
                       {c.name}
                     </Link>
                   </li>

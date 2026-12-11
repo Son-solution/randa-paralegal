@@ -1,0 +1,27 @@
+{
+  "Contact": {
+    "crumb": "Kontakt",
+    "eyebrow": "Kontakt",
+    "title": "So erreichen Sie <em>mich.</em>",
+    "intro": "Beschreiben Sie Ihr Anliegen in der Online-Anfrage – auf Wunsch direkt mit Terminwahl. Oder kontaktieren Sie mich per Telefon, E-Mail oder WhatsApp.",
+    "cta": "Jetzt Erstgespräch vereinbaren",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "whatsapp": "WhatsApp",
+    "languages": "Sprachen",
+    "appointments": "Termine",
+    "appointmentsText": "Online über Google Meet oder persönlich in Zürich und Umgebung. Den genauen Treffpunkt vereinbaren wir individuell nach Ihrer Anfrage.",
+    "prices": "Preise",
+    "pricesText": "Nach Absprache. Kostenfreie Absage bis 24 Stunden vor dem Termin – siehe <link>AGB</link>.",
+    "location": "Standort",
+    "region": "Zürich und Umgebung",
+    "address": "Adresse",
+    "addressPending": "[Adresse folgt]",
+    "route": "Route auf Google Maps planen",
+    "directions": "Anfahrt",
+    "transitTitle": "Öffentlicher Verkehr (ÖV)",
+    "transitText": "S-Bahn / Tram: Bis Bahnhof Glattbrugg (S9 / S15) oder Haltestelle Glattbrugg, Post (Tram 10 & 12 / Bus 759 & 768). Von dort sind es nur wenige Gehminuten an der Schaffhauserstrasse.",
+    "carTitle": "Mit dem Auto",
+    "carText": "Gute Anbindung über die Autobahn A51 (Ausfahrt Opfikon/Glattbrugg). Öffentliche Parkplätze (Blaue Zone / gebührenpflichtige Parkplätze) befinden sich in der näheren Umgebung."
+  }
+}

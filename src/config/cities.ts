@@ -1614,12 +1614,13 @@ export const cities: City[] = [
 ];
 
 /** Regions for grouping the city lists (footer menu, "Weitere Standorte"), in display order. */
-export const regions: { name: string; cantons: string[] }[] = [
-  { name: "Kanton Zürich", cantons: ["ZH"] },
-  { name: "Kanton Aargau", cantons: ["AG"] },
-  { name: "Zentralschweiz", cantons: ["ZG", "SZ", "LU"] },
-  { name: "Ostschweiz", cantons: ["SH", "TG", "SG"] },
-  { name: "Region Basel", cantons: ["BS", "BL"] },
+/** `key` selects the translated region name (messages: Regions.<key>). */
+export const regions: { key: string; name: string; cantons: string[] }[] = [
+  { key: "ZH", name: "Kanton Zürich", cantons: ["ZH"] },
+  { key: "AG", name: "Kanton Aargau", cantons: ["AG"] },
+  { key: "CENTRAL", name: "Zentralschweiz", cantons: ["ZG", "SZ", "LU"] },
+  { key: "EAST", name: "Ostschweiz", cantons: ["SH", "TG", "SG"] },
+  { key: "BASEL", name: "Region Basel", cantons: ["BS", "BL"] },
 ];
 
 /** Cities of a region, sorted alphabetically. */

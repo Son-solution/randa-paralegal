@@ -1,0 +1,74 @@
+{
+  "Admin": {
+    "crumb": "Administrative Unterstützung",
+    "imgAlt": "Hände füllen am Schreibtisch ein Formular aus (Symbolbild)",
+    "eyebrow": "Leistung I",
+    "title": "Administrative & organisatorische <em>Unterstützung</em>",
+    "intro": "Der Schweizer Alltag und bürokratische Prozesse können komplex sein. Ich helfe Ihnen dabei, den Überblick zu behalten und Ihren Schriftverkehr korrekt zu erledigen.",
+    "heroCta": "Anfrage stellen",
+    "ctaSecondary": "Typische Anliegen",
+    "facts": ["Ohne Rechtsberatung", "Deutsch, Arabisch, Aramäisch", "Online oder in Zürich und Umgebung"],
+    "situations": {
+      "eyebrow": "Typische Anliegen",
+      "title": "Kommt Ihnen das bekannt vor?",
+      "text": "Ob ein einzelner Brief oder ein ganzer Stapel Unterlagen: Gemeinsam schaffen wir Ordnung und Klarheit.",
+      "items": [
+        { "t": "Ein Brief ist unklar", "d": "Sie haben Post vom Steueramt, von der Gemeinde, der Krankenkasse oder einer anderen Stelle erhalten und möchten verstehen, was verlangt wird." },
+        { "t": "Ein Formular wartet", "d": "Ein Antrag, eine Anmeldung oder ein Gesuch soll vollständig und korrekt ausgefüllt werden." },
+        { "t": "Eine Frist läuft", "d": "Sie möchten rechtzeitig reagieren und den Überblick über Termine und Fristen behalten." },
+        { "t": "Ein Schreiben ist nötig", "d": "Zum Beispiel an die Vermieterin, den Arbeitgeber, die Schule oder die Versicherung." },
+        { "t": "Die Unterlagen stapeln sich", "d": "Sie möchten persönliche Dokumente sortieren und eine Ablage aufbauen, in der Sie alles wiederfinden." }
+      ]
+    },
+    "offer": {
+      "eyebrow": "Leistungen",
+      "title": "Wobei ich Sie unterstütze.",
+      "text": "Sie behalten jederzeit die Entscheidung über Ihre Angaben und unterschreiben Ihre Dokumente selbst.",
+      "imgAlt": "Beraterin ordnet gemeinsam mit einem Paar Unterlagen am Schreibtisch (Symbolbild)",
+      "items": [
+        { "t": "Formulare und Anträge", "d": "Hilfestellung beim Ausfüllen: Wir gehen die Fragen gemeinsam durch und prüfen, ob alle nötigen Angaben und Beilagen vorhanden sind." },
+        { "t": "Behördliche Briefe verstehen", "d": "Ich erkläre Ihnen Briefe und Mitteilungen in verständlichen Worten: was darin steht, was von Ihnen erwartet wird und bis wann." },
+        { "t": "Allgemeiner Schriftverkehr", "d": "Unterstützung beim Erstellen von Briefen und E-Mails – klar formuliert und vollständig." },
+        { "t": "Unterlagen ordnen", "d": "Sortieren und Strukturieren persönlicher Unterlagen, damit Sie wichtige Dokumente schnell finden." }
+      ],
+      "familyTitle": "Unterstützung in familiären Angelegenheiten",
+      "familyItems": ["Zusammenstellung von Unterlagen für Scheidung oder Trennung", "Hilfe beim Ausfüllen von Formularen (z. B. Unterhaltsberechnung, Sorgerechtsdokumente)", "Sortierung und Strukturierung von Dokumenten für Anwälte oder Mediatoren."]
+    },
+    "process": {
+      "eyebrow": "Ablauf",
+      "title": "In vier Schritten zur Klarheit.",
+      "step": "Schritt {n}",
+      "items": [
+        { "t": "Anfrage & Unterlagen", "d": "Sie beschreiben Ihr Anliegen online und laden die betreffenden Schreiben hoch – inklusive allfälliger Fristen." },
+        { "t": "Erstgespräch", "d": "In 45 Minuten, online oder persönlich, klären wir, was zu tun ist und was Sie dafür brauchen." },
+        { "t": "Gemeinsame Bearbeitung", "d": "Wir füllen aus, formulieren und ordnen – Schritt für Schritt und nachvollziehbar." },
+        { "t": "Überblick behalten", "d": "Sie wissen, was erledigt ist, was noch aussteht und welche Fristen zu beachten sind." }
+      ]
+    },
+    "limits": {
+      "eyebrow": "Wichtiger Hinweis",
+      "title": "Unterstützung – keine Rechtsberatung.",
+      "lead": "Meine Dienstleistung umfasst rein administrative und organisatorische Unterstützung. Ich biete keine Rechtsberatung an und vertrete Kunden nicht rechtlich vor Gerichten oder Behörden.",
+      "expertTitle": "Wann Sie eine Fachperson brauchen",
+      "expertText": "Wenn es um eine rechtliche Einschätzung geht – etwa ob sich ein Rechtsmittel lohnt, wie Sie sich in einem Verfahren verhalten sollen oder welche Rechte Sie haben – wenden Sie sich bitte an eine Rechtsberatungsstelle oder an eine Anwältin bzw. einen Anwalt. Ich sage Ihnen offen, wenn Ihr Anliegen über meine Unterstützung hinausgeht."
+    },
+    "prep": {
+      "eyebrow": "Vorbereitung",
+      "title": "Das hilft beim ersten Gespräch.",
+      "items": ["Das Schreiben oder Formular, um das es geht", "Frühere Korrespondenz zum gleichen Thema", "Bekannte Fristen und Termine", "Ihre Fragen – gerne notiert"]
+    },
+    "faq": [
+      { "q": "Füllen Sie Formulare für mich aus?", "a": "Wir füllen sie gemeinsam aus. Sie entscheiden über alle Angaben und unterschreiben selbst." },
+      { "q": "Können Sie mich bei einer Behörde vertreten?", "a": "Nein. Ich vertrete niemanden rechtlich vor Gerichten oder Behörden. Benötigen Sie bei einem Termin sprachliche Unterstützung, kann ich Sie als Dolmetscherin begleiten." },
+      { "q": "Kann ich Unterlagen vorab senden?", "a": "Ja. In der Online-Anfrage können Sie die betreffenden Dokumente hochladen. Senden Sie bitte nur, was für Ihr Anliegen nötig ist." }
+    ],
+    "more": {
+      "youth": "Berufswahl, Bewerbung und Orientierung im Schweizer Bildungssystem.",
+      "interp": "Verständigung auf Arabisch und Aramäisch – bei Terminen und für Dokumente."
+    },
+    "cta": {
+      "title": "Bringen wir Ordnung <em>hinein.</em>",
+      "text": "Stellen Sie Ihre Anfrage online, laden Sie die betreffenden Schreiben hoch und wählen Sie auf Wunsch direkt einen Termin."
+    }
+  }
+}

@@ -1,11 +1,15 @@
 /**
- * E-mails for a submitted request: the full request for Randa and a short
- * confirmation for the client. Plain HTML with inline styles (e-mail clients
- * ignore stylesheets) plus a text version.
+ * E-mails for a submitted request: the full request for Randa (always German) and a short
+ * confirmation for the client (in the language of the form). Plain HTML with inline styles
+ * (e-mail clients ignore stylesheets) plus a text version.
  */
 import { site } from "@/config/site";
 import { chosenSlotLabel, type Summary, type SummaryRow } from "./summary";
 import type { FormData } from "./state";
+import { de, type IntakeText } from "./text";
+
+/** Language of the website the request was sent from, as noted in the e-mail to Randa. */
+const LANGUAGE_NAMES: Record<string, string> = { de: "Deutsch", en: "Englisch", ar: "Arabisch" };
 
 export type Mail = { subject: string; html: string; text: string };
 
@@ -15,9 +19,9 @@ const br = (v: string) => esc(v).replace(/\n/g, "<br>");
 const NAVY = "#163A5F";
 const GOLD = "#8A6508";
 
-function wrap(inner: string): string {
+function wrap(inner: string, rtl = false): string {
   return (
-    `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.55;color:#0E1A28;max-width:640px;margin:0 auto;padding:24px">` +
+    `<div${rtl ? ' dir="rtl"' : ""} style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.55;color:#0E1A28;max-width:640px;margin:0 auto;padding:24px${rtl ? ";text-align:right" : ""}">` +
     `<p style="margin:0 0 20px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:${GOLD}">${esc(site.name)}</p>` +
     inner +
     `</div>`
@@ -37,9 +41,11 @@ function table(list: SummaryRow[]): string {
 
 const textRows = (list: SummaryRow[]) => list.map((r) => r.k + ": " + r.v.replace(/\n/g, "\n    ")).join("\n");
 
-/** The request as it arrives in Randa's inbox. */
-export function requestMail(ref: string, s: FormData, sum: Summary): Mail {
+/** The request as it arrives in Randa's inbox (German; `sum` must be built with the German texts). */
+export function requestMail(ref: string, s: FormData, sum: Summary, locale = "de"): Mail {
   const name = (s.c.vorname + " " + s.c.nachname).trim();
+  // Requests from the English or Arabic website: Randa sees in which language to answer.
+  const langNote = locale !== "de" ? " · Sprache der Website: " + (LANGUAGE_NAMES[locale] ?? locale) : "";
   const blocks: [string, SummaryRow[] | string][] = [
     ["Leistungen", sum.services],
     ["Kontakt", sum.contact],
@@ -53,28 +59,29 @@ export function requestMail(ref: string, s: FormData, sum: Summary): Mail {
   const shown = blocks.filter(([, b]) => b.length > 0);
   const html = wrap(
     `<h1 style="margin:0 0 6px;font-size:24px;color:${NAVY}">Neue Anfrage ${esc(ref)}</h1>` +
-      `<p style="margin:0;color:#4A5563">Von ${esc(name)} · Antworten Sie direkt auf diese E-Mail, um ${esc(s.c.vorname || name)} zu schreiben.</p>` +
+      `<p style="margin:0;color:#4A5563">Von ${esc(name)}${esc(langNote)} · Antworten Sie direkt auf diese E-Mail, um ${esc(s.c.vorname || name)} zu schreiben.</p>` +
       shown.map(([t, b]) => section(t, typeof b === "string" ? `<p style="margin:0">${br(b)}</p>` : table(b))).join("")
   );
   const text =
-    "Neue Anfrage " + ref + "\nVon " + name + "\n\n" +
+    "Neue Anfrage " + ref + "\nVon " + name + langNote + "\n\n" +
     shown.map(([t, b]) => t.toUpperCase() + "\n" + (typeof b === "string" ? b : textRows(b))).join("\n\n");
   return { subject: "Neue Anfrage " + ref + " – " + name, html, text };
 }
 
-/** Short confirmation for the client. */
-export function confirmationMail(ref: string, s: FormData, sum: Summary): Mail {
-  const greeting = "Guten Tag " + ((s.c.anrede ? s.c.anrede + " " : "") + s.c.nachname).trim();
-  const slot = chosenSlotLabel(s);
+/** Short confirmation for the client, in the language of the form (`sum` built with the same texts). */
+export function confirmationMail(ref: string, s: FormData, sum: Summary, tx: IntakeText = de, rtl = false): Mail {
+  const m = tx.mail;
+  const slot = chosenSlotLabel(s, tx);
   const lines = [
-    greeting,
-    "Vielen Dank für Ihre Anfrage. Sie ist bei mir eingegangen und ich melde mich so bald wie möglich bei Ihnen.",
-    slot ? "Ihren Terminwunsch (" + slot + ") bestätige ich Ihnen persönlich – er ist erst nach meiner Bestätigung verbindlich." : "",
-    "Falls für Ihr Anliegen Unterlagen nötig sind, sage ich Ihnen, welche. Sie können sie mir dann als Antwort auf diese E-Mail senden.",
-    "Ihre Referenznummer: " + ref + "\nGewählte Leistungen: " + sum.services,
-    "Bitte beachten Sie: Eine Anfrage hemmt oder verlängert keine behördlichen Fristen.",
-    "Freundliche Grüsse\n" + site.owner + "\n" + site.name + (site.contact.phone ? "\n" + site.contact.phone : ""),
+    m.greeting(s.c.anrede, s.c.vorname, s.c.nachname),
+    m.received,
+    slot ? m.slot(slot) : "",
+    m.docs,
+    m.ref(ref, sum.services),
+    m.deadlines,
+    // On Arabic (right-to-left) mails the phone number is isolated left-to-right so its digit groups keep their order.
+    m.regards + "\n" + site.owner + "\n" + site.name + (site.contact.phone ? "\n" + (rtl ? "⁦" + site.contact.phone + "⁩" : site.contact.phone) : ""),
   ].filter(Boolean);
-  const html = wrap(lines.map((l) => `<p style="margin:0 0 14px">${br(l)}</p>`).join(""));
-  return { subject: "Ihre Anfrage " + ref + " – " + site.name, html, text: lines.join("\n\n") };
+  const html = wrap(lines.map((l) => `<p style="margin:0 0 14px">${br(l)}</p>`).join(""), rtl);
+  return { subject: m.subject(ref, site.name), html, text: lines.join("\n\n") };
 }

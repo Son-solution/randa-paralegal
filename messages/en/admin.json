@@ -1,0 +1,74 @@
+{
+  "Admin": {
+    "crumb": "Administrative Support",
+    "imgAlt": "Hands filling in a form at a desk (illustrative image)",
+    "eyebrow": "Service I",
+    "title": "Administrative & organisational <em>support</em>",
+    "intro": "Everyday life in Switzerland and bureaucratic processes can be complex. I help you keep track and handle your correspondence correctly.",
+    "heroCta": "Submit a request",
+    "ctaSecondary": "Typical concerns",
+    "facts": ["No legal advice", "German, Arabic, Aramaic", "Online or in Zurich and the surrounding area"],
+    "situations": {
+      "eyebrow": "Typical concerns",
+      "title": "Does this sound familiar?",
+      "text": "Whether it is a single letter or a whole pile of documents: together, we create order and clarity.",
+      "items": [
+        { "t": "A letter is unclear", "d": "You have received post from the tax office, the municipality, your health insurer or another office and want to understand what is being asked of you." },
+        { "t": "A form is waiting", "d": "An application, a registration or a request needs to be filled in completely and correctly." },
+        { "t": "A deadline is running", "d": "You want to respond in time and keep track of appointments and deadlines." },
+        { "t": "A letter needs to be written", "d": "For example, to your landlord, your employer, the school or your insurer." },
+        { "t": "The paperwork is piling up", "d": "You want to sort your personal documents and set up a filing system in which you can find everything again." }
+      ]
+    },
+    "offer": {
+      "eyebrow": "Services",
+      "title": "How I support you.",
+      "text": "You always decide on the information you provide, and you sign your documents yourself.",
+      "imgAlt": "Adviser sorting documents together with a couple at a desk (illustrative image)",
+      "items": [
+        { "t": "Forms and applications", "d": "Help with filling them in: we go through the questions together and check that all necessary information and enclosures are there." },
+        { "t": "Understanding official letters", "d": "I explain letters and notices in plain words: what they say, what is expected of you and by when." },
+        { "t": "General correspondence", "d": "Support with writing letters and emails – clearly worded and complete." },
+        { "t": "Organising documents", "d": "Sorting and structuring personal documents so that you can find important papers quickly." }
+      ],
+      "familyTitle": "Support with family matters",
+      "familyItems": ["Compiling documents for divorce or separation", "Help with filling in forms (e.g. maintenance calculations, custody documents)", "Sorting and structuring documents for lawyers or mediators."]
+    },
+    "process": {
+      "eyebrow": "Process",
+      "title": "Four steps to clarity.",
+      "step": "Step {n}",
+      "items": [
+        { "t": "Request & documents", "d": "You describe your concern online and upload the relevant letters – including any deadlines." },
+        { "t": "Initial consultation", "d": "In 45 minutes, online or in person, we clarify what needs to be done and what you need for it." },
+        { "t": "Working on it together", "d": "We fill in, word and organise – step by step and transparently." },
+        { "t": "Keeping track", "d": "You know what has been done, what is still outstanding and which deadlines apply." }
+      ]
+    },
+    "limits": {
+      "eyebrow": "Important note",
+      "title": "Support – not legal advice.",
+      "lead": "My service consists purely of administrative and organisational support. I do not offer legal advice and I do not legally represent clients before courts or authorities.",
+      "expertTitle": "When you need a professional",
+      "expertText": "If you need a legal assessment – for example, whether an appeal is worthwhile, how to act in proceedings or what rights you have – please contact a legal advice centre or a lawyer. I will tell you openly if your concern goes beyond my support."
+    },
+    "prep": {
+      "eyebrow": "Preparation",
+      "title": "What helps at the first meeting.",
+      "items": ["The letter or form concerned", "Earlier correspondence on the same subject", "Known deadlines and appointments", "Your questions – ideally written down"]
+    },
+    "faq": [
+      { "q": "Do you fill in forms for me?", "a": "We fill them in together. You decide on all the information and sign yourself." },
+      { "q": "Can you represent me before an authority?", "a": "No. I do not legally represent anyone before courts or authorities. If you need language support at an appointment, I can accompany you as an interpreter." },
+      { "q": "Can I send documents in advance?", "a": "Yes. You can upload the relevant documents in the online request. Please only send what is necessary for your concern." }
+    ],
+    "more": {
+      "youth": "Career choice, applications and guidance on the Swiss education system.",
+      "interp": "Communication in Arabic and Aramaic – at appointments and for documents."
+    },
+    "cta": {
+      "title": "Let’s bring <em>order to it.</em>",
+      "text": "Submit your request online, upload the relevant letters and, if you wish, choose an appointment straight away."
+    }
+  }
+}

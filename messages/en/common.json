@@ -1,0 +1,176 @@
+{
+  "Common": {
+    "symbol": "Illustrative image",
+    "home": "Home",
+    "services": "Services",
+    "breadcrumb": "Breadcrumb",
+    "learnMore": "Learn more",
+    "learnMoreArrow": "Learn more →",
+    "startRequest": "Start your request",
+    "intake": "Request & Appointment",
+    "callNow": "Call now",
+    "whatsappWrite": "Message on WhatsApp",
+    "demoNotice": "Prototype: the request form is a demo and does not transmit any data.",
+    "pending": "[to follow]",
+    "phone": "Phone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "toHome": "Back to home",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "goodToKnow": "Good to know.",
+    "moreServices": "Other services",
+    "legal": "Legal",
+    "updated": "Last updated: {date}",
+    "zurich": "Zurich",
+    "region": "Zurich and surrounding area",
+    "placeArea": "{place} and the surrounding area",
+    "languages": { "de": "German", "ar": "Arabic", "arc": "Aramaic" },
+    "languagesLine": "German · Arabic · Aramaic",
+    "slogan": "Understand. Accompany. Shape the future.",
+    "serviceTitles": {
+      "admin": "Administrative Support",
+      "youth": "Youth Coaching & Career Guidance",
+      "interp": "Interpreting & Language Support"
+    },
+    "serviceTeasers": {
+      "admin": "Forms, letters and correspondence – no legal advice",
+      "youth": "Career choice, applications and finding an apprenticeship",
+      "interp": "Arabic and Aramaic, at appointments and for documents"
+    },
+    "ribbon": ["Administrative Support", "Youth Coaching & Career Guidance", "Interpreting & Language Support", "Arabic · Aramaic · German"],
+    "knowsAbout": ["Administrative support", "Youth coaching", "Career guidance", "Interpreting"]
+  },
+  "Meta": {
+    "defaultTitle": "Randa Paralegal Services – Administrative Support, Youth Coaching & Interpreting in Zurich",
+    "titleTemplate": "%s | Randa Paralegal Services Zurich",
+    "description": "Administrative support, youth coaching and Arabic and Aramaic interpreting in Zurich and the surrounding area – clear, approachable and well organised. No legal advice.",
+    "ogAlt": "Randa Paralegal Services, Zurich (illustrative image)",
+    "about": {
+      "title": "About me – Randa Kale",
+      "description": "Randa Kale supports individuals, families and young people in the Zurich area: administrative support, youth coaching and language mediation in Arabic and Aramaic."
+    },
+    "admin": {
+      "title": "Administrative Support in Zurich",
+      "description": "Help with forms, applications, official letters and correspondence in Zurich – administrative and organisational support, without legal advice."
+    },
+    "youth": {
+      "title": "Youth Coaching & Career Guidance in Zurich",
+      "description": "Coaching for young people in Zurich: career choice, taster apprenticeships, finding an apprenticeship, application documents and guidance on the Swiss education system – in German, Arabic or Aramaic."
+    },
+    "interp": {
+      "title": "Arabic and Aramaic Interpreting & Language Support in Zurich",
+      "description": "Arabic and Aramaic interpreting and language support in Zurich: accompaniment to appointments with authorities, schools and social services, and translation of simple documents."
+    },
+    "intake": {
+      "title": "Request & Appointment",
+      "description": "Request administrative support, youth coaching or interpreting in Zurich – step by step, with an optional appointment for an initial consultation."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact Randa Paralegal Services in Zurich: online request with appointment booking, phone, email and WhatsApp. Appointments online via Google Meet or in person in Zurich and the surrounding area."
+    },
+    "legal": {
+      "title": "Legal Notes & Terms",
+      "description": "Legal notes and general terms and conditions of Randa Paralegal Services in Zurich: interpreting, coaching, administrative support, payment terms and cancellations."
+    },
+    "impressum": {
+      "title": "Imprint",
+      "description": "Imprint of Randa Paralegal Services, Zurich: information about the provider and contact details."
+    },
+    "datenschutz": {
+      "title": "Privacy Policy",
+      "description": "Privacy policy of Randa Paralegal Services, Zurich: how personal data is processed for requests, appointments and visits to the website."
+    },
+    "cookies": {
+      "title": "Cookie Policy",
+      "description": "Cookie policy of Randa Paralegal Services: Google Analytics only with your consent, no advertising cookies."
+    },
+    "city": {
+      "title": "Administrative Support, Youth Coaching & Interpreting in {city}",
+      "description": "Help with official letters, youth coaching and Arabic and Aramaic interpreting in {city} – in person or online. No legal advice."
+    },
+    "notFound": "Page not found"
+  },
+  "Header": {
+    "logoLabel": "Randa Paralegal Services – back to home",
+    "mainNav": "Main navigation",
+    "mobileNav": "Mobile navigation",
+    "home": "Home",
+    "about": "About me",
+    "services": "Services",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "intake": "Request & Appointment",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "mobileFoot": "German · Arabic · Aramaic · Zurich and surrounding area"
+  },
+  "Switcher": {
+    "label": "Choose language",
+    "current": "Current language: {language}",
+    "names": { "de": "Deutsch", "en": "English", "ar": "العربية" },
+    "short": { "de": "DE", "en": "EN", "ar": "AR" }
+  },
+  "Footer": {
+    "logoLabel": "Randa Paralegal Services – back to home",
+    "sloganA": "Understand. Accompany.",
+    "sloganB": "Shape the future.",
+    "services": "Services",
+    "pages": "Pages",
+    "legal": "Legal",
+    "home": "Home",
+    "about": "About me",
+    "intake": "Request & Appointment",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "impressum": "Imprint",
+    "datenschutz": "Privacy Policy",
+    "cookies": "Cookie Policy",
+    "cookieSettings": "Cookie settings",
+    "agb": "Terms & legal notes",
+    "pagePending": "Page to follow",
+    "disclaimer": "Randa Paralegal Services provides administrative, organisational and language support. No legal advice and no legal representation are provided. People and rooms shown are illustrative images.",
+    "copyright": "© {year} Randa Paralegal Services · Zurich",
+    "cities": "Locations",
+    "citiesTitle": "Local support"
+  },
+  "Regions": {
+    "ZH": "Canton of Zurich",
+    "AG": "Canton of Aargau",
+    "CENTRAL": "Central Switzerland",
+    "EAST": "Eastern Switzerland",
+    "BASEL": "Basel region"
+  },
+  "Fab": {
+    "call": "Call: {phone}",
+    "callPending": "Call – number to follow",
+    "callTip": "Call · {phone}",
+    "callTipPending": "Call · number to follow",
+    "whatsapp": "Message on WhatsApp: {phone}",
+    "whatsappTip": "WhatsApp · {phone}"
+  },
+  "Consent": {
+    "region": "Cookie settings",
+    "text": "With your consent, I use <b>Google Analytics</b> to understand how the website is used. This sets cookies and transfers data to Google (including to the USA). Find out more in the <link>Cookie Policy</link>.",
+    "deny": "Decline",
+    "accept": "Accept"
+  },
+  "Map": {
+    "show": "Show map",
+    "title": "Map: {query}",
+    "note": "Showing the map transfers data to Google. Find out more in the <link>Privacy Policy</link>."
+  },
+  "NotFound": {
+    "eyebrow": "Error 404",
+    "title": "This page could not be found.",
+    "text": "The address may have changed. You can find all services on the home page.",
+    "home": "Back to home",
+    "intake": "Request & Appointment"
+  },
+  "LegalNotice": {
+    "authoritative": "This page is a translation. Only the German version is legally binding.",
+    "germanOnly": "This page is currently only available in German. A translation is under review.",
+    "germanLink": "Go to the German version"
+  }
+}

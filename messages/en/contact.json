@@ -1,0 +1,27 @@
+{
+  "Contact": {
+    "crumb": "Contact",
+    "eyebrow": "Contact",
+    "title": "How to reach <em>me.</em>",
+    "intro": "Describe your concern in the online request – with an appointment straight away if you wish. Or contact me by phone, email or WhatsApp.",
+    "cta": "Book an initial consultation",
+    "phone": "Phone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "languages": "Languages",
+    "appointments": "Appointments",
+    "appointmentsText": "Online via Google Meet or in person in Zurich and the surrounding area. We agree on the exact meeting place individually after your request.",
+    "prices": "Prices",
+    "pricesText": "By agreement. Free cancellation up to 24 hours before the appointment – see the <link>terms and conditions</link>.",
+    "location": "Location",
+    "region": "Zurich and the surrounding area",
+    "address": "Address",
+    "addressPending": "[Address to follow]",
+    "route": "Plan your route on Google Maps",
+    "directions": "Getting here",
+    "transitTitle": "Public transport",
+    "transitText": "S-Bahn / tram: to Glattbrugg station (S9 / S15) or the Glattbrugg, Post stop (tram 10 & 12 / bus 759 & 768). From there it is only a few minutes’ walk along Schaffhauserstrasse.",
+    "carTitle": "By car",
+    "carText": "Good connection via the A51 motorway (exit Opfikon/Glattbrugg). Public parking (blue zone / paid parking) is available nearby."
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "Common": {
+    "symbol": "Symbolbild",
+    "home": "Startseite",
+    "services": "Leistungen",
+    "breadcrumb": "Brotkrümelnavigation",
+    "learnMore": "Mehr erfahren",
+    "learnMoreArrow": "Mehr erfahren →",
+    "startRequest": "Anfrage starten",
+    "intake": "Anfrage & Termin",
+    "callNow": "Jetzt anrufen",
+    "whatsappWrite": "Per WhatsApp schreiben",
+    "demoNotice": "Prototyp: Das Anfrageformular ist eine Demo ohne Datenübermittlung.",
+    "pending": "[folgt]",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "whatsapp": "WhatsApp",
+    "toHome": "Zur Startseite",
+    "contact": "Kontakt",
+    "faq": "Häufige Fragen",
+    "goodToKnow": "Gut zu wissen.",
+    "moreServices": "Weitere Leistungen",
+    "legal": "Rechtliches",
+    "updated": "Stand: {date}",
+    "zurich": "Zürich",
+    "region": "Zürich und Umgebung",
+    "placeArea": "{place} und Umgebung",
+    "languages": { "de": "Deutsch", "ar": "Arabisch", "arc": "Aramäisch" },
+    "languagesLine": "Deutsch · Arabisch · Aramäisch",
+    "slogan": "Verstehen. Begleiten. Zukunft gestalten.",
+    "serviceTitles": {
+      "admin": "Administrative Unterstützung",
+      "youth": "Jugendcoaching & Berufsorientierung",
+      "interp": "Dolmetschen & Sprachhilfe"
+    },
+    "serviceTeasers": {
+      "admin": "Formulare, Briefe und Schriftverkehr – ohne Rechtsberatung",
+      "youth": "Berufswahl, Bewerbung und Lehrstellensuche",
+      "interp": "Arabisch und Aramäisch, bei Terminen und für Dokumente"
+    },
+    "ribbon": ["Administrative Unterstützung", "Jugendcoaching & Berufsorientierung", "Dolmetschen & Sprachhilfe", "Arabisch · Aramäisch · Deutsch"],
+    "knowsAbout": ["Administrative Unterstützung", "Jugendcoaching", "Berufsorientierung", "Dolmetschen"]
+  },
+  "Meta": {
+    "defaultTitle": "Randa Paralegal Services – Administrative Unterstützung, Jugendcoaching & Dolmetschen in Zürich",
+    "titleTemplate": "%s | Randa Paralegal Services Zürich",
+    "description": "Administrative Unterstützung, Jugendcoaching und Dolmetschen auf Arabisch und Aramäisch in Zürich und Umgebung – verständlich, nahbar und strukturiert. Keine Rechtsberatung.",
+    "ogAlt": "Randa Paralegal Services, Zürich (Symbolbild)",
+    "about": {
+      "title": "Über mich – Randa Kale",
+      "description": "Randa Kale begleitet Privatpersonen, Familien und Jugendliche im Raum Zürich: administrative Unterstützung, Jugendcoaching und Sprachmittlung auf Arabisch und Aramäisch."
+    },
+    "admin": {
+      "title": "Administrative Unterstützung in Zürich",
+      "description": "Hilfe bei Formularen, Anträgen, behördlichen Briefen und Schriftverkehr in Zürich – administrative und organisatorische Unterstützung, ohne Rechtsberatung."
+    },
+    "youth": {
+      "title": "Jugendcoaching & Berufsorientierung in Zürich",
+      "description": "Coaching für Jugendliche in Zürich: Berufswahl, Schnupperlehren, Lehrstellensuche, Bewerbungsunterlagen und Orientierung im Schweizer Bildungssystem – auf Deutsch, Arabisch oder Aramäisch."
+    },
+    "interp": {
+      "title": "Dolmetschen & Sprachhilfe Arabisch und Aramäisch in Zürich",
+      "description": "Dolmetschen und Sprachhilfe auf Arabisch und Aramäisch in Zürich: Begleitung zu Terminen bei Behörden, Schulen und Sozialdiensten sowie Übersetzung einfacher Dokumente."
+    },
+    "intake": {
+      "title": "Anfrage & Termin",
+      "description": "Anfrage für administrative Unterstützung, Jugendcoaching oder Dolmetschen in Zürich – Schritt für Schritt, auf Wunsch mit Termin für ein Erstgespräch."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "description": "Kontakt zu Randa Paralegal Services in Zürich: Online-Anfrage mit Terminwahl, Telefon, E-Mail und WhatsApp. Termine online über Google Meet oder persönlich in Zürich und Umgebung."
+    },
+    "legal": {
+      "title": "Rechtliche Hinweise & AGB",
+      "description": "Rechtliche Hinweise und AGB von Randa Paralegal Services in Zürich: Dolmetschen, Coaching, administrative Unterstützung, Zahlungsbedingungen und Terminabsage."
+    },
+    "impressum": {
+      "title": "Impressum",
+      "description": "Impressum von Randa Paralegal Services, Zürich: Angaben zur Anbieterin und Kontakt."
+    },
+    "datenschutz": {
+      "title": "Datenschutzerklärung",
+      "description": "Datenschutzerklärung von Randa Paralegal Services, Zürich: wie Personendaten bei Anfragen, Terminen und beim Besuch der Website bearbeitet werden."
+    },
+    "cookies": {
+      "title": "Cookie-Richtlinie",
+      "description": "Cookie-Richtlinie von Randa Paralegal Services: Google Analytics nur mit Ihrer Einwilligung, keine Werbe-Cookies."
+    },
+    "city": {
+      "title": "Administrative Unterstützung, Jugendcoaching & Dolmetschen in {city}",
+      "description": "Hilfe bei Behördenschreiben, Jugendcoaching und Dolmetschen auf Arabisch und Aramäisch in {city} – persönlich vor Ort oder online. Keine Rechtsberatung."
+    },
+    "notFound": "Seite nicht gefunden"
+  },
+  "Header": {
+    "logoLabel": "Randa Paralegal Services – zur Startseite",
+    "mainNav": "Hauptnavigation",
+    "mobileNav": "Mobile Navigation",
+    "home": "Startseite",
+    "about": "Über mich",
+    "services": "Leistungen",
+    "faq": "Häufige Fragen",
+    "contact": "Kontakt",
+    "intake": "Anfrage & Termin",
+    "menuOpen": "Menü öffnen",
+    "menuClose": "Menü schliessen",
+    "mobileFoot": "Deutsch · Arabisch · Aramäisch · Zürich und Umgebung"
+  },
+  "Switcher": {
+    "label": "Sprache wählen",
+    "current": "Aktuelle Sprache: {language}",
+    "names": { "de": "Deutsch", "en": "English", "ar": "العربية" },
+    "short": { "de": "DE", "en": "EN", "ar": "AR" }
+  },
+  "Footer": {
+    "logoLabel": "Randa Paralegal Services – zur Startseite",
+    "sloganA": "Verstehen. Begleiten.",
+    "sloganB": "Zukunft gestalten.",
+    "services": "Leistungen",
+    "pages": "Seiten",
+    "legal": "Rechtliches",
+    "home": "Startseite",
+    "about": "Über mich",
+    "intake": "Anfrage & Termin",
+    "faq": "Häufige Fragen",
+    "contact": "Kontakt",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutzerklärung",
+    "cookies": "Cookie-Richtlinie",
+    "cookieSettings": "Cookie-Einstellungen",
+    "agb": "AGB & rechtliche Hinweise",
+    "pagePending": "Seite folgt",
+    "disclaimer": "Randa Paralegal Services bietet administrative, organisatorische und sprachliche Unterstützung. Es erfolgt keine Rechtsberatung und keine rechtliche Vertretung. Abgebildete Personen und Räume sind Symbolbilder.",
+    "copyright": "© {year} Randa Paralegal Services · Zürich",
+    "cities": "Standorte",
+    "citiesTitle": "Unterstützung vor Ort"
+  },
+  "Regions": {
+    "ZH": "Kanton Zürich",
+    "AG": "Kanton Aargau",
+    "CENTRAL": "Zentralschweiz",
+    "EAST": "Ostschweiz",
+    "BASEL": "Region Basel"
+  },
+  "Fab": {
+    "call": "Anrufen: {phone}",
+    "callPending": "Anrufen – Nummer folgt",
+    "callTip": "Anrufen · {phone}",
+    "callTipPending": "Anrufen · Nummer folgt",
+    "whatsapp": "Per WhatsApp schreiben: {phone}",
+    "whatsappTip": "WhatsApp · {phone}"
+  },
+  "Consent": {
+    "region": "Cookie-Einstellungen",
+    "text": "Mit Ihrer Einwilligung verwende ich <b>Google Analytics</b>, um zu verstehen, wie die Website genutzt wird. Dabei werden Cookies gesetzt und Daten an Google (auch in die USA) übermittelt. Mehr dazu in der <link>Cookie-Richtlinie</link>.",
+    "deny": "Ablehnen",
+    "accept": "Akzeptieren"
+  },
+  "Map": {
+    "show": "Karte anzeigen",
+    "title": "Karte: {query}",
+    "note": "Beim Anzeigen der Karte werden Daten an Google übermittelt. Mehr dazu in der <link>Datenschutzerklärung</link>."
+  },
+  "NotFound": {
+    "eyebrow": "Fehler 404",
+    "title": "Diese Seite wurde nicht gefunden.",
+    "text": "Vielleicht hat sich die Adresse geändert. Über die Startseite finden Sie alle Leistungen.",
+    "home": "Zur Startseite",
+    "intake": "Anfrage & Termin"
+  },
+  "LegalNotice": {
+    "authoritative": "Diese Seite ist eine Übersetzung. Rechtlich massgeblich ist ausschliesslich die deutsche Fassung.",
+    "germanOnly": "Diese Seite ist derzeit nur auf Deutsch verfügbar. Eine Übersetzung wird geprüft.",
+    "germanLink": "Zur deutschen Fassung"
+  }
+}

@@ -79,6 +79,14 @@ export const site = {
    */
   allowIndexing: true,
 
+  /**
+   * English and Arabic translations of the legal pages (Impressum, Datenschutz, Cookie-Richtlinie,
+   * Rechtliche Hinweise & AGB). Keep `false` until Randa Kale has approved them: the /en and /ar
+   * legal pages then show the German text with a notice, are not indexed and are left out of the
+   * sitemap. Set to `true` to publish the translations (with the "German version is binding" note).
+   */
+  legalTranslationsApproved: false,
+
   /** Text of the prototype notice. */
   prototypeNotice:
     "Prototyp – Anfrageformular, Terminbuchung und Kontaktangaben sind noch nicht aktiv.",

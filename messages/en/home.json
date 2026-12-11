@@ -1,0 +1,129 @@
+{
+  "Home": {
+    "hero": {
+      "h1": "Randa Paralegal Services · {place}",
+      "l1": "Understand.",
+      "l2": "Accompany.",
+      "l3": "Shape the future.",
+      "tagline": "Administrative support · Youth coaching · Arabic and Aramaic interpreting – in {placeArea}.",
+      "intro": "I support individuals, families and young people with a migration background with administrative questions, with planning their professional future and wherever language becomes a barrier – clearly, approachably and in a structured way.",
+      "cta": "Book an initial consultation",
+      "ctaServices": "View services",
+      "imgAlt": "Bright office overlooking Zurich’s old town and the lake (illustrative image)",
+      "floatEyebrow": "Appointments",
+      "floatTitle": "Online via Google Meet or in person in {placeArea}.",
+      "floatNote": "45 minutes · one request, even for several concerns"
+    },
+    "services": {
+      "eyebrow": "01 — Services",
+      "title": "Three areas. One point of contact.",
+      "text": "Administration, education and language are often connected in everyday life. That is why you can engage me for a single area – or combine several concerns in one request.",
+      "admin": {
+        "alt": "Hands filling in a form at a desk (illustrative image)",
+        "title": "Administrative Support",
+        "text": "Structure in matters involving authorities and forms. I help you understand letters, documents and applications and deal with them correctly.",
+        "items": ["Filling in forms and applications", "Official letters explained clearly", "Writing general correspondence", "Organising personal documents"],
+        "note": "No legal advice",
+        "aria": "Learn more about Administrative Support"
+      },
+      "youth": {
+        "alt": "Conversation with a young person about choosing a career (illustrative image)",
+        "title": "Youth Coaching & Career Guidance",
+        "text": "Step by step towards a professional future – individually, strengths-based and with the Swiss education system in mind.",
+        "items": ["Strengths, interests and suitable career fields", "CV and cover letter", "Taster apprenticeships, internships and apprenticeship search", "Preparing for job interviews"],
+        "note": "German · Arabic · Aramaic",
+        "aria": "Learn more about Youth Coaching and Career Guidance"
+      },
+      "interp": {
+        "alt": "Two women talking at a meeting table (illustrative image)",
+        "title": "Interpreting & Language Support",
+        "text": "Communication in Arabic and Aramaic – so that important conversations and letters do not fail because of language.",
+        "items": ["Accompaniment to authorities, schools and social services", "Parent–teacher meetings and appointments about training", "Translation of simple letters, notices and forms"],
+        "note": "Language mediation only",
+        "aria": "Learn more about Interpreting and Language Support"
+      }
+    },
+    "local": {
+      "eyebrow": "Local",
+      "title": "Support in {city} – {area}.",
+      "meet": "Appointments take place online via Google Meet or in person in {city}. We agree on the exact meeting place individually after your request.",
+      "navLabel": "Other locations",
+      "more": "Other locations · {region}"
+    },
+    "limits": {
+      "eyebrow": "02 — Transparency",
+      "title": "Clarity starts with honest boundaries.",
+      "text": "My work is administrative, organisational and language support. So that you know from the start what you can expect – and what not.",
+      "items": [
+        { "t": "No legal advice", "d": "My support does not replace a consultation with a lawyer." },
+        { "t": "No legal representation", "d": "I do not represent you before courts or authorities. When interpreting, I provide language mediation only." },
+        { "t": "Not a substitute for therapy", "d": "Coaching is a supportive process and does not replace psychological, therapeutic or medical treatment." }
+      ]
+    },
+    "audience": {
+      "eyebrow": "03 — Who it is for",
+      "title": "For people who want to settle in, move forward or be understood in {place}.",
+      "items": [
+        { "t": "Individuals", "d": "who want to keep track of dealings with Swiss authorities and handle letters with confidence." },
+        { "t": "Families", "d": "with a migration background who are looking for support with language, documents and important appointments." },
+        { "t": "Young people", "d": "who want to find their way into an apprenticeship, training and work and gain self-confidence along the way." },
+        { "t": "Schools & institutions", "d": "that need language mediation in Arabic or Aramaic for meetings with families." }
+      ]
+    },
+    "about": {
+      "portraitAlt": "Portrait of Randa Kale",
+      "eyebrow": "04 — About me",
+      "title": "One point of contact for language, administration and questions about the future.",
+      "p1": "My name is Randa Kale. With Randa Paralegal Services, I support individuals, families and young people {where} – clearly, approachably and in a structured way.",
+      "whereHome": "in the Zurich area",
+      "whereCity": "in {city} and throughout the Zurich area",
+      "p2": "My services combine administrative support, youth coaching and language mediation in Arabic and Aramaic from a single source. This way, you only have to explain your situation once – and keep an overview.",
+      "p3": "As a law graduate (Bachelor of Law, University of Aleppo, Syria), certified paralegal (CAS FH, Kalaidos Law School) and trained real estate management administrator (KV Business School), I combine sound legal knowledge with extensive administrative experience. Thanks to my professional experience as a job coach and my many years of voluntary work, particularly as an interpreter (Arabic, Aramaic) in doctors’ practices and hospitals and in matters involving authorities and migration, I know the hurdles of everyday life very well. With my multilingualism and my structured, empathetic approach, I reliably guide you through administrative, language and career processes in the Zurich area.",
+      "more": "More about me"
+    },
+    "process": {
+      "eyebrow": "05 — How I work",
+      "title": "How we work together.",
+      "items": [
+        { "t": "Submit a request", "d": "Describe your concern in the online form. You can combine several services in a single request and attach documents." },
+        { "t": "Initial consultation", "d": "In 45 minutes – online via Google Meet or in person in {placeArea} – we clarify your situation together." },
+        { "t": "Clear next steps", "d": "Afterwards, you know which steps make sense, which documents are needed and how the support will work." },
+        { "t": "Ongoing support", "d": "I support you in putting things into practice – with correspondence, in coaching or as an interpreter in conversations." }
+      ],
+      "imgAlt": "Woman working at a desk with a view over Zurich (illustrative image)"
+    },
+    "appointments": {
+      "eyebrow": "06 — Appointments",
+      "title": "Online or in person – whatever suits you.",
+      "text": "If you wish, you can choose an appointment directly when filling in your request. Even if you need several services, one joint meeting is enough.",
+      "onlineTitle": "Online appointment",
+      "onlineText": "Via Google Meet, conveniently from home. You receive the link together with the appointment confirmation.",
+      "inPersonTitle": "In-person appointment",
+      "inPersonText": "In {placeArea}. We agree on the exact meeting place individually after your request.",
+      "facts": [
+        { "t": "Duration", "d": "45 minutes" },
+        { "t": "Several concerns", "d": "One joint meeting" },
+        { "t": "Availability", "d": "Free slots when you submit your request" }
+      ]
+    },
+    "faq": {
+      "eyebrow": "07 — FAQ",
+      "title": "Good to know.",
+      "text": "Your question is not listed? Simply ask it in your request.",
+      "items": [
+        { "q": "Do you offer legal advice?", "a": "No. I offer administrative and organisational support, coaching and language mediation. I do not give legal advice and I do not represent you before courts or authorities. If your concern requires a legal assessment, I will tell you so openly." },
+        { "q": "Can I combine several services in one request?", "a": "Yes. In the form, you select all the areas that concern you and only answer the matching questions. For a combined request, one joint initial consultation of 45 minutes is enough." },
+        { "q": "How much do your services cost?", "a": "Prices depend on your concern and are set by agreement. Payment is made via Twint, bank transfer or on invoice. Appointments can be cancelled or rescheduled free of charge up to 24 hours in advance – details are set out in the <link>terms and conditions</link>." },
+        { "q": "Which languages can I speak with you in?", "a": "In German, Arabic or Aramaic. Youth coaching is also possible in all three languages." },
+        { "q": "I am not yet 18. Can I sign up for youth coaching myself?", "a": "Yes, you are welcome to submit the request yourself. Before coaching can start, the consent of your parents or legal guardians is required – we will obtain it easily before the first appointment." },
+        { "q": "Which documents do you translate?", "a": "Simple documents such as letters, notices and forms, between German and Arabic or Aramaic. The translation is intended to aid understanding and is done to the best of my knowledge and belief." },
+        { "q": "What should I bring to the first meeting?", "a": "All letters, forms or documents concerned – and any important deadlines. You can upload many of them with your request so that I can prepare well." },
+        { "q": "What happens to my information and documents?", "a": "Only send the documents that are necessary for your concern. The privacy policy explains how your data is processed, stored and deleted." }
+      ]
+    },
+    "cta": {
+      "title": "Tell me <em>what it is about.</em>",
+      "text": "Submit your request online – in a few steps, with your documents and, if you wish, with an appointment straight away. You can save your draft and continue later."
+    }
+  }
+}

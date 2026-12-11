@@ -3,14 +3,18 @@
  *
  * Needs RESEND_API_KEY (and optionally MAIL_FROM / MAIL_TO) in the environment,
  * see .env.example. Nothing is stored on the server: the request only exists in
- * the two e-mails (to Randa and the confirmation to the client).
+ * the two e-mails (to Randa – always German – and the confirmation to the client in
+ * the language of the form, sent as `locale`).
  */
 import { NextResponse } from "next/server";
 import { site } from "@/config/site";
+import { hasLocale } from "next-intl";
+import { routing } from "@/i18n/routing";
 import { confirmationMail, requestMail, type Mail } from "@/lib/intake/email";
 import { fromPayload } from "@/lib/intake/payload";
 import { initialState } from "@/lib/intake/state";
 import { buildSummary } from "@/lib/intake/summary";
+import { de, intakeText } from "@/lib/intake/text";
 import { validate } from "@/lib/intake/validation";
 import { zurichNow } from "@/lib/intake/dates";
 
@@ -47,41 +51,45 @@ async function send(mail: Mail, to: string, replyTo: string): Promise<boolean> {
 const fail = (status: number, error: string) => NextResponse.json({ error }, { status });
 
 export async function POST(req: Request) {
-  const inbox = process.env.MAIL_TO || site.contact.email;
-  if (!process.env.RESEND_API_KEY || !inbox) {
-    console.error("Intake form: RESEND_API_KEY or recipient missing");
-    return fail(503, "Der Versand ist zurzeit nicht eingerichtet.");
-  }
-
-  const ip = (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "unknown";
-  if (limited(ip)) return fail(429, "Zu viele Anfragen in kurzer Zeit. Bitte versuchen Sie es später erneut.");
-
   let body: unknown;
   try {
     body = await req.json();
   } catch {
-    return fail(400, "Ungültige Anfrage.");
+    body = null;
   }
-  const meta = (body && typeof body === "object" ? body : {}) as { hp?: unknown; ms?: unknown; data?: unknown };
+  const meta = (body && typeof body === "object" ? body : {}) as { hp?: unknown; ms?: unknown; data?: unknown; locale?: unknown };
+  const locale = typeof meta.locale === "string" && hasLocale(routing.locales, meta.locale) ? meta.locale : routing.defaultLocale;
+  const tx = intakeText(locale);
+
+  const inbox = process.env.MAIL_TO || site.contact.email;
+  if (!process.env.RESEND_API_KEY || !inbox) {
+    console.error("Intake form: RESEND_API_KEY or recipient missing");
+    return fail(503, tx.api.notConfigured);
+  }
+
+  const ip = (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "unknown";
+  if (limited(ip)) return fail(429, tx.api.tooMany);
+
+  if (!body) return fail(400, tx.api.invalid);
   // Spam traps: a hidden field only bots fill in, and forms sent within seconds of opening.
   // Answer "ok" so bots do not learn which check stopped them.
   if (meta.hp || (typeof meta.ms === "number" && meta.ms < 4000)) return NextResponse.json({ ref: "RPS-0000-0000" });
 
   const data = fromPayload(meta.data);
-  if (!data) return fail(400, "Ungültige Anfrage.");
+  if (!data) return fail(400, tx.api.invalid);
   const state = { ...initialState(), ...data };
   for (let n = 1; n <= 6; n++) {
-    const errs = validate(n, state);
+    const errs = validate(n, state, tx);
     if (errs.length) return fail(422, errs[0].msg);
   }
 
   const ref = "RPS-" + zurichNow().iso.slice(0, 4) + "-" + String(Math.floor(1000 + Math.random() * 9000));
-  const sum = buildSummary(data);
 
-  const ok = await send(requestMail(ref, data, sum), inbox, data.c.email.trim());
-  if (!ok) return fail(502, "Die Anfrage konnte nicht gesendet werden.");
+  // Randa's e-mail is always German; the confirmation follows the language of the form.
+  const ok = await send(requestMail(ref, data, buildSummary(data, de), locale), inbox, data.c.email.trim());
+  if (!ok) return fail(502, tx.api.failed);
   // The confirmation is a courtesy: Randa already has the request, so a failure here is only logged.
-  await send(confirmationMail(ref, data, sum), data.c.email.trim(), inbox);
+  await send(confirmationMail(ref, data, buildSummary(data, tx), tx, locale === "ar"), data.c.email.trim(), inbox);
 
   return NextResponse.json({ ref });
 }

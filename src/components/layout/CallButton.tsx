@@ -1,18 +1,22 @@
-import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 import { routes } from "@/config/navigation";
 import { phoneHref, site } from "@/config/site";
+import { Link } from "@/i18n/navigation";
 
 /**
  * Floating call button (bottom right). Until a phone number is configured in
  * `src/config/site.ts`, it leads to the enquiry page and says "Nummer folgt".
  */
 export default function CallButton() {
+  const t = useTranslations("Fab");
   const href = phoneHref();
-  const label = href ? `Anrufen: ${site.contact.phone}` : "Anrufen – Nummer folgt";
-  const tip = href ? `Anrufen · ${site.contact.phone}` : "Anrufen · Nummer folgt";
+  // Isolated left-to-right on Arabic pages, so the digit groups keep their order.
+  const phone = (useLocale() === "ar" ? "\u2066" + (site.contact.phone ?? "") + "\u2069" : site.contact.phone) ?? "";
+  const label = href ? t("call", { phone }) : t("callPending");
+  const tip = href ? t("callTip", { phone }) : t("callTipPending");
   const style = {
     position: "fixed",
-    right: "clamp(16px, 3vw, 32px)",
+    insetInlineEnd: "clamp(16px, 3vw, 32px)",
     bottom: "clamp(16px, 3vw, 32px)",
     zIndex: 40,
     width: "60px",
@@ -36,7 +40,7 @@ export default function CallButton() {
         aria-hidden="true"
         style={{
           position: "absolute",
-          right: "72px",
+          insetInlineEnd: "72px",
           whiteSpace: "nowrap",
           background: "#163A5F",
           color: "#FFFFFF",

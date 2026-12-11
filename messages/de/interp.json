@@ -1,0 +1,71 @@
+{
+  "Interp": {
+    "crumb": "Dolmetschen & Sprachhilfe",
+    "eyebrow": "Leistung III",
+    "titleA": "Dolmetschen &",
+    "titleB": "Sprachhilfe",
+    "languages": "Arabisch und Aramäisch",
+    "intro": "Sprachbarrieren führen oft zu Missverständnissen. Ich sorge für eine klare, vertrauensvolle Verständigung zwischen Privatpersonen, Behörden und Institutionen.",
+    "heroCta": "Dolmetschen anfragen",
+    "ctaSecondary": "Leistungen ansehen",
+    "imgAlt": "Zwei Frauen im Gespräch an einem Besprechungstisch (Symbolbild)",
+    "pairsLabel": "Sprachkombinationen",
+    "pairA": "Deutsch",
+    "pairAnd": "und",
+    "pairB1": "Arabisch",
+    "pairB2": "Aramäisch",
+    "forms": {
+      "eyebrow": "Leistungen",
+      "title": "Mündlich und schriftlich.",
+      "aTitle": "Begleitung zu Terminen",
+      "aText": "Damit wichtige Gespräche gelingen – mühelose Verständigung vor Ort.",
+      "aItems": ["Termine bei Behörden, Schulen und Sozialdiensten", "Gespräche mit Institutionen", "Elterngespräche und Termine zur Ausbildung"],
+      "bTitle": "Übersetzung einfacher Dokumente",
+      "bText": "Damit Sie verstehen, was in einem Schreiben steht – oder sich verständlich machen können.",
+      "bItems": ["Briefe und Mitteilungen", "Formulare", "Kurze Texte aus dem Alltag, aus Schule und Ausbildung", "Vertrauensvolle Übersetzung in Muttersprachenqualität (Arabisch & Aramäisch)"],
+      "certified": "Benötigen Sie eine amtlich beglaubigte Übersetzung, klären Sie bitte vorab in Ihrer Anfrage, ob dies möglich ist."
+    },
+    "audience": {
+      "eyebrow": "Für wen",
+      "title": "Für beide Seiten des Gesprächs.",
+      "imgAlt": "Sprachmittlerin begleitet eine Patientin beim Arztgespräch (Symbolbild)",
+      "items": [
+        { "t": "Privatpersonen & Familien", "d": "Die bei Terminen mit Ämtern, Schulen oder Sozialdiensten sicher verstanden werden möchten." },
+        { "t": "Schulen, Behörden & Institutionen", "d": "Die für Gespräche mit Familien eine Sprachmittlung auf Arabisch oder Aramäisch benötigen." }
+      ]
+    },
+    "role": {
+      "eyebrow": "Rolle",
+      "title": "Was Sprachmittlung bedeutet.",
+      "lead": "Ich übertrage das Gespräch, damit alle Beteiligten einander verstehen. Ich berate nicht und vertrete niemanden.",
+      "noteEyebrow": "Wichtiger Hinweis",
+      "note": "Die Dolmetschleistung dient der reinen Sprachmittlung zur Vermeidung von Verständigungsproblemen. Es erfolgt keine rechtliche Vertretung oder Beratung. Die Übertragung erfolgt nach bestem Wissen und Gewissen; Einzelheiten regeln die AGB."
+    },
+    "process": {
+      "eyebrow": "Ablauf",
+      "title": "Von der Anfrage zum Gespräch.",
+      "boxEyebrow": "Bitte in der Anfrage angeben",
+      "boxText": "Datum und Uhrzeit · Ort · voraussichtliche Dauer · Sprache bzw. Sprachvariante · Thema in Stichworten",
+      "step": "Schritt {n}",
+      "items": [
+        { "t": "Anfrage", "d": "Sie nennen Termin, Ort und Thema – oder laden das Dokument hoch, das übersetzt werden soll." },
+        { "t": "Abklärung", "d": "Ich prüfe Verfügbarkeit und Sprachvariante und melde mich bei Ihnen." },
+        { "t": "Vorbereitung", "d": "Eine kurze Information zu Thema und Beteiligten hilft, das Gespräch gut zu begleiten." },
+        { "t": "Verständigung", "d": "Beim Termin oder mit der Übersetzung: klare Kommunikation für alle Beteiligten." }
+      ]
+    },
+    "faq": [
+      { "q": "Welche Sprachvarianten decken Sie ab?", "a": "Bitte nennen Sie in Ihrer Anfrage die gewünschte Sprache und, wenn bekannt, die Variante oder den Dialekt. Ich bestätige vorab, ob ich diese abdecken kann." },
+      { "q": "Geben Sie bei Terminen auch Ratschläge?", "a": "Nein. Als Dolmetscherin übernehme ich ausschliesslich die Sprachmittlung. Ich berate nicht und vertrete niemanden rechtlich." },
+      { "q": "Kann eine Schule oder Behörde die Anfrage stellen?", "a": "Ja. Institutionen stellen die Anfrage für ihren eigenen Termin und geben dabei Datum, Ort, Dauer und Thema an." }
+    ],
+    "more": {
+      "admin": "Formulare, Briefe und Schriftverkehr verstehen und erledigen.",
+      "youth": "Berufswahl, Bewerbung und Orientierung im Schweizer Bildungssystem."
+    },
+    "cta": {
+      "title": "Damit Sie <em>verstanden werden.</em>",
+      "text": "Nennen Sie Termin, Ort und Sprache in der Online-Anfrage – oder laden Sie das Dokument hoch, das übersetzt werden soll."
+    }
+  }
+}

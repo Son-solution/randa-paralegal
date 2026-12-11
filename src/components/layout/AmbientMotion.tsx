@@ -3,13 +3,6 @@
 import { useEffect, useRef } from "react";
 import "./ambient.css";
 
-const ribbon = [
-  "Administrative Unterstützung",
-  "Jugendcoaching & Berufsorientierung",
-  "Dolmetschen & Sprachhilfe",
-  "Arabisch · Aramäisch · Deutsch",
-];
-
 /**
  * Continuous ambient animations across the site (independent of scrolling): gold shimmer on
  * headings, slow Ken Burns on photos, a drifting glow in navy sections, a light running around
@@ -67,7 +60,8 @@ export default function AmbientMotion() {
 }
 
 /** Endless services ribbon, placed below the home page hero. Static with reduced motion. */
-export function ServicesRibbon({ place = "Zürich und Umgebung" }: { place?: string }) {
+/** `items` are the translated service names (messages: Common.ribbon); `place` is appended last. */
+export function ServicesRibbon({ items: ribbon, place }: { items: string[]; place: string }) {
   const items = [...ribbon, place].map((t) => (
     <span key={t} className="amb-ribbon-item">
       <span className="serif">{t}</span>
